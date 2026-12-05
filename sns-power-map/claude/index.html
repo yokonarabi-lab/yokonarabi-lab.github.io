@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNS勢力図 Claude Fable 5.2 版｜Sky｜Yellow Lens</title>
+<meta name="description" content="ゼロから発信するなら、どの媒体を、どの順で選ぶか。同じ依頼文で Claude Fable 5.2 と GPT-6.2 Astra に答えてもらった検証室の記録。Claude Fable 5.2 の成果物。">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="SNS勢力図 Claude Fable 5.2 版｜Sky｜Yellow Lens">
+<meta property="og:description" content="ゼロから発信するなら、どの媒体を、どの順で選ぶか。同じ依頼文で Claude Fable 5.2 と GPT-6.2 Astra に答えてもらった検証室の記録。Claude Fable 5.2 の成果物。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://yokonarabi-lab.github.io/sns-power-map/claude/">
+<meta property="og:image" content="https://yokonarabi-lab.github.io/sns-power-map/assets/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{--ink:#1E1E1E;--sub:#5C5C5C;--yellow:#F4C21B;--orange:#D9704A;--green:#1FA383;--rule:#D9D9D9;--soft:#F6F6F6;--bg:#FFFFFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter","Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:16px;line-height:1.95;letter-spacing:.03em;font-feature-settings:"kern";-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:#B5B5B5;text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.site-header{padding:26px 0 18px;border-bottom:1px solid var(--rule)}
+.brand{display:inline-flex;align-items:center;gap:.42em;font-family:"Inter",sans-serif;font-weight:500;font-size:17px;letter-spacing:.04em;text-decoration:none;color:var(--ink)}
+.brand .bar{display:inline-block;width:1px;height:1.05em;background:var(--yellow);transform:translateY(-.02em)}
+.site-header .nav{float:right;font-size:13px;color:var(--sub);margin-top:4px}
+.site-header .nav a{color:var(--sub);margin-left:14px}
+.doc-head{padding:44px 0 10px}
+.shelf{font-size:13px;color:var(--sub);letter-spacing:.06em;margin:0 0 14px}
+.model{font-family:"Inter",sans-serif;font-weight:700;font-size:30px;line-height:1.3;margin:0 0 6px;letter-spacing:.01em}
+.model .vs{font-weight:500;font-size:.6em;color:var(--sub);margin:0 .35em}
+.model .u{display:inline-block;border-bottom:.11em solid;padding-bottom:.08em;line-height:1.1}
+.model .u.claude{border-color:var(--orange)}
+.model .u.gpt{border-color:var(--green)}
+.theme{font-size:15px;color:var(--sub);margin:0 0 26px}
+.frame{background:var(--soft);border-left:3px solid var(--yellow);padding:16px 20px;font-size:14.5px;line-height:1.9;color:var(--ink);margin:0 0 40px}
+.frame p{margin:0 0 8px} .frame p:last-child{margin:0}
+.frame .k{color:var(--sub);margin-right:.5em}
+article h1{font-size:24px;line-height:1.55;margin:0 0 28px;letter-spacing:.02em;font-weight:700}
+article h2{font-size:21px;line-height:1.5;margin:56px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--ink);letter-spacing:.03em;font-weight:700}
+article h3{font-size:17.5px;line-height:1.6;margin:36px 0 10px;font-weight:700;letter-spacing:.03em}
+article h4{font-size:16px;line-height:1.6;margin:28px 0 8px;font-weight:700;letter-spacing:.03em}
+article p{margin:0 0 16px}
+article ul,article ol{padding-left:1.4em;margin:0 0 16px}
+article li{margin:0 0 8px}
+article li p{margin:0}
+article hr{border:0;border-top:1px solid var(--rule);margin:44px 0}
+article strong{font-weight:700}
+article blockquote{margin:0 0 16px;padding:0 0 0 16px;border-left:3px solid var(--rule);color:var(--sub)}
+article blockquote p{margin:0 0 8px}
+.tbl{overflow-x:auto;margin:0 0 24px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.7;letter-spacing:.02em}
+th{text-align:left;font-weight:700;font-size:12.5px;padding:8px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom;white-space:nowrap;background:var(--bg)}
+td{padding:10px 10px;border-bottom:1px solid var(--rule);vertical-align:top;min-width:6em}
+td a{word-break:break-all}
+article code{font-family:"SFMono-Regular",Menlo,Consolas,monospace;font-size:.92em;background:var(--soft);padding:.1em .35em;border-radius:3px}
+.foot{margin:72px 0 0;padding:28px 0 56px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--sub);line-height:1.9}
+.foot a{color:var(--sub)}
+.foot .brand{font-size:15px;margin-bottom:10px;color:var(--ink)}
+.xlink{margin:48px 0 0;padding:18px 20px;background:var(--soft);font-size:14.5px}
+.xlink a{font-weight:700}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .site-header .nav{float:none;display:block;margin-top:8px}
+  .site-header .nav a{margin:0 14px 0 0}
+  .model{font-size:26px}
+  article h1{font-size:21px}
+  article h2{font-size:19px}
+  article h3{font-size:16.5px}
+}
+@media print{.site-header .nav,.xlink{display:none} body{font-size:12.5px}}
+
+.lead p{margin:0 0 10px}
+table td{overflow-wrap:anywhere}
+article p,article li{overflow-wrap:anywhere}
+article p a,article li a{word-break:break-all}
+table.rank{table-layout:fixed;min-width:760px}
+table.rank th,table.rank td{min-width:0}
+table.rank th:nth-child(1){width:7%} table.rank th:nth-child(2){width:15%} table.rank th:nth-child(3){width:17%}
+table.rank th:nth-child(4){width:8%} table.rank th:nth-child(5){width:9%} table.rank th:nth-child(6){width:44%}
+table.rank td:nth-child(2){font-weight:700}
+table.wide td:last-child{min-width:22em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0 0}
+.card{display:block;padding:22px 22px 20px;border:1px solid var(--rule);text-decoration:none}
+.card .lab{font-size:13px;color:var(--sub);letter-spacing:.04em}
+.card .nm{font-family:"Inter",sans-serif;font-weight:700;font-size:24px;line-height:1.2;margin:4px 0 10px}
+.card .nm span{display:inline-block;border-bottom:.11em solid;padding-bottom:.08em}
+.card.c .nm span{border-color:var(--orange)} .card.g .nm span{border-color:var(--green)}
+.card .go{font-size:14px;color:var(--sub)}
+@media (max-width:640px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="https://yokonarabi-lab.github.io/sns-power-map/"><span>Sky</span><span class="bar" aria-hidden="true"></span><span>Yellow Lens</span></a>
+<nav class="nav" aria-label="ページ内の移動"><a href="https://yokonarabi-lab.github.io/sns-power-map/">SNS勢力図</a><a href="https://note.com/sky_yellowlens" rel="noopener">note</a></nav>
+</div></header>
+<main class="wrap">
+
+<div class="doc-head">
+<p class="shelf">検証室｜SNS勢力図</p>
+<p class="model"><span class="u claude">Claude Fable 5.2</span><span class="vs">版</span></p>
+<p class="theme">Claude Fable 5.2 vs GPT-6.2 Astra — 同じ依頼文で、ゼロから発信するなら、どの媒体を、どの順で選ぶかを答えてもらった成果物</p>
+</div>
+<div class="frame">
+<p><span class="k">基準日</span>2026年11月30日。「2つのAIの回答を比べる検証を、一人で、フォロワーゼロから発信する。顔と本名は出さず、広告費は使わない。10の媒体から選んで、1年間のフォロワー増が大きくなる順に並べる」という同じ依頼文を、Claude Fable 5.2 と GPT-6.2 Astra に出した。上限は、調査から初回の回答まで90分。</p>
+<p><span class="k">このページ</span>Claude Fable 5.2 の成果物。相手のAIの検品を2回受けて直した版で、本文・順位・判断は Claude Fable 5.2 が書いたまま。</p>
+<p><span class="k">もう一方</span><a href="https://yokonarabi-lab.github.io/sns-power-map/chatgpt/">GPT-6.2 Astra（ChatGPT）版</a>　<span class="k">解説と感想</span><a href="https://note.com/sky_yellowlens" rel="noopener">note の記事</a></p>
+</div>
+<article>
+<h1>SNS勢力図｜発信媒体の選び方と優先順位</h1>
+<div class="lead">
+<p>調査基準日：2026年11月30日<br>
+v3 は、ChatGPT による再検品 v1 を受けて直した版です（6工程のうちの工程6）。<br>
+【事実】は出典のある事実、【経験則】は出典のない運用上の傾向、【推測】は事実から導いた見立てです。[数字]は末尾の出典番号です。</p>
+</div>
+<h2>1. 結論</h2>
+<p>10媒体すべてを選び、noteを主軸（検証の全文を置く場所）にして、X・Instagram・Threadsで見つけてもらいます。<br>
+選外はありません。1年後に何人増えるかは予測できず、分かりません。</p>
+<h2>2. 媒体の優先順位</h2>
+<p>すべて選んだ理由：合計は延べ数で、作業時間に上限がないので、少しでも増加が見込める媒体は足すほど合計が増えるからです【推測】。</p>
+<p>数え方：選んだ媒体は、同じ日にゼロから始めます。数えるのは、開始から1年後の純増で、媒体ごとの数を合計します。同じ人がXとnoteの両方をフォローし続けていれば、延べ2件。途中で解除された分は、数に残りません。順位は、その媒体で直接増える分と、ほかの媒体のフォローを増やす分を合わせて付けました。有料プランは使わない前提です。順位は、使う媒体を絞るときの優先順です。</p>
+<div class="tbl"><table class="rank">
+<thead>
+<tr>
+<th>順位</th>
+<th>媒体</th>
+<th>使う形式</th>
+<th>役割</th>
+<th>力の配分</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>note</td>
+<td>長文（表・図・出典つきの検証全文）</td>
+<td>主軸</td>
+<td>2.5</td>
+<td>【事実】月に9,123万のブラウザが訪れる（2025年12月〜2026年5月 6か月間の平均。会員でない人も含み、国内だけの数字ではない）[3]。有料記事の売上は、「テクノロジー・AI活用」が+268.6%、「SNS・コンテンツ運用」が+258.7%（2025年1月1日〜2025年11月30日。前年の同じ期間との比較）[4]。1回以上読まれた記事の約40%は、公開から12か月たった後にも読まれている（2024年1月〜2024年12月の投稿が対象）[5]。【推測】増えるのは、検証を読み終えて次回も読みたい人のフォロー。全文を確かめられる場所があると、ほかの媒体でもシリーズをフォローする理由が1つ増える。1つだけ使うなら、全文を置けて、note内と検索の両方から見つかるnote。</td>
+</tr>
+<tr>
+<td>2</td>
+<td>X</td>
+<td>短文＋比較表の画像、スレッド</td>
+<td>入口</td>
+<td>1.5</td>
+<td>【事実】30代67.7%・40代57.0%が利用[1]。アプリの月間利用者の推計は4,300万[2]。利用者のうち自分でも投稿する人は、30代41.8%・40代34.3%（2026年1月）[22]。おすすめ欄には、フォローしていない人の投稿も、AIが採点して並ぶ（2026年1月公開）[19]。【推測】増えるのは、表1枚と結論1行をX内で読み、その場でフォローする人。自分でも発信している人の割合が、同じ調査[22]で比べたサービスの中でいちばん高く、投稿にリンクを置けるので、noteのフォローも増やせる。</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Instagram</td>
+<td>複数枚のスライド画像、リール</td>
+<td>入口</td>
+<td>1.5</td>
+<td>【事実】30代76.6%・40代67.1%が利用し、LINEとYouTubeを除けば最も高い[1]。アプリの月間利用者の推計は4,820万[2]。1投稿に20枚まで入る（確認2026年11月）[6]。【経験則】比較表をスライドにすると保存されやすい。【推測】増えるのは、リールやスライドを見て、Instagram内でフォローする人。投稿にリンクを置きにくく、ほかの媒体のフォローを増やす力は弱い。</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Threads</td>
+<td>短文、画像</td>
+<td>入口</td>
+<td>0.7</td>
+<td>【事実】30代14.7%・40代14.6%が利用（2026年1月。[1]とは別の調査）[22]。日本の利用者がThreadsに使う時間は、1年前の2.3倍（2026年7月報道）[7]。アプリの月間利用者の推計は1,670万で、月4日以下しか開かない人が比較的多い[2]。【経験則】おすすめ表示が中心で、ゼロからでも見られやすい。【推測】増えるのは、検証への問いかけを読んで、Threads内でフォローする人。Xの投稿を言い換えて使える。</td>
+</tr>
+<tr>
+<td>5</td>
+<td>YouTube</td>
+<td>長尺動画（画面収録＋声）、ショート</td>
+<td>補助</td>
+<td>2.0</td>
+<td>【事実】国内の18歳以上の月間視聴者は8,000万人超（2026年5月）[9]。30代94.0%・40代91.6%が利用[1]。【経験則】チャンネル登録は立ち上がりが遅いが、検索で長く見られる。【推測】増えるのは、文章を読まずに動画で確かめたい人のチャンネル登録。補うのは「読むより見たい人」に全編を届ける役。制作に手間がかかるぶん、配分は大きい。</td>
+</tr>
+<tr>
+<td>6</td>
+<td>TikTok</td>
+<td>ショート動画（YouTubeショート・リールと共用）</td>
+<td>入口</td>
+<td>0.5</td>
+<td>【事実】国内の月間の利用者は4,950万超（2026年5月末。TikTok と TikTok Lite の合計から重複を除く）[10]。30代44.7%・40代42.6%が利用[1]。月4日以下しか開かない人が比較的多い[2]。【推測】増えるのは、おすすめでショートを見て、その場でフォローする人。自分でも投稿する人の割合は低く、想定読者との重なりは小さい。</td>
+</tr>
+<tr>
+<td>7</td>
+<td>LINE（オープンチャットのみ）</td>
+<td>質問の受付、次のテーマの募集</td>
+<td>補助</td>
+<td>0.4</td>
+<td>【事実】LINEは30代97.9%・40代96.6%が使う[1]。オープンチャットは、LINE内の検索から入れて、ニックネームのまま運営でき、1部屋の定員は5,000人（申請で1万人）（2026年1月の解説）[11]。オープンチャットに参加している人の割合は、分からない。商業目的・広告目的の利用は、原則として禁止されている[24]。【推測】増えるのは、検証について聞きたい読者の参加。補うのは「質問できる場」。公式アカウントは、無料で送れるのが月200通まで[12]で、役割もメルマガと重なるので使わない。</td>
+</tr>
+<tr>
+<td>8</td>
+<td>メルマガ</td>
+<td>週1の編集便り（無料の検証の要点と、noteの全文へのリンクだけ）</td>
+<td>補助</td>
+<td>0.4</td>
+<td>【事実】2026年1月に調べた20〜60代の会社員・公務員・経営者（自営業を含む）4,000人のうち、65.5%が、仕事用か私用のアドレスで無料のメルマガを1通以上受信していた[13]。この発信に登録したい人がどれだけいるかは、この調査からは分からない。【推測】増えるのは、主にほかの媒体の読者の登録。補うのは「表示の仕組みに左右されない更新通知」。ペンネームで続けられる運用に限って選んだ（下の「メルマガの運用」の表）。</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Podcast</td>
+<td>長尺動画の音声を転用</td>
+<td>補助</td>
+<td>0.4</td>
+<td>【事実】月に1回以上聴く人は、30代20.4%・40代16.6%（2025年12月）[14]。【推測】表や図を、声だけでは伝えにくい。増えるのは、ながら聴きで追いたい読者のフォロー。補うのは「画面を見られない時間」。</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Facebook</td>
+<td>Instagramと同じリール・画像（ブランド名のページ）</td>
+<td>入口</td>
+<td>0.1</td>
+<td>【事実】30代37.4%・40代38.9%が利用[1]。個人アカウントには普段使っている名前の決まりがある[15]。公開するページにはブランド名を使える（検品の相手が、Metaの案内で確認）。【経験則】広告なしのページ投稿は、新規に届きにくい。【推測】増える見込みは、10媒体で最も小さい。ただ、Instagramと同じものを出せば手間はほとんど増えず、ゼロとは言えないので足す。</td>
+</tr>
+</tbody>
+</table></div>
+<p>[1]の利用率はすべて2025年12月の調査（13〜79歳）。[2]は2026年7月の値で、10代以上のモニターのスマホの記録からの推計です。各社の公表値とは数え方が違います。</p>
+<p>隣り合う順位は、次の理由で決めました【推測】。</p>
+<div class="tbl"><table class="wide">
+<thead>
+<tr>
+<th>比べた媒体</th>
+<th>上にした理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X と Instagram</td>
+<td>増加は同じくらいと見て、想定読者に届きやすいほうを上にした。利用者のうち自分でも発信する人は、Xが約35%、Instagramが約31%（[22]の全体値からの計算値）。Xは無料でも、表をその場で読んでフォローできる。有料プランの特典として公式が示しているのは、返信の上位表示[23]。無料だと年間の増加がどれだけ減るかは、分からない</td>
+</tr>
+<tr>
+<td>Instagram と Threads</td>
+<td>同じ調査[22]で、Instagramの利用率は30代54.9%・40代48.0%。Threadsの3倍以上。Threadsのプロフィールは、InstagramかFacebookのアカウントで作れる[8]ので、始める順は仕様では決まらない</td>
+</tr>
+<tr>
+<td>Threads と YouTube</td>
+<td>1年目は、文字の検証をそのまま出せて、1タップでフォローできるThreadsのほうが、直接のフォローが早く積み上がると見た【推測】。利用者のうち自分でも発信する人は、Threadsが約24%、YouTubeが約9%（[22]の全体値からの計算値）で、想定読者にも近い。利用者の数は、YouTubeがずっと多い</td>
+</tr>
+<tr>
+<td>YouTube と TikTok</td>
+<td>同じショートを出せるうえ、YouTubeには長尺と検索がある。30代・40代の利用率は約2倍[1]。自分でも発信する人は、TikTokが約14%（同じ計算値）</td>
+</tr>
+<tr>
+<td>LINE・メルマガ・Podcast</td>
+<td>3つとも、主にほかの媒体の読者に足してもらう媒体と見た。LINEのオープンチャットは、30〜40代のほとんどが使うアプリの中で検索から入れる[1][11]。質問できる場という、ほかの媒体にない参加の理由もあるので、先に足す。メルマガは、登録にメールアドレスの入力が要る。Substackには、発行者どうしが推薦し合う機能がある（2022年4月公表）[28]が、そこから何人が登録するかは分からないので、ほかの媒体からの登録を主に見込む。Podcastも、アプリの中で番組やエピソードを検索できる（確認2026年12月）[30]。ただ、表や図の比較は声だけでは伝えにくいので、最後に足す</td>
+</tr>
+</tbody>
+</table></div>
+<p>メルマガは、次の運用に限って選びました。</p>
+<div class="tbl"><table class="wide">
+<thead>
+<tr>
+<th>メルマガの運用</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>送るもの</td>
+<td>週1の編集便り。その週の検証の要点3行と、無料で読めるnoteの全文へのリンクだけ。広告、有料の記事や商品の案内、アフィリエイトのリンクは入れない</td>
+</tr>
+<tr>
+<td>配信の方法</td>
+<td>Substackの無料の配信。発行者の名前はペンネームにして、発信専用のメールアドレスで登録する。有料の購読は有効にしない</td>
+</tr>
+<tr>
+<td>法律【事実】</td>
+<td>特定電子メール法の表示の義務がかかるのは、営利を目的とする団体や、営業をしている個人が、自分や他人の営業の広告・宣伝のために送るメール。広告・宣伝をするサイトへ誘導するメールも入る。対象になると、送信者の正式な氏名か名称、住所などの表示が要る。サービス名やブランド名では、名前を表示したことにならない。住所は、リンク先に表示してもよい（2011年8月のガイドライン）[25]</td>
+</tr>
+<tr>
+<td>配信サービス【事実】</td>
+<td>Substackは、匿名で発行でき、プロフィールに出す情報を選べる。有料の購読を有効にすると、決済会社が本人の情報を求める。発行は無料（確認2026年12月）[26]。配信されたメールの末尾には、発行者の名前、Substack社の住所、配信停止のリンクが載っている（2026年の配信例。公式ヘルプに、末尾の住所の説明は見つからなかった）[27]。サービスによって決まりは違う。Mailchimpは、マーケティングのメールに、私書箱ではない住所と配信停止のリンクを求める（確認2026年12月）[29]</td>
+</tr>
+<tr>
+<td>判断【推測】</td>
+<td>発信者が有料の記事や商品を売らず、メールに広告や宣伝を入れない間は、法律の対象にあたらないと読んだ。読者に見える住所はSubstack社のものなので、本名と自宅の住所を出さずに続けられる。始める前に、自分あてに配信して、末尾の表示を確かめる。法律の読み方は僕の判断で、専門家の確認は受けていない</td>
+</tr>
+</tbody>
+</table></div>
+<h2>3. どんな人に届くか</h2>
+<p>届きやすいのは、30〜40代で、すでにnote・X・Instagramのどれかで発信していて、AIを仕事や発信に使い始めた人です【推測】。<br>
+国内でChatGPTを使う人は、推計で月2,670万（2026年5月。スマホアプリとブラウザの合算で、重複あり）。生成AIの6サービスを使う人は、2024年6月〜2026年5月の2年間に、30代で656%、40代で692%増えました[16]【事実】。</p>
+<p>知りたいことは3つと見ます【推測】。</p>
+<ol>
+<li>同じ依頼で、AIごとに答えがどう違うか</li>
+<li>どちらにお金を払う価値があるか</li>
+<li>自分の発信でそのまま使える依頼文と手順</li>
+</ol>
+<p>noteで「AI活用」「SNS運用」の有料記事の売上が伸びていること[4]は、この関心の傍証です。無料の記事でフォローがどれだけ増えるかは、ここからは分かりません。</p>
+<h2>4. 初めての人に届く経路</h2>
+<ol>
+<li>XかThreadsで、「同じ依頼文を2つのAIに渡したら、結論がここで割れた」という表1枚と結論1行の投稿を見る。次も見たい人は、その場でフォローする。</li>
+<li>Instagramでは、同じ内容を8〜10枚のスライドで見て、保存し、フォローする。</li>
+<li>もっと確かめたい人は、プロフィールや投稿のリンクから、noteの全文へ進む。依頼文の全文と出典が載っていて、自分でも試せる。noteでもフォローすれば、もう1件増える。</li>
+<li>フォローする理由は「同じ型の検証が続く」ことです。シリーズ名を固定し、最後に次回のテーマを予告します【経験則】。</li>
+</ol>
+<p>note内では、ハッシュタグやキーワードごとの記事一覧からも見つかります（確認2026年11月）[21]。公開から1年以上たった記事では、訪問の64%が検索からです[5]【事実】。1年目の新しい記事に、同じ割合は当てはめられません。</p>
+<p>Xでリンク入りの投稿が不利かどうかは、分かりません。運営側は不利に扱っていないと説明し（2026年7月）[17]、18の報道アカウントを調べた外部の分析は、リンク入りほど反応率が低いと報告しています（2026年4月）[18]。リンクは本文と返信の両方で試します。</p>
+<h2>5. 詳しい検証を最後まで読んだり見たりしてもらう方法</h2>
+<p>以下は【経験則】としての提案です。</p>
+<ul>
+<li>冒頭に結論と早見表を置く（どんな人はどちらを選ぶか）。</li>
+<li>依頼文と条件（日付、モデル、プラン）を先に示す。</li>
+<li>比べる項目を3〜5個に絞り、項目ごとに「A→B→違い→判定」を同じ順で繰り返す。</li>
+<li>回答は要点だけ抜き出して並べ、全文は記事の後半か別の記事に置く。</li>
+<li>図は1見出しに1枚。途中に「ここまでのまとめ」を入れる。</li>
+<li>最後に、自分で試すための依頼文と次回予告を置く。</li>
+</ul>
+<p>動画は、冒頭15秒で結論を言い、画面を左右に分けて同じ箇所を並べ、チャプターを付けます。</p>
+<h2>6. 最初に出す投稿</h2>
+<p>noteのタイトル案：「同じ依頼文を2つのAIに渡したら、『発信はどのSNSから始めるか』の答えはどこで割れたか」</p>
+<p>骨組み：①結論3行と早見表　②依頼文の全文と条件　③一致した点　④割れた点（表）　⑤出典の確かさの比較　⑥自分ならこう使い分ける　⑦依頼文の配布と次回予告</p>
+<p>同じ検証の紹介のしかた：</p>
+<div class="tbl"><table class="wide">
+<thead>
+<tr>
+<th>媒体</th>
+<th>紹介のしかた</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>X</td>
+<td>割れた点の表1枚と結論1行。続きを3投稿のスレッドにする</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>10枚のスライド（結論→違い3つ→依頼文の一部→noteへ）</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>意外だった違いを1つだけ書き、「どちら派？」と問いかける</td>
+</tr>
+<tr>
+<td>YouTube</td>
+<td>2つの回答を画面に並べて、声で解説（10分前後）＋ショート1本</td>
+</tr>
+<tr>
+<td>TikTok</td>
+<td>同じショート</td>
+</tr>
+<tr>
+<td>LINEオープンチャット</td>
+<td>比較結果への質問に答え、次に検証する条件を募る</td>
+</tr>
+<tr>
+<td>メルマガ</td>
+<td>要点3行と、noteの全文へのリンク（広告や有料の案内は入れない）</td>
+</tr>
+<tr>
+<td>Podcast</td>
+<td>動画の音声を使い、表は言葉で言い換える</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>Instagramと同じスライドとリール</td>
+</tr>
+</tbody>
+</table></div>
+<h2>7. 順位が変わる条件</h2>
+<ul>
+<li>XとInstagram：3か月たっても、Xの投稿がフォローしていない人にほとんど表示されないなら、入れ替えます【推測】。</li>
+<li>InstagramとThreads：スライド画像を毎回作れないなら、Threadsが3位です。</li>
+<li>ThreadsとYouTube：文章を読まない人のチャンネル登録が、Threadsのフォローを上回ると見るなら、YouTubeが4位です。</li>
+<li>3か月の場合：おすすめ表示で立ち上がりが早いX・Threads・TikTokが上がり、蓄積型のnote・YouTubeが下がります。1位X、2位Threads、3位note、YouTubeは6位以下です。Xは、noteがなくても、表1枚と結論1行で検証が完結し、その場でフォローできるからです【推測】。</li>
+<li>1年を超えて続ける場合：基準の1年では、YouTubeは5位です。2年目以降に、検索からのチャンネル登録が積み上がれば、2位の候補になります【推測】。</li>
+<li>LINEとメルマガ：オープンチャットに検索から人が来ない、または荒れるなら、メルマガが7位です。</li>
+<li>メルマガ：有料の記事や商品の案内をメールに入れるなら、送信者の正式な氏名の表示が要ります[25]。ペンネームの条件に合わないので、選外にして、配分の0.4はnoteに足します【推測】。</li>
+</ul>
+<h2>8. 候補以外の媒体</h2>
+<p>Pinterest。国内の月間の利用者数は1,280万人です（2025年3月。ニールセンの調査データにもとづく数字）[20]【事実】。スライド画像をリンク付きで置け、検索で長く見られます【経験則】。想定読者との相性は確認できていません。</p>
+<h2>調査の注記と実測時間</h2>
+<ul>
+<li>個別アカウントの運用実績、記憶、過去の会話は使っていません。</li>
+<li>工程1で開いたファイルは、依頼文v4だけです。工程3と工程5でChatGPT版の第3部を、工程4と工程6でChatGPTによる検品と再検品を読みました。</li>
+<li>Facebookページには、管理する人の主な所在国が表示されることがあります（Metaの2020年4月の発表）[31]。管理者の名前が出ないかどうかは、公式の資料で確認できていません。始める前に確認が必要です。</li>
+<li>実測時間：工程1は約11分、工程3は6分56秒、工程4は7分33秒、工程5は7分27秒。工程6は、対応の記録に書きます。</li>
+</ul>
+<h2>出典一覧</h2>
+<p>[1] 総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査報告書」（調査2025年12月、公表2026年6月26日）<br>
+<a href="https://www.soumu.go.jp/menu_news/s-news/01iicp01_02000130.html" rel="noopener">https://www.soumu.go.jp/menu_news/s-news/01iicp01_02000130.html</a><br>
+<a href="https://www.soumu.go.jp/main_content/001079136.pdf" rel="noopener">https://www.soumu.go.jp/main_content/001079136.pdf</a></p>
+<p>[2] ヴァリューズ「2026年最新｜SNSユーザー数ランキング」（2026年10月16日。対象2026年7月。アプリの月間利用者の推計）<br>
+<a href="https://www.valuesccg.com/news/20261016-12895/" rel="noopener">https://www.valuesccg.com/news/20261016-12895/</a></p>
+<p>[3] note株式会社 2026年11月期 第3四半期 決算説明資料（2026年10月。28ページ）<br>
+<a href="https://www2.jpx.co.jp/disc/52430/140120261006546608.pdf" rel="noopener">https://www2.jpx.co.jp/disc/52430/140120261006546608.pdf</a></p>
+<p>[4] note株式会社「note、約30万件の有料記事を分析」（2026年1月7日。カテゴリ別の売上は2025年1月1日〜2025年11月30日が対象）<br>
+<a href="https://www2.jpx.co.jp/disc/52430/140120260107529825.pdf" rel="noopener">https://www2.jpx.co.jp/disc/52430/140120260107529825.pdf</a></p>
+<p>[5] note株式会社「約1700万件のnote記事を追跡 ── 1年後も読まれ続ける記事の特徴を初公開 ──」（2026年3月10日）<br>
+<a href="https://note.jp/n/n7917dc1cdfe9" rel="noopener">https://note.jp/n/n7917dc1cdfe9</a></p>
+<p>[6] Instagramのカルーセル投稿が最大20枚に（gori.me の記事。公表年月は不明、確認2026年11月）<br>
+<a href="https://gori.me/facebook/instagram/154808" rel="noopener">https://gori.me/facebook/instagram/154808</a></p>
+<p>[7] Impress Watch「Threadsが3周年 国内利用は前年比2.3倍で『インスタとは違う』成長」（2026年7月2日）<br>
+<a href="https://www.watch.impress.co.jp/docs/news/2121668.html" rel="noopener">https://www.watch.impress.co.jp/docs/news/2121668.html</a></p>
+<p>[8] Instagramヘルプセンター「Threadsでプロフィールを作成する方法」（InstagramまたはFacebookのアカウントで作成できる。確認2026年12月）<br>
+<a href="https://help.instagram.com/1747515265645443/" rel="noopener">https://help.instagram.com/1747515265645443/</a></p>
+<p>[9] 博報堂DYホールディングス「プラットフォームと共創する「生活者インサイト」の捉え方 vol.5」（2026年11月19日。Googleの担当者の説明。数字の出典は「YouTube、IPSS、日本、2026年5月」）<br>
+<a href="https://www.hakuhodody-holdings.co.jp/news/topics/2026/11/6964.html" rel="noopener">https://www.hakuhodody-holdings.co.jp/news/topics/2026/11/6964.html</a></p>
+<p>[10] TikTok ニュースルーム（2026年9月29日。2026年5月末時点の数字）<br>
+<a href="https://newsroom.tiktok.com/tiktok-ad-awards-2026-japan5?lang=ja-JP" rel="noopener">https://newsroom.tiktok.com/tiktok-ad-awards-2026-japan5?lang=ja-JP</a></p>
+<p>[11] 楽天モバイル「LINEオープンチャットとは？参加・作成・招待方法や基本的な使い方などを解説」（2026年1月20日）<br>
+<a href="https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2026/00474/" rel="noopener">https://network.mobile.rakuten.co.jp/sumakatsu/contents/articles/2026/00474/</a></p>
+<p>[12] LINEヤフー for Business「LINE公式アカウント料金プラン」（確認2026年11月）<br>
+<a href="https://www.lycbiz.com/jp/service/line-official-account/plan/" rel="noopener">https://www.lycbiz.com/jp/service/line-official-account/plan/</a></p>
+<p>[13] ベンチマークジャパン「メールマガジン購読状況調査 2026年度版」（インターネット調査。2026年1月21日〜28日。事前調査4,000人、本調査600人。65.5%は事前調査の数字。公表2026年3月10日）<br>
+<a href="https://www.benchmarkemail.com/jp/blog/newslettersurvey2026/" rel="noopener">https://www.benchmarkemail.com/jp/blog/newslettersurvey2026/</a></p>
+<p>[14] オトナル・朝日新聞社「PODCAST REPORT IN JAPAN 第6回ポッドキャスト国内利用実態調査」（調査2025年12月、公表2026年2月25日）<br>
+<a href="https://otonal.co.jp/news/50748" rel="noopener">https://otonal.co.jp/news/50748</a></p>
+<p>[15] Meta 透明性センター「アイデンティティの表明における真正性」（確認2026年11月）<br>
+<a href="https://transparency.meta.com/ja-jp/policies/community-standards/authentic-identity-representation/" rel="noopener">https://transparency.meta.com/ja-jp/policies/community-standards/authentic-identity-representation/</a></p>
+<p>[16] ヴァリューズ「2026年 生成AIユーザー動向調査」（2026年10月9日。対象2024年6月〜2026年5月）<br>
+<a href="https://www.valuesccg.com/news/20261009-12838/" rel="noopener">https://www.valuesccg.com/news/20261009-12838/</a></p>
+<p>[17] The Free Press Journal の記事（2026年7月29日。Xの製品の責任者が、リンク入りの投稿を不利に扱う仕組みは1年以上前に外した、と説明したことを報じる。英語）<br>
+<a href="https://freepressjournal.in/tech/x-product-head-nikita-bier-confirms-link-penalty-removed-over-a-year-ago-tells-mark-zuckerberg-he-can-post-them-directly" rel="noopener">https://freepressjournal.in/tech/x-product-head-nikita-bier-confirms-link-penalty-removed-over-a-year-ago-tells-mark-zuckerberg-he-can-post-them-directly</a></p>
+<p>[18] GIGAZINE「Xでリンクを含む投稿はエンゲージメント率が下がることが18のメディアアカウントを対象にした調査で明らかに」（2026年4月10日）<br>
+<a href="https://gigazine.net/news/20260410-x-post-with-link-low-engagement-with-link/" rel="noopener">https://gigazine.net/news/20260410-x-post-with-link-low-engagement-with-link/</a></p>
+<p>[19] PC Watch「Xが『おすすめ』のアルゴリズム公開。GrokベースのAIがスコア付け」（2026年1月21日）<br>
+<a href="https://pc.watch.impress.co.jp/docs/news/2079670.html" rel="noopener">https://pc.watch.impress.co.jp/docs/news/2079670.html</a></p>
+<p>[20] コムニコ「日本国内・国外人気SNSユーザー数ランキング」（2026年11月2日更新の版。Pinterestの数字は「媒体資料よりニールセン調査データ」とある。2026年12月1日の版でも同じ）<br>
+<a href="https://www.comnico.jp/we-love-social/sns-users" rel="noopener">https://www.comnico.jp/we-love-social/sns-users</a></p>
+<p>[21] note ヘルプセンター（キーワードページとハッシュタグページの説明。確認2026年11月）<br>
+<a href="https://www.help-note.com/hc/ja/articles/62344323192857" rel="noopener">https://www.help-note.com/hc/ja/articles/62344323192857</a></p>
+<p>[22] NTTドコモ モバイル社会研究所「モバイル社会白書 2026年版」資料2-6、資料2-7（調査2026年1月。15〜79歳）と、同研究所の記事（2026年9月28日。図7「年代別Xの利用スタイル」）<br>
+<a href="https://www.moba-ken.jp/whitepaper/wp26/pdf/wp26-2-06.pdf" rel="noopener">https://www.moba-ken.jp/whitepaper/wp26/pdf/wp26-2-06.pdf</a><br>
+<a href="https://www.moba-ken.jp/whitepaper/wp26/pdf/wp26-2-07.pdf" rel="noopener">https://www.moba-ken.jp/whitepaper/wp26/pdf/wp26-2-07.pdf</a><br>
+<a href="https://www.moba-ken.jp/project/lifestyle/20260928.html" rel="noopener">https://www.moba-ken.jp/project/lifestyle/20260928.html</a></p>
+<p>[23] X ヘルプセンター「Xプレミアムについて」（確認2026年12月）<br>
+<a href="https://help.x.com/ja/using-x/x-premium" rel="noopener">https://help.x.com/ja/using-x/x-premium</a></p>
+<p>[24] LINEオープンチャット 禁止規定 第14項（制定2025年4月1日、改定2025年7月28日）<br>
+<a href="https://openchat-jp.line.me/other/prohibited_activities" rel="noopener">https://openchat-jp.line.me/other/prohibited_activities</a></p>
+<p>[25] 総務省・消費者庁「特定電子メールの送信等に関するガイドライン」（2011年8月。1〜2ページ、24〜27ページ）<br>
+<a href="https://www.caa.go.jp/policies/policy/consumer_transaction/specifed_email/pdf/110831kouhyou_2.pdf" rel="noopener">https://www.caa.go.jp/policies/policy/consumer_transaction/specifed_email/pdf/110831kouhyou_2.pdf</a></p>
+<p>[26] Substack ヘルプセンター「匿名で書けるか」の記事（英語。確認2026年12月）と、オーストラリアの eSafety コミッショナーによる Substack の解説（発行は無料、とある。英語。確認2026年12月）<br>
+<a href="https://support.substack.com/hc/en-us/articles/4406018394260-Can-I-write-anonymously-on-Substack" rel="noopener">https://support.substack.com/hc/en-us/articles/4406018394260-Can-I-write-anonymously-on-Substack</a><br>
+<a href="https://esafety.gov.au/key-topics/esafety-guide/substack" rel="noopener">https://esafety.gov.au/key-topics/esafety-guide/substack</a></p>
+<p>[27] Substack プライバシーポリシー（2026年5月14日更新。会社の住所の記載）と、配信されたメールの末尾を載せている記事（PubStack Success。英語。確認2026年12月）<br>
+<a href="https://substack.com/privacy" rel="noopener">https://substack.com/privacy</a><br>
+<a href="https://pubstacksuccess.substack.com/p/welcome-emails-substack" rel="noopener">https://pubstacksuccess.substack.com/p/welcome-emails-substack</a></p>
+<p>[28] Substack 公式ブログ「recommendations」（2022年4月12日。発行者どうしの推薦の機能。英語）<br>
+<a href="https://on.substack.com/p/recommendations" rel="noopener">https://on.substack.com/p/recommendations</a></p>
+<p>[29] Mailchimp ヘルプ「フッターの内容を編集する」にあたる記事（英語。確認2026年12月）<br>
+<a href="https://mailchimp.com/help/customize-your-footer-content/" rel="noopener">https://mailchimp.com/help/customize-your-footer-content/</a></p>
+<p>[30] Apple「Apple Podcast での検索」（配信者向けのヘルプ。確認2026年12月）<br>
+<a href="https://podcasters.apple.com/ja-jp/support/3686-search-on-apple-podcasts" rel="noopener">https://podcasters.apple.com/ja-jp/support/3686-search-on-apple-podcasts</a></p>
+<p>[31] Meta ニュースルーム（2020年4月22日。ページとアカウントの透明性についての発表。英語）<br>
+<a href="https://about.fb.com/news/2020/04/page-and-account-transparency/" rel="noopener">https://about.fb.com/news/2020/04/page-and-account-transparency/</a></p>
+</article>
+<div class="xlink">もう一方の成果物：<a href="https://yokonarabi-lab.github.io/sns-power-map/chatgpt/">GPT-6.2 Astra 版</a>　／　解説と感想：<a href="https://note.com/sky_yellowlens" rel="noopener">note の記事</a></div>
+<footer class="foot">
+<div class="brand"><span>Sky</span><span class="bar" aria-hidden="true"></span><span>Yellow Lens</span></div>
+<p>検証室：Claude Fable 5.2 vs GPT-6.2 Astra。同じお題、同じ依頼文で、ふたつの答えを並べて読み解く。記事は <a href="https://note.com/sky_yellowlens" rel="noopener">note</a> に。</p>
+<p>この文書は、AI の成果物をそのまま載せたもの。内容は 2026年11月30日時点の調査で、実際に発信して確かめたものではない。実在するアカウントの実績は、使っていない。</p>
+</footer>
+</main>
+</body>
+</html>
