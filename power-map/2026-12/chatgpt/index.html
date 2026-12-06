@@ -1,0 +1,5028 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生成AI勢力図〈2026年12月4日版〉 GPT-6.2 Astra 版｜Sky｜Yellow Lens</title>
+<meta name="description" content="生成AIサービス20の世界と日本の勢力図（利用者数の順位・課金状況・主力モデルと料金・機能・前回からの出来事）を、同じ依頼文で Claude Fable 5.2 と GPT-6.2 Astra に作ってもらった検証室の記録。GPT-6.2 Astra の成果物。">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="生成AI勢力図〈2026年12月4日版〉 GPT-6.2 Astra 版｜Sky｜Yellow Lens">
+<meta property="og:description" content="生成AIサービス20の世界と日本の勢力図（利用者数の順位・課金状況・主力モデルと料金・機能・前回からの出来事）を、同じ依頼文で Claude Fable 5.2 と GPT-6.2 Astra に作ってもらった検証室の記録。GPT-6.2 Astra の成果物。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://yokonarabi-lab.github.io/power-map/2026-12/chatgpt/">
+<meta property="og:image" content="https://yokonarabi-lab.github.io/power-map/2026-12/assets/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{--ink:#1E1E1E;--sub:#5C5C5C;--yellow:#F4C21B;--orange:#D9704A;--green:#1FA383;--rule:#D9D9D9;--soft:#F6F6F6;--bg:#FFFFFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter","Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:16px;line-height:1.95;letter-spacing:.03em;font-feature-settings:"kern";-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:#B5B5B5;text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.site-header{padding:26px 0 18px;border-bottom:1px solid var(--rule)}
+.brand{display:inline-flex;align-items:center;gap:.42em;font-family:"Inter",sans-serif;font-weight:500;font-size:17px;letter-spacing:.04em;text-decoration:none;color:var(--ink)}
+.brand .bar{display:inline-block;width:1px;height:1.05em;background:var(--yellow);transform:translateY(-.02em)}
+.site-header .nav{float:right;font-size:13px;color:var(--sub);margin-top:4px}
+.site-header .nav a{color:var(--sub);margin-left:14px}
+.doc-head{padding:44px 0 10px}
+.shelf{font-size:13px;color:var(--sub);letter-spacing:.06em;margin:0 0 14px}
+.model{font-family:"Inter",sans-serif;font-weight:700;font-size:30px;line-height:1.3;margin:0 0 6px;letter-spacing:.01em}
+.model .vs{font-weight:500;font-size:.6em;color:var(--sub);margin:0 .35em}
+.model .u{display:inline-block;border-bottom:.11em solid;padding-bottom:.08em;line-height:1.1}
+.model .u.claude{border-color:var(--orange)}
+.model .u.gpt{border-color:var(--green)}
+.theme{font-size:15px;color:var(--sub);margin:0 0 26px}
+.frame{background:var(--soft);border-left:3px solid var(--yellow);padding:16px 20px;font-size:14.5px;line-height:1.9;color:var(--ink);margin:0 0 40px}
+.frame p{margin:0 0 8px} .frame p:last-child{margin:0}
+.frame .k{color:var(--sub);margin-right:.5em}
+article h1{font-size:24px;line-height:1.55;margin:0 0 28px;letter-spacing:.02em;font-weight:700}
+article h2{font-size:21px;line-height:1.5;margin:56px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--ink);letter-spacing:.03em;font-weight:700}
+article h3{font-size:17.5px;line-height:1.6;margin:36px 0 10px;font-weight:700;letter-spacing:.03em}
+article h4{font-size:16px;line-height:1.6;margin:28px 0 8px;font-weight:700;letter-spacing:.03em}
+article p{margin:0 0 16px}
+article ul,article ol{padding-left:1.4em;margin:0 0 16px}
+article li{margin:0 0 8px}
+article li p{margin:0}
+article hr{border:0;border-top:1px solid var(--rule);margin:44px 0}
+article strong{font-weight:700}
+article blockquote{margin:0 0 16px;padding:0 0 0 16px;border-left:3px solid var(--rule);color:var(--sub)}
+article blockquote p{margin:0 0 8px}
+.tbl{overflow-x:auto;margin:0 0 24px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.7;letter-spacing:.02em}
+th{text-align:left;font-weight:700;font-size:12.5px;padding:8px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom;white-space:nowrap;background:var(--bg)}
+td{padding:10px 10px;border-bottom:1px solid var(--rule);vertical-align:top;min-width:6em}
+td a{word-break:break-all}
+article code{font-family:"SFMono-Regular",Menlo,Consolas,monospace;font-size:.92em;background:var(--soft);padding:.1em .35em;border-radius:3px}
+.foot{margin:72px 0 0;padding:28px 0 56px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--sub);line-height:1.9}
+.foot a{color:var(--sub)}
+.foot .brand{font-size:15px;margin-bottom:10px;color:var(--ink)}
+.xlink{margin:48px 0 0;padding:18px 20px;background:var(--soft);font-size:14.5px}
+.xlink a{font-weight:700}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .site-header .nav{float:none;display:block;margin-top:8px}
+  .site-header .nav a{margin:0 14px 0 0}
+  .model{font-size:26px}
+  article h1{font-size:21px}
+  article h2{font-size:19px}
+  article h3{font-size:16.5px}
+}
+@media print{.site-header .nav,.xlink{display:none} body{font-size:12.5px}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="https://yokonarabi-lab.github.io/power-map/2026-12/"><span>Sky</span><span class="bar" aria-hidden="true"></span><span>Yellow Lens</span></a>
+<nav class="nav" aria-label="ページ内の移動"><a href="https://yokonarabi-lab.github.io/power-map/2026-12/">生成AI勢力図</a><a href="https://note.com/sky_yellowlens" rel="noopener">note</a></nav>
+</div></header>
+<main class="wrap">
+
+<div class="doc-head">
+<p class="shelf">検証室｜生成AI勢力図〈2026年12月4日版〉</p>
+<p class="model"><span class="u gpt">GPT-6.2 Astra</span><span class="vs">版</span></p>
+<p class="theme">Claude Fable 5.2 vs GPT-6.2 Astra — 同じ依頼文で、生成AIサービスの世界と日本の勢力図を作ってもらった成果物</p>
+</div>
+<div class="frame">
+<p><span class="k">基準日</span>2026年12月4日。「前回（2026年10月26日）の版を土台に、30の候補から主要20を選び、利用者数で順位をつける。課金状況、主力モデルと料金、機能、前回からの出来事も整理する」という同じ依頼文を、同じ日に Claude Fable 5.2 と GPT-6.2 Astra に出した。上限は、1回目の調査から提出まで60分。</p>
+<p><span class="k">このページ</span>GPT-6.2 Astra の成果物。相手のAIの検品を2回受けて直した版で、本文・順位・判断は GPT-6.2 Astra が書いたまま。</p>
+<p><span class="k">もう一方</span><a href="https://yokonarabi-lab.github.io/power-map/2026-12/claude/">Claude Fable 5.2 版</a>　<span class="k">解説と感想</span><a href="https://note.com/sky_yellowlens/n/n69b1fd2833fc" rel="noopener">note の記事</a></p>
+</div>
+<article>
+<h1>生成AI勢力図｜2026年12月4日版（ChatGPT版）v3</h1>
+<p>今回の基準日・締切　2026年12月4日 9時00分（日本時間）｜前回の基準日　2026年10月26日｜対象期間　2026年10月27日〜12月4日 9時00分（日本時間）</p>
+<h2>A．分析の前提</h2>
+<p>世界の比較単位は、一般の人が使える個々の生成AIサービス。企業向け席数、API、基盤モデル、親アプリ全体は必要に応じて別掲した。世界は無料・有料を含む月間実利用（MAU）を軸に、地域と利用経路を確かめてから、週間実利用（WAU）、日間実利用（DAU）、Web訪問などで補った。同じ人が複数サービスを使うため合計は出していない。調査対象は10月27日〜12月4日午前9時（日本時間）までの公表分。前回の指標と比較できる場合だけ増減を読んだ。</p>
+<h2>A2．今回の要約</h2>
+<ul>
+<li>世界のアプリMAUは11月にChatGPT約12.3億、Gemini約3.82億、Claude約1.13億。同じ調査の10月から、それぞれ6.19%、41.47%、50.14%増えた。［調・資料1・資料2］</li>
+<li>主要20にMuse、Higgsfield、WorkBuddyが入り、Gamma、Hailuo AI、Grok Build〈旧Cursor〉が外れた。WorkBuddyは11月18日のTencent決算で日間利用者1,000万超が確認できた。［資料1・資料3・資料7・資料40］</li>
+<li>上位10で前回と順位を比べられるのはChatGPTだけで、両版とも1位。Claude 7→6、Microsoft Copilot 10→7、DeepSeek 6→8、Grok 8→9、Perplexity 9→10と配置の数字は変わった。5件とも10月版で隣接順を判断できず、実利用規模の順位変動は比較不可。</li>
+<li>最大の出来事は12月2日、ChatGPTの有料利用が個人・業務の合計で1億を超えたと明らかになったこと。同日、個人向けエージェントdotsが世界のPlus契約者にも開放された。［報・資料4・公資料18］</li>
+<li>日本の9月調査では「現在使っている」がChatGPT 33.5%、Gemini 33.1%。2サービスの差は6月の1.3ポイントから0.4ポイントに縮まった。国内全体でどちらが上かは判断できない。［調・資料9・資料80］</li>
+</ul>
+<h2>B．候補の基本情報</h2>
+<p>番号は候補を追跡するための固定番号。発祥はサービス・開発企業について確認できた範囲を示す。★は更新、指は指定、新は追加、未は一部または全部の再確認が終わっていない行。年を省いた日付は2026年。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>番号</th>
+<th>サービス</th>
+<th>主な用途</th>
+<th>開発・運営会社〈親会社〉</th>
+<th>発祥の国・地域</th>
+<th>本社所在の国・地域</th>
+<th>代表者・役職〈確認時点〉</th>
+<th>更新</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ChatGPT</td>
+<td>汎用対話・調査・作成</td>
+<td>OpenAI Group PBC〈OpenAI Foundationが支配〉［資料81］</td>
+<td>米国（2015年設立の米国拠点企業とする2023年資料。創業都市未確認）［資料82］</td>
+<td>米国・San Francisco［資料83］</td>
+<td>Sam Altman、CEO〈9/21〉［資料83］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gemini</td>
+<td>汎用AI・作成</td>
+<td>Google〈Alphabet〉［資料84］</td>
+<td>米国［資料85］</td>
+<td>米国・Mountain View［資料85］</td>
+<td>Sundar Pichai、Google・Alphabet CEO〈7/22発表、9/21確認〉［資料84］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Claude</td>
+<td>文章・調査・コード</td>
+<td>Anthropic PBC、親会社未確認［資料86］［資料87］</td>
+<td>米国（創業初期の公式拠点）［資料88］</td>
+<td>米国・San Francisco［資料87］</td>
+<td>Dario Amodei、共同創業者・CEO〈9/21〉［資料86］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Microsoft Copilot</td>
+<td>汎用対話・作業支援</td>
+<td>Microsoft［資料89］</td>
+<td>米国［資料89］</td>
+<td>米国・Redmond［資料89］</td>
+<td>Satya Nadella、会長・CEO〈9/21〉［資料89］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Grok</td>
+<td>対話・検索・画像動画</td>
+<td>SpaceXAI LLC〈SpaceX〉、旧xAI［資料90］［資料91］。サービス表記はGrok［資料23］</td>
+<td>米国、旧xAI設立史の精査未了</td>
+<td>親会社：米国・Starbase、子会社本社未確認［資料91］</td>
+<td>Elon Musk、親会社CEO・CTO・会長〈6/5資料、9/21確認〉。子会社代表未確認［資料91］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Perplexity</td>
+<td>検索・調査・作業支援</td>
+<td>Perplexity AI, Inc.、親会社未確認［資料92］</td>
+<td>未確認（米国本社・創業年は確認）［資料92］</td>
+<td>米国・San Francisco［資料92］</td>
+<td>現在の代表者・役職は提供企業の公式資料で未確認</td>
+<td>未</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Meta AI</td>
+<td>SNS内・単独の対話生成</td>
+<td>Meta Platforms［資料93］</td>
+<td>米国（母体Facebookの起源）［資料94］</td>
+<td>米国・Menlo Park［資料95］</td>
+<td>Mark Zuckerberg、会長・CEO〈2025年Form 10-K、9/21確認〉［資料95］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>8</td>
+<td>DeepSeek</td>
+<td>推論・対話・コード</td>
+<td>杭州深度求索人工智能基础技术研究有限公司、親会社構造未確認［資料96］</td>
+<td>中国・杭州［資料96］</td>
+<td>中国・杭州、正式本社所在地は未確認［資料96］</td>
+<td>未確認。梁文鋒の創業者表記を現在CEOの証拠に代用しない</td>
+<td>未</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Doubao〈豆包〉</td>
+<td>中国語汎用AI</td>
+<td>北京春田知韵科技有限公司〈ByteDance〉［資料97］［資料98］</td>
+<td>中国［資料97］</td>
+<td>運営法人は中国・北京。親会社は単一世界本社なしとの2023年説明、最新体制未確認［資料98］［資料99］</td>
+<td>梁汝波、親会社会長〈9/21〉［資料97］。CEOは2023年資料［資料99］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Qwen〈千問、一般向け〉</td>
+<td>汎用AI・作業支援</td>
+<td>Alibaba系列。海外アプリ提供法人はNTH POWER GLOBAL TECH SINGAPORE PTE. LTD.［資料100］［資料101］</td>
+<td>中国、Alibabaは杭州創業［資料100］</td>
+<td>グループ：中国、正式本社原典未確認／海外提供法人：シンガポール［資料100］［資料101］</td>
+<td>Eddie Wu〈呉泳銘〉、親会社Director・CEO〈9/21〉［資料100］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Kimi</td>
+<td>対話・検索・資料作成</td>
+<td>Moonshot AI〈月之暗面〉、親会社未確認［資料102］</td>
+<td>中国［資料102］</td>
+<td>中国・北京［資料102］</td>
+<td>現在の代表者・役職は提供企業の公式資料で未確認</td>
+<td>未</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Vibe〈旧Le Chat〉</td>
+<td>対話・調査・業務・コード</td>
+<td>Mistral AI、独立企業［資料103］［資料104］</td>
+<td>フランス［資料105］</td>
+<td>フランス［資料104］</td>
+<td>Arthur Mensch、共同創業者・CEO〈9/21〉［資料105］［資料104］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Character.AI</td>
+<td>キャラクター対話・音声</td>
+<td>Character Technologies Inc.、親会社未確認［資料106］</td>
+<td>米国、法人設立地と創業地の個別確認は未了［資料106］</td>
+<td>米国・Silicon Valley［資料106］</td>
+<td>Colin Adams、CEO〈12/2の公式発表〉［資料60］</td>
+<td>★・未</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Gemini Notebook〈旧NotebookLM〉</td>
+<td>資料に基づく調査・学習</td>
+<td>Google〈Alphabet〉［資料107］</td>
+<td>米国・Google製品［資料107］</td>
+<td>米国・Mountain View［資料85］</td>
+<td>Sundar Pichai、運営Google・親Alphabet CEO〈7/22発表、9/21確認〉［資料84］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Midjourney</td>
+<td>画像・画像起点の動画</td>
+<td>Midjourney, Inc.、独立運営［資料108］</td>
+<td>米国とされるが創業地一次資料未確認</td>
+<td>米国・San Francisco拠点との報道、公式は米英の分散組織。単一本社未確認［資料108］［資料109］</td>
+<td>現在の代表者・役職は提供企業の公式資料で未確認</td>
+<td>未</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Adobe Firefly</td>
+<td>画像・動画・音声・音楽</td>
+<td>Adobe Inc.［資料110］［資料111］</td>
+<td>米国・California［資料112］</td>
+<td>米国・San Jose［資料112］</td>
+<td>Anil Chakravarthy、President・CEO〈12/1就任〉［資料36］</td>
+<td>★・未</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Leonardo.Ai</td>
+<td>画像・動画生成編集</td>
+<td>Leonardo Interactive Pty Ltd T/A Leonardo.Ai〈Canva〉［資料113］［資料114］</td>
+<td>オーストラリア［資料115］</td>
+<td>オーストラリア・Sydney［資料115］</td>
+<td>JJ Fiasson、共同創業者・CEO〈5/5更新、9/21確認〉［資料116］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Ideogram</td>
+<td>画像・文字入りデザイン</td>
+<td>Ideogram AI、親会社未確認［資料117］</td>
+<td>カナダ［資料117］</td>
+<td>カナダ・Toronto／米国・San Francisco、公式内に本社表記の揺れ［資料117］</td>
+<td>Mohammad Norouzi、共同創業者・CEO〈6/3発表、9/21確認〉［資料117］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Runway</td>
+<td>画像・動画・音声</td>
+<td>Runway、親会社未確認［資料118］［資料119］</td>
+<td>米国［資料119］</td>
+<td>米国・New Yorkは2023年資料、現在は複数拠点を記載［資料119］</td>
+<td>Cristóbal Valenzuela、共同創業者・共同CEO〈6/29発表、9/21確認〉。他の共同CEO未確認［資料118］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Kling AI〈可灵AI〉</td>
+<td>画像・音声付き動画</td>
+<td>Kuaishou Technology〈快手科技〉［資料120］</td>
+<td>中国［資料120］</td>
+<td>中国・北京［資料121］</td>
+<td>Cheng Yixiao〈程一笑〉、共同創業者・会長・CEO〈9/21〉［資料122］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Hailuo AI</td>
+<td>動画・画像</td>
+<td>MiniMax Group Inc.グループ［資料123］［資料124］</td>
+<td>中国［資料123］</td>
+<td>中国・上海。持株会社登記はケイマン［資料123］</td>
+<td>Yan Junjie〈閆俊傑〉、創業者・会長・CEO・CTO〈9/21〉［資料124］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Pika</td>
+<td>動画中心の生成制作</td>
+<td>Mellis, Inc.〈Pika〉、親会社未確認［資料125］</td>
+<td>米国［資料126］［資料127］</td>
+<td>米国・Palo Alto拠点、本社の単一性未確認［資料127］</td>
+<td>現在の代表者・役職は提供企業の公式資料で未確認</td>
+<td>未</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Suno</td>
+<td>楽曲生成・編集</td>
+<td>Suno, Inc.、親会社未確認［資料128］</td>
+<td>未確認（米国Cambridge拠点は確認）［資料129］</td>
+<td>米国・Cambridge, Massachusetts［資料129］</td>
+<td>現在の代表者・役職は提供企業の公式資料で未確認</td>
+<td>未</td>
+</tr>
+<tr>
+<td>24</td>
+<td>ElevenLabs</td>
+<td>音声・音楽・統合制作</td>
+<td>Eleven Labs Inc.〈米Delaware法人、日本向け契約主体〉、親会社未確認［資料130］［資料131］</td>
+<td>英国・London［資料132］</td>
+<td>英国・London HQ、米国拠点もあり［資料133］</td>
+<td>Mati Staniszewski、CEO〈9/21〉［資料134］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Canva生成AI〈Canva AI／Magic Studio〉</td>
+<td>デザイン・資料作成</td>
+<td>Canva、親会社未確認［資料135］</td>
+<td>オーストラリア［資料136］</td>
+<td>オーストラリア・Sydney、Surry Hills［資料137］</td>
+<td>Melanie Perkins、共同創業者・CEO〈9/21〉［資料135］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Notion AI</td>
+<td>文書・社内検索・エージェント</td>
+<td>Notion Labs, Inc.、親会社未確認［資料138］</td>
+<td>米国（母体初版はSF、後に京都で再構築。AI固有の開発国は未確認）［資料139］</td>
+<td>米国・San Francisco［資料138］</td>
+<td>Ivan Zhao、共同創業者・CEO〈5/27公式発表、9/21確認〉［資料140］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Gamma</td>
+<td>スライド・文書・サイト</td>
+<td>Gamma、親会社未確認［資料141］</td>
+<td>米国・San Francisco［資料141］</td>
+<td>米国・San Francisco［資料141］</td>
+<td>Grant Lee、共同創業者・CEO〈9/21〉［資料142］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Grok Build〈旧Cursor〉</td>
+<td>コード作成・作業エージェント</td>
+<td>Anysphere, Inc.〈SpaceX〉。8/14買収完了［資料143］［資料144］。製品の改称［資料25］</td>
+<td>未確認（米国拠点）［資料145］</td>
+<td>米国・San Francisco所在、本社特定は補助資料［資料145］</td>
+<td>現在の代表者・役職は提供企業の公式資料で未確認</td>
+<td>★・未</td>
+</tr>
+<tr>
+<td>29</td>
+<td>GitHub Copilot</td>
+<td>コード生成・作業エージェント</td>
+<td>GitHub〈Microsoft〉［資料146］［資料147］</td>
+<td>米国企業GitHub・OpenAIの共同開発、開発地点未確認［資料148］</td>
+<td>米国、本社都市の再確認未了</td>
+<td>GitHubの現代表は未確認。親会社MicrosoftはSatya Nadella、会長・CEO〈9/21〉［資料89］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Replit Agent等の生成AI機能</td>
+<td>アプリ作成・実行・検証</td>
+<td>Replit, Inc.、親会社未確認［資料149］</td>
+<td>母体はヨルダンで着想・個人開発、米国で事業開始・法人化。AI固有の起点とは別［資料150］［資料151］</td>
+<td>米国、現本社都市未確認［資料152］</td>
+<td>Amjad Masad、創業者・CEO〈9/21〉［資料149］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Agent i</td>
+<td>生活情報の検索・予約等の支援</td>
+<td>LINEヤフー〈Aホールディングスが親会社〉［資料10・資料37］</td>
+<td>日本［資料10］</td>
+<td>日本［資料37］</td>
+<td>出澤剛、代表取締役社長 CEO〈12/5閲覧、締切直前の同一性未確認〉［資料37］</td>
+<td>指</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Higgsfield</td>
+<td>画像・映像生成、既存映像の編集</td>
+<td>Higgsfield、親会社未確認［資料7・資料33］</td>
+<td>米国・カザフスタン両国に事業基盤。創業地の単一特定は未確認［資料7］</td>
+<td>米国サンフランシスコ拠点、カザフスタンにも開発体制［資料7］</td>
+<td>Alex Mashrabov、共同創業者・CEO〈10/23公表〉［資料7］</td>
+<td>指</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Muse</td>
+<td>生活の調査・予約・作業代行</td>
+<td>Meta Platforms［資料28・資料29］</td>
+<td>米国［資料28・資料94］</td>
+<td>米国［資料95］</td>
+<td>Mark Zuckerberg、Meta会長・CEO〈同社2025年Form 10-K〉［資料95］</td>
+<td>新</td>
+</tr>
+<tr>
+<td>34</td>
+<td>WorkBuddy</td>
+<td>文書・業務を実行するAIアシスタント</td>
+<td>Tencent（騰訊）グループ［資料40］</td>
+<td>中国［資料40］</td>
+<td>中国、運営法人の本社原典未確認</td>
+<td>会社が公表する当該サービス運営法人の現代表は未確認</td>
+<td>新</td>
+</tr>
+<tr>
+<td>35</td>
+<td>LingGuang〈蚂蚁灵光〉</td>
+<td>対話・作業の支援、ミニアプリ作成</td>
+<td>Ant Group［資料41］</td>
+<td>中国［資料41］</td>
+<td>中国、運営法人の正式な本社所在地未確認</td>
+<td>運営法人の現代表は未確認</td>
+<td>新</td>
+</tr>
+<tr>
+<td>36</td>
+<td>SBI証券チャットサポート</td>
+<td>証券サービスの問い合わせ・手続き案内</td>
+<td>SBI証券〈SBIグループ〉、Ridge-iと共同開発［資料42］</td>
+<td>日本［資料42］</td>
+<td>日本［資料42］</td>
+<td>髙村正人、SBI証券代表取締役社長〈11/2発表〉［資料42］</td>
+<td>新</td>
+</tr>
+<tr>
+<td>37</td>
+<td>小豆〈Xiaodou〉</td>
+<td>予定管理・各種サービスの操作を支援する個人AI</td>
+<td>Doubaoチーム／ByteDance系［資料69］</td>
+<td>中国［資料69］</td>
+<td>中国、個別運営法人の本社は未確認［資料69］</td>
+<td>提供企業が公表する子会社代表は未確認</td>
+<td>新</td>
+</tr>
+</tbody>
+</table></div>
+<h2>C．主要20の選定結果</h2>
+<p>37候補（固定30、継続なし、指定2、今回追加5）から、活動期間の分かる人数を優先し、Web・アプリ・組み込みの観測漏れを補った。選定理由はサービスに固有の証拠に限った。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>番号</th>
+<th>候補</th>
+<th>結果</th>
+<th>選定・非選定の理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>ChatGPT</td>
+<td>選定</td>
+<td>世界アプリMAU約12.3億、全経路WAU12億超。［調・資料1］［公・資料171］［報・資料4］</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gemini</td>
+<td>選定</td>
+<td>会社公表のMAU10億超と11月のモバイル増の両方を確認。［資料5・資料1］</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Claude</td>
+<td>選定</td>
+<td>アプリ1億超に加え、Webは10月に12.9億訪問。［資料1・資料3］</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Microsoft Copilot</td>
+<td>選定</td>
+<td>10月の世界アプリ榜1億5,246万。一般・職場の範囲差を留保して採用。［資料2］</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Grok</td>
+<td>選定</td>
+<td>XでのGrok利用を含む1億1,700万MAU、専用アプリも把握できる。［資料91・資料2］</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Perplexity</td>
+<td>選定</td>
+<td>検索とエージェントを含む1億超MAUの報道を、アプリ・Webで補う。［資料153・資料2・資料3］</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Meta AI</td>
+<td>選定</td>
+<td>他のMetaアプリ内を含め月間10億超。親アプリ利用者全体は除外。［資料154・資料6］</td>
+</tr>
+<tr>
+<td>8</td>
+<td>DeepSeek</td>
+<td>選定</td>
+<td>アプリ1億4,125万、Webも大きい。モデルのダウンロードは除外。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Doubao〈豆包〉</td>
+<td>選定</td>
+<td>中国を中心に11月アプリ約3.51億。［資料1］</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Qwen〈千問、一般向け〉</td>
+<td>選定</td>
+<td>アプリと全経路の双方に数億規模の根拠がある。［資料2・資料155］</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Kimi</td>
+<td>選定</td>
+<td>10月アプリ2,435万、Web月間2,962万訪問。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Vibe〈旧Le Chat〉</td>
+<td>非選定</td>
+<td>旧Le Chatと現Vibeは同じ候補。アプリ・開発環境を含む全経路の月間人数は未確認。［資料156］</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Character.AI</td>
+<td>選定</td>
+<td>10月世界アプリ1,837万とWebの継続利用。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Gemini Notebook〈旧NotebookLM〉</td>
+<td>選定</td>
+<td>資料特化型で独立したWeb・アプリ規模を確認。［資料2・資料3・資料157］</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Midjourney</td>
+<td>非選定</td>
+<td>Discordコミュニティの参加数では月間の生成利用を判定できない。Web・支出資料だけで上位境界を超えるとは決められない。［資料12・資料158］</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Adobe Firefly</td>
+<td>非選定</td>
+<td>10月Webは3,170万訪問［調・資料3］。専用Webの6月約2,004万訪問に対し、Photoshop等からの実利用は未確認。Adobe全体の人数は使えない。［資料158・資料111］</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Leonardo.Ai</td>
+<td>非選定</td>
+<td>独立製品の利用規模とCanva内利用を分けられない。直近の製品別MAU未確認。［資料159・資料158］</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Ideogram</td>
+<td>非選定</td>
+<td>モデル・サービスの提供は確認。画質やモデル数から利用人数は推定できず、直近の単独MAU未確認。［資料160］</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Runway</td>
+<td>非選定</td>
+<td>WebとAPI・制作環境で活動が分かれる。制作本数を人数へ換算できず、現在の製品別MAU未確認。［資料161・資料118］</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Kling AI〈可灵AI〉</td>
+<td>選定</td>
+<td>アプリ820万と累計作成者6,000万超を区別できる。［資料2・資料162］</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Hailuo AI</td>
+<td>非選定</td>
+<td>脱落。2025年1〜9月の単独平均MAU564.8万は有力だが古い。それ以降の全社顧客数では補えない。［資料123・資料163］</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Pika</td>
+<td>非選定</td>
+<td>当該製品の直近の実利用人数を確認できず、ユーザー累計等からの換算も採らない。［資料164・資料126］</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Suno</td>
+<td>選定</td>
+<td>10月のアプリ2,116万とWeb利用が両方大きい。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>24</td>
+<td>ElevenLabs</td>
+<td>選定</td>
+<td>10月の世界Webで4,391万訪問。音声生成という専門領域に独立の使用経路がある。［資料3］</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Canva生成AI〈Canva AI／Magic Studio〉</td>
+<td>非選定</td>
+<td>AI利用7,500万との報道に集計期間・根拠の明示がない。Canva全体の人数や生成回数をAI機能のMAUにできない。［資料165・資料135］</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Notion AI</td>
+<td>非選定</td>
+<td>Notionアプリの10月MAUはNotion AI専用の人数を表さない。AI機能別の人数未確認。［資料2・資料138］</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Gamma</td>
+<td>非選定</td>
+<td>脱落。登録1億超と10月Web2,081万訪問。Higgsfieldは同じWeb系列で4,989万訪問、Museには月間実利用の裏づけがある。［資料38・資料3・資料1］</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Grok Build〈旧Cursor〉</td>
+<td>非選定</td>
+<td>3月公表のDAU100万超、10月Web2,456万訪問。WorkBuddyのWeb2,439万訪問とは近い。両者の製品内利用はWebで捉えきれないため、新しく日次活動の規模が確認できたWorkBuddyを選んだ。［資料166・資料3・資料25・資料40］</td>
+</tr>
+<tr>
+<td>29</td>
+<td>GitHub Copilot</td>
+<td>選定</td>
+<td>GitHub全体と別に、Copilot自身の利用実績・モデル別月間利用を確認。［資料167・資料11］</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Replit Agent等の生成AI機能</td>
+<td>非選定</td>
+<td>開発を行う累計規模との紹介は大きいが集計期間・数字に幅があり、Replit本体とAgent実利用を分け切れない。［資料168・資料158］</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Agent i</td>
+<td>非選定</td>
+<td>指定候補。国内5月623万MAUはF参考に掲載。世界の直近総数は未確認で、親アプリの利用を補わない。［資料10・資料43］</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Higgsfield</td>
+<td>選定</td>
+<td>指定候補から新規選定。4,000万超の利用実績と10月の世界Web4,989万訪問が両立。［資料7・資料3］</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Muse</td>
+<td>選定</td>
+<td>11月のアプリMAU2,297万、前月比83.10%増で追加・選定。Meta AIやモデル名Muse Wonderと区別。［資料1・資料28］</td>
+</tr>
+<tr>
+<td>34</td>
+<td>WorkBuddy</td>
+<td>選定</td>
+<td>Tencentが11/18にDAU1,000万超と公表。11月中国アプリMAU710万（前月比25.32%増）、10月世界Web2,439万訪問。企業PC・アプリを横断する月間実人数は未確認だが、スマホ以外でも使われる規模を日次公表値が支える。［資料40・資料1・資料3・資料260］</td>
+</tr>
+<tr>
+<td>35</td>
+<td>LingGuang〈蚂蚁灵光〉</td>
+<td>非選定</td>
+<td>11月の中国アプリ146万、前月比140.07%増で追加。伸びは大きいが絶対数は主要20の境界より小さい。［資料1・資料41］</td>
+</tr>
+<tr>
+<td>36</td>
+<td>SBI証券チャットサポート</td>
+<td>非選定</td>
+<td>10/30に提供を始めた日本の新規サービス。対象期間に合う一方、生成AIチャット単独の利用者数は未確認。証券口座数は含めない。［資料42］</td>
+</tr>
+<tr>
+<td>37</td>
+<td>小豆〈Xiaodou〉</td>
+<td>非選定</td>
+<td>固定候補Doubaoのチームが独立アプリを11/24から招待制公開ベータとして提供。親の3.51億を転用せず、単独利用数が未確認のため選外。［資料69・資料1］</td>
+</tr>
+</tbody>
+</table></div>
+<p>新規はMuse、Higgsfield、WorkBuddy。脱落はGamma、Hailuo AI、Grok Build。Museは単独のアプリMAU、Higgsfieldは利用実績と世界Web、WorkBuddyは製品単独のDAUが選定を支えた。Gammaは登録累計が中心、Hailuoは平均MAUの観測が古い。Grok Buildの10月Webは更新したが、日次利用の最新水準は確認できなかった。脱落は利用者減少を意味しない。［資料1・資料3・資料7・資料8・資料25・資料40・資料123・資料166・資料169］</p>
+<h2>D．世界の利用規模・勢力図</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>順位〈根拠区分〉</th>
+<th>前回順位</th>
+<th>変動</th>
+<th>サービス〈運営会社・国〉</th>
+<th>利用規模の数値</th>
+<th>指標・範囲</th>
+<th>時点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1位〈推定・B〉</td>
+<td>1位</td>
+<td>→</td>
+<td>ChatGPT〈OpenAI・米国〉</td>
+<td>約12.3億［調・資料1］／12億超［公・資料171］［報・資料4］</td>
+<td>世界アプリMAU／全経路WAU。週・月の重複処理は別</td>
+<td>2026/11／10/21公式、12/2報道。観測週未確認</td>
+</tr>
+<tr>
+<td>2位〈推定・B〉</td>
+<td>2位</td>
+<td>比較不可</td>
+<td>Gemini〈Google・米国〉</td>
+<td>10億超［公・資料5］／約3.82億［調・資料1］</td>
+<td>Geminiアプリの世界MAU（会社集計）／外部推計のモバイルMAU。Google検索のAI機能は除外</td>
+<td>2026年7〜9月期決算時の説明、対象月未確認／2026/11</td>
+</tr>
+<tr>
+<td>3位〈推定・B〉</td>
+<td>3位</td>
+<td>比較不可</td>
+<td>Meta AI〈Meta・米国〉</td>
+<td>10億超［公・資料154］／4,529万訪問［調・資料3］</td>
+<td>Metaアプリ内を含む月間利用者／meta.aiの世界Web月間訪問。直近決算の親アプリ群全体は除外［公・資料6］</td>
+<td>観測月未確認（2025年10月公表）／2026/10</td>
+</tr>
+<tr>
+<td>4位〈推定・B〉</td>
+<td>4位</td>
+<td>比較不可</td>
+<td>Doubao〈北京春田知韵・中国〉</td>
+<td>約3.51億［調・資料1］</td>
+<td>中国アプリを対象にした11月の活動推計。中国国内ランキング掲載。海外の関連製品を足さない</td>
+<td>2026/11</td>
+</tr>
+<tr>
+<td>5位〈推定・C〉</td>
+<td>5位</td>
+<td>比較不可</td>
+<td>Qwen〈Alibaba系・中国、海外提供法人はシンガポール〉</td>
+<td>3億超［公・資料155］／2億7,877万［調・資料2］</td>
+<td>一般向け全プラットフォームMAU／世界榜のアプリMAU。Qwenモデルを使う他社は除外</td>
+<td>2026/2／2026/10</td>
+</tr>
+<tr>
+<td>6位〈推定・C〉</td>
+<td>7位</td>
+<td>比較不可</td>
+<td>Claude〈Anthropic・米国〉</td>
+<td>約1.13億［調・資料1］／12.9億訪問［調・資料3］</td>
+<td>世界アプリMAU／世界Web月間訪問。APIは別</td>
+<td>2026/11／2026/10</td>
+</tr>
+<tr>
+<td>7位〈推定・C〉</td>
+<td>10位</td>
+<td>比較不可</td>
+<td>Microsoft Copilot〈Microsoft・米国〉</td>
+<td>1億5,246万［調・資料2］／3,120万訪問［調・資料3］</td>
+<td>世界アプリ榜「Copilot／Microsoft」／Web月間訪問。個人・業務の重複や内訳は未確認</td>
+<td>ともに2026/10</td>
+</tr>
+<tr>
+<td>8位〈推定・C〉</td>
+<td>6位</td>
+<td>比較不可</td>
+<td>DeepSeek〈杭州深度求索・中国〉</td>
+<td>1億4,125万［調・資料2］／4億7,861万訪問［調・資料3］</td>
+<td>世界アプリMAU／世界Web月間訪問。APIドメイン別</td>
+<td>ともに2026/10</td>
+</tr>
+<tr>
+<td>9位〈推定・C〉</td>
+<td>8位</td>
+<td>比較不可</td>
+<td>Grok〈SpaceX AI・米国（親会社）〉</td>
+<td>1億1,700万［公・資料91］／7,028万［調・資料2］／2億918万訪問［調・資料3］</td>
+<td>Grok・X内GrokのMAU／世界アプリMAU／Web月間訪問。X利用者総数は除外</td>
+<td>2026/3/31／後の2値は2026/10</td>
+</tr>
+<tr>
+<td>10位〈推定・C〉</td>
+<td>9位</td>
+<td>比較不可</td>
+<td>Perplexity〈Perplexity AI・米国〉</td>
+<td>1億超［報・資料153］／2,098万［調・資料2］／9,074万訪問［調・資料3］</td>
+<td>検索・エージェント全体のMAU報道／アプリMAU／Web月間訪問</td>
+<td>全経路の対象月未確認（4月報道）／ともに2026/10</td>
+</tr>
+<tr>
+<td>11位〈推定・C〉</td>
+<td>11位</td>
+<td>比較不可</td>
+<td>Gemini Notebook〈Google・米国〉</td>
+<td>3,000万超［公・資料157］／1,914万［調・資料2］／2億3,055万訪問［調・資料3］</td>
+<td>利用者（期間未詳）／アプリMAU／Web月間訪問。旧NotebookLMを継承</td>
+<td>利用者の観測時点未確認／ともに2026/10</td>
+</tr>
+<tr>
+<td>12位〈推定・C〉</td>
+<td>12位</td>
+<td>比較不可</td>
+<td>Character.AI〈Character Technologies・米国〉</td>
+<td>1,837万［調・資料2］／1億7,937万訪問［調・資料3］</td>
+<td>世界アプリMAU／Web月間訪問</td>
+<td>ともに2026/10</td>
+</tr>
+<tr>
+<td>13位〈推定・C〉</td>
+<td>13位</td>
+<td>比較不可</td>
+<td>Suno〈Suno・米国〉</td>
+<td>2,116万［調・資料2］／8,613万訪問［調・資料3］</td>
+<td>世界アプリMAU／Web月間訪問</td>
+<td>ともに2026/10</td>
+</tr>
+<tr>
+<td>14位〈推定・C〉</td>
+<td>14位</td>
+<td>比較不可</td>
+<td>Kimi〈Moonshot AI・中国〉</td>
+<td>2,435万［調・資料2］／2,962万訪問［調・資料3］</td>
+<td>世界アプリMAU／Web月間訪問</td>
+<td>ともに2026/10</td>
+</tr>
+<tr>
+<td>15位〈推定・C〉</td>
+<td>—</td>
+<td>新</td>
+<td>WorkBuddy〈Tencent・中国〉</td>
+<td>1,000万超［公・資料40］／710万［調・資料1］／2,439万訪問［調・資料3］</td>
+<td>製品DAU（対象経路・重複処理の詳細未確認）／中国アプリMAU／世界Web月間訪問</td>
+<td>DAU観測日未確認（11/18公表）／2026/11／2026/10</td>
+</tr>
+<tr>
+<td>16位〈推定・C〉</td>
+<td>—</td>
+<td>新</td>
+<td>Muse〈Meta・米国〉</td>
+<td>2,297万［調・資料1］／4,747万訪問［調・資料3］</td>
+<td>世界アプリMAU／Web月間訪問。汎用アシスタントMeta AIとは別サービス</td>
+<td>2026/11／2026/10</td>
+</tr>
+<tr>
+<td>17位〈推定・C〉</td>
+<td>15位</td>
+<td>比較不可</td>
+<td>GitHub Copilot〈GitHub・米国〉</td>
+<td>5,000万［公・資料167］／300万［公・資料11］</td>
+<td>Copilot利用者（集計期間未詳）／内数のMAI Code Flash利用者。Microsoft全体・GitHub本体を除外</td>
+<td>全体の観測期間未確認／2026/9（10/28発表の前月）</td>
+</tr>
+<tr>
+<td>18位〈推定・C〉</td>
+<td>—</td>
+<td>新</td>
+<td>Higgsfield〈Higgsfield・米国拠点〉</td>
+<td>4,000万超［公・資料7］／4,989万訪問［調・資料3］</td>
+<td>会社の利用実績（報道では登録）／世界Web月間訪問。訪問は繰り返しを含む</td>
+<td>利用実績の観測日未確認（10月公表）／2026/10</td>
+</tr>
+<tr>
+<td>19位〈推定・C〉</td>
+<td>16位</td>
+<td>比較不可</td>
+<td>ElevenLabs〈Eleven Labs・英国本社、米国法人〉</td>
+<td>4,391万訪問［調・資料3］</td>
+<td>世界Web月間訪問。音声制作・開発情報の閲覧も含み得る</td>
+<td>2026/10</td>
+</tr>
+<tr>
+<td>20位〈推定・C〉</td>
+<td>17位</td>
+<td>比較不可</td>
+<td>Kling AI〈Kuaishou・中国〉</td>
+<td>820万［調・資料2］／6,000万超［公・資料162］</td>
+<td>世界アプリMAU／全期間の作成者。Kuaishou本体を除外</td>
+<td>2026/10／累計の集計末日未確認（2月公表）</td>
+</tr>
+</tbody>
+</table></div>
+<p>今回の隣接19組は下表のとおり。1・9位では両隣（1位は下側）との位置を推定できた。2〜8位・10〜20位には、少なくとも一方の隣と「前後は判断できない」の注記がある。10月版が当時の2〜20位に付けた注記も変動判定に反映した。10月版の1位の「比較不可」はさらに前の版との比較についての表示で、10月時点の1位自体への注記ではない。Web訪問は人数に足していない。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>今回の隣接順位</th>
+<th>判断と、その根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1・2位</td>
+<td>ChatGPTを上と推定。世界アプリの同月比較とWebが一致し、全経路WAU12億超も補強する。［資料1・資料3・資料171］</td>
+</tr>
+<tr>
+<td>2・3位</td>
+<td>前後は判断できない。GeminiとMeta AIにはともに10億超の月間公表があるが、Metaは組み込みを含み、公表が1年以上古い。［資料5・資料154］</td>
+</tr>
+<tr>
+<td>3・4位</td>
+<td>前後は判断できない。Meta AIは組み込みを含む過去の公表、Doubaoは中国アプリの直近推計。期間と経路が違う。［資料1・資料154］</td>
+</tr>
+<tr>
+<td>4・5位</td>
+<td>Doubaoを上と推定。両製品が並ぶ10月の同じ世界アプリ榜ではDoubaoがQwenを上回り、9月の中国ネイティブアプリ調査でも同じ順。全経路MAUには広げない。［資料2・資料174］</td>
+</tr>
+<tr>
+<td>5・6位</td>
+<td>前後は判断できない。10月アプリではQwenの方が大きいが、ClaudeはWebで12.9億訪問。重複なし人数へ換算できない。［資料2・資料3・資料155］</td>
+</tr>
+<tr>
+<td>6・7位</td>
+<td>前後は判断できない。ClaudeとMicrosoft Copilotは、10月のアプリとWebで優位な側が逆。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>7・8位</td>
+<td>前後は判断できない。10月アプリではMicrosoft Copilot、WebではDeepSeekが多く、職場・製品内の捕捉範囲も異なる。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>8・9位</td>
+<td>DeepSeekを上と推定。10月の同一系列でアプリは約1.41億対7,028万、Webも約4.79億対2.09億訪問。GrokのX内を含む3月MAUは1.17億で、10月のX内単独値は未確認。［資料2・資料3・資料91］</td>
+</tr>
+<tr>
+<td>9・10位</td>
+<td>Grokを上と推定。10月の同一系列でGrokがアプリ・Webの両方でPerplexityを上回る。過去の全経路MAUは期間・定義が違い、両者とも1億級という補助に限る。［資料2・資料3・資料91・資料153］</td>
+</tr>
+<tr>
+<td>10・11位</td>
+<td>前後は判断できない。Perplexityは旧い全体MAUと10月アプリで上、Gemini Notebookは同月Webで上。［資料2・資料3・資料153・資料157］</td>
+</tr>
+<tr>
+<td>11・12位</td>
+<td>Gemini Notebookを上と推定。10月の同一系列でアプリは1,914万対1,837万、Webも約2.31億対1.79億訪問でCharacter.AIを上回った。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>12・13位</td>
+<td>前後は判断できない。Character.AIとSunoは10月のアプリとWebで順が逆。会話と音楽制作で訪問頻度が異なる可能性もある。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>13・14位</td>
+<td>前後は判断できない。SunoはKimiより10月のアプリでは少なく、Web訪問では多い。［資料2・資料3］</td>
+</tr>
+<tr>
+<td>14・15位</td>
+<td>前後は判断できない。Kimiの10月アプリは2,435万。WorkBuddyは11月中国アプリ710万のほかに製品DAU1,000万超があり、アプリだけでは活動を捉えきれない。［資料1・資料2・資料40］</td>
+</tr>
+<tr>
+<td>15・16位</td>
+<td>前後は判断できない。WorkBuddyはDAUと複数経路での活動、Museは11月アプリ2,297万と10月Webが根拠。日次から月次への換算も経路合算もしない。［資料1・資料3・資料40・資料260］</td>
+</tr>
+<tr>
+<td>16・17位</td>
+<td>前後は判断できない。MuseのアプリMAUとGitHub Copilotの利用者5,000万は集計期間が違う。開発環境を同じ方法で測れていない。［資料1・資料11・資料167］</td>
+</tr>
+<tr>
+<td>17・18位</td>
+<td>前後は判断できない。GitHub Copilotの利用実績とHiggsfieldの登録規模では、同月に活動した人数を比較できない。［資料7・資料11・資料167］</td>
+</tr>
+<tr>
+<td>18・19位</td>
+<td>前後は判断できない。Higgsfieldは10月Web4,989万、ElevenLabsは4,391万訪問。制作画面・APIでの活動や訪問頻度が異なる。［資料3・資料7］</td>
+</tr>
+<tr>
+<td>19・20位</td>
+<td>前後は判断できない。ElevenLabsはWeb中心、Kling AIはアプリ820万と過去の累計作成者。Webの1訪問とアプリの1人を同一視できない。［資料2・資料3・資料162］</td>
+</tr>
+</tbody>
+</table></div>
+<h2>D2．前回からの変化</h2>
+<p>主因は採用した数値または選定が前回と違う最大の理由。比較不可の行では順位欄は照合用で、主因は数値欄だけにかかる。発表＝新しい公表値、指標＝範囲・測定系列の切り替え、相対＝ほかの候補との比較による選定の違い。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>前回順位 → 今回順位</th>
+<th>前回の数値〈時点〉</th>
+<th>今回の数値〈時点〉</th>
+<th>主因〈発表・指標・訂正・推定・相対〉</th>
+<th>補足〈副因など〉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>〈前回1位 → 今回1位〉</td>
+<td>12億人超［公・資料171］／モバイル10億人［調・資料172］〈2026/10/21発表／後者2026/5〉</td>
+<td>約12.3億［調・資料1］／12億超［公・資料171］［報・資料4］〈2026/11／観測週未確認〉</td>
+<td>〈指標〉</td>
+<td>アプリを5月のSensor Towerから11月のAICPBへ変更。同じAICPBでは10月比6.19%増。全経路WAUの公表水準は同じ。</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>比較不可〈前回2位 → 今回2位〉</td>
+<td>10億人超［公・資料173］〈2026/8/11発表〉</td>
+<td>10億超［公・資料5］／約3.82億［調・資料1］〈2026年7〜9月期決算時の説明、対象月未確認／2026/11〉</td>
+<td>〈発表〉</td>
+<td>企業公表の10億超という水準を再確認。11月のモバイル推計を追加。同じ外部系列の10月比は41.47%増。</td>
+</tr>
+<tr>
+<td>Meta AI</td>
+<td>比較不可〈前回3位 → 今回3位〉</td>
+<td>10億人超［公・資料154］〈2025/10発表〉</td>
+<td>10億超［公・資料154］／4,529万訪問［調・資料3］〈観測月未確認（2025年10月公表）／2026/10〉</td>
+<td>〈指標〉</td>
+<td>組み込みを含む月間利用は前回のまま。10月の別集計から独立Webの訪問数を追加。</td>
+</tr>
+<tr>
+<td>Doubao</td>
+<td>比較不可〈前回4位 → 今回4位〉</td>
+<td>4億1,900万人［調・資料174］〈2026/9〉</td>
+<td>約3.51億［調・資料1］〈2026/11〉</td>
+<td>〈指標〉</td>
+<td>中国9月のQuestMobileから11月の別調査へ。同じAICPB内では10月比12.56%増。4.19億から減ったとはいえない。</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td>比較不可〈前回5位 → 今回5位〉</td>
+<td>3億人超［公・資料155］／1億5,800万人［調・資料174］〈順に2026/2、9〉</td>
+<td>3億超［公・資料155］／2億7,877万［調・資料2］〈2026/2／2026/10〉</td>
+<td>〈指標〉</td>
+<td>既存の全経路値を残し、補助値を9月中国アプリから10月のAICPB世界アプリへ変更。</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>比較不可〈前回7位 → 今回6位〉</td>
+<td>3,981万人［調・資料175］／10.1億訪問［調・資料176］〈順に2026/6、9〉</td>
+<td>約1.13億［調・資料1］／12.9億訪問［調・資料3］〈2026/11／2026/10〉</td>
+<td>〈指標〉</td>
+<td>アプリを6月の調査から11月推計に変更。同じAICPBで10月約7,552万→11月約1.13億（50.14%増）。</td>
+</tr>
+<tr>
+<td>Microsoft Copilot</td>
+<td>比較不可〈前回10位 → 今回7位〉</td>
+<td>1,764万人［調・資料175］／中国除外アプリ調査3位［調・資料177］〈順に2026/6、8〉</td>
+<td>1億5,246万［調・資料2］／3,120万訪問［調・資料3］〈ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>6月の別調査から切り替え。大きな開きには測定範囲差があり、実利用が約9倍になったとは読めない。</td>
+</tr>
+<tr>
+<td>DeepSeek</td>
+<td>比較不可〈前回6位 → 今回8位〉</td>
+<td>1億2,300万人［調・資料174］／3.60億訪問［調・資料176］〈いずれも2026/9〉</td>
+<td>1億4,125万［調・資料2］／4億7,861万訪問［調・資料3］〈ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>中国アプリの活動と9月Webから世界アプリおよび10月Webに変更。単一系列の増加量ではない。</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>比較不可〈前回8位 → 今回9位〉</td>
+<td>1億1,700万人［公・資料91・資料178］／6,788万人［調・資料175］〈順に2026/3/31、6〉</td>
+<td>1億1,700万［公・資料91］／7,028万［調・資料2］／2億918万訪問［調・資料3］〈2026/3/31／後の2値は2026/10〉</td>
+<td>〈指標〉</td>
+<td>全経路の値を保持。アプリの補助値を6月から10月の別調査へ変更。</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>比較不可〈前回9位 → 今回10位〉</td>
+<td>1億人超［報・資料153］／2,754万人［調・資料175］〈順に2026/4/8報道、6〉</td>
+<td>1億超［報・資料153］／2,098万［調・資料2］／9,074万訪問［調・資料3］〈全経路の対象月未確認（4月報道）／ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>全体値を残し、6月アプリを10月の別調査に変更。Webを追加。</td>
+</tr>
+<tr>
+<td>Gemini Notebook</td>
+<td>比較不可〈前回11位 → 今回11位〉</td>
+<td>3,000万人超［公・資料157］／2億2,304万訪問［調・資料158］〈順に2026/7/16、6〉</td>
+<td>3,000万超［公・資料157］／1,914万［調・資料2］／2億3,055万訪問［調・資料3］〈利用者の観測時点未確認／ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>既存の利用実績にアプリを加え、Web訪問を10月の別調査に変更。</td>
+</tr>
+<tr>
+<td>Character.AI</td>
+<td>比較不可〈前回12位 → 今回12位〉</td>
+<td>2,179万人［調・資料175］／1.50億訪問［調・資料176］〈順に2026/6、9〉</td>
+<td>1,837万［調・資料2］／1億7,937万訪問［調・資料3］〈ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>アプリ・Webを10月の外部系列へ変更。調査間の推移を実人数の減少とはしない。</td>
+</tr>
+<tr>
+<td>Suno</td>
+<td>比較不可〈前回13位 → 今回13位〉</td>
+<td>1,851万人［調・資料175］／7,592.6万訪問［調・資料176］〈順に2026/6、9〉</td>
+<td>2,116万［調・資料2］／8,613万訪問［調・資料3］〈ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>6月アプリ・9月Webから10月の同一提供元の2経路へ変更。</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td>比較不可〈前回14位 → 今回14位〉</td>
+<td>2,269万人［調・資料175］〈2026/6〉</td>
+<td>2,435万［調・資料2］／2,962万訪問［調・資料3］〈ともに2026/10〉</td>
+<td>〈指標〉</td>
+<td>6月アプリを10月の別調査に変更し、Webを追加。</td>
+</tr>
+<tr>
+<td>WorkBuddy</td>
+<td>新〈— → 15位〉</td>
+<td>前回主要20の外</td>
+<td>DAU1,000万超（11/18公表）、中国アプリMAU710万（11月）、世界Web2,439万訪問（10月）［資料40・資料1・資料3］</td>
+<td>〈発表〉</td>
+<td>Tencentが対象期間中に日次規模を公表。9月の3経路合計3,235.3万は経路間の重複を除いていないため、選定の補助に限る。［資料260］</td>
+</tr>
+<tr>
+<td>Muse</td>
+<td>新〈— → 16位〉</td>
+<td>前回主要20の外</td>
+<td>2,297万［調・資料1］／4,747万訪問［調・資料3］〈2026/11／2026/10〉</td>
+<td>〈発表〉</td>
+<td>10月アプリ1,255万から11月2,297万、同一系列で83.10%増。独立サービスとして選定。</td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td>比較不可〈前回15位 → 今回17位〉</td>
+<td>5,000万人［公・資料167］〈2026/7/29発表〉</td>
+<td>5,000万［公・資料167］／300万［公・資料11］〈全体の観測期間未確認／2026/9（10/28発表の前月）〉</td>
+<td>〈発表〉</td>
+<td>全体の利用実績は据え置き。1モデルの月間利用という部分集団を初掲載。</td>
+</tr>
+<tr>
+<td>Higgsfield</td>
+<td>新〈— → 18位〉</td>
+<td>前回主要20の外</td>
+<td>4,000万超［公・資料7］／4,989万訪問［調・資料3］〈利用実績の観測日未確認（10月公表）／2026/10〉</td>
+<td>〈指標〉</td>
+<td>指定候補。10月に公表された4,000万と当月のWeb規模を確認して選定。4,000万を11月の急増とはしない。</td>
+</tr>
+<tr>
+<td>ElevenLabs</td>
+<td>比較不可〈前回16位 → 今回19位〉</td>
+<td>7,880万訪問［調・資料179］〈2026/9〉</td>
+<td>4,391万訪問［調・資料3］〈2026/10〉</td>
+<td>〈指標〉</td>
+<td>9月の別発表から10月のAICPBに変更。推計差を利用者数の減少として解釈しない。</td>
+</tr>
+<tr>
+<td>Kling AI</td>
+<td>比較不可〈前回17位 → 今回20位〉</td>
+<td>1,026万人［調・資料175］／6,000万人超［公・資料162］〈順に2026/6、2/5発表〉</td>
+<td>820万［調・資料2］／6,000万超［公・資料162］〈2026/10／累計の集計末日未確認（2月公表）〉</td>
+<td>〈指標〉</td>
+<td>古い全期間値は維持。アプリを6月から10月の別調査に変更。</td>
+</tr>
+<tr>
+<td>Grok Build〈旧Cursor〉</td>
+<td>脱落〈前回20位 → 選外〉</td>
+<td>DAU100万超［公・資料166］（3/31公表）、Web2,318万訪問（6月）［調・資料158］</td>
+<td>10月Web2,456万訪問、同系列の9月比11.25%増［調・資料3］。3月公表のDAU100万超を継承［公・資料166］</td>
+<td>〈発表〉</td>
+<td>数値更新の主因は10月榜の公表。選外になった理由は〈相対〉で、WorkBuddyを新規選定したため。11/30改称［資料25］。DAUの新しい観測値は未確認。</td>
+</tr>
+<tr>
+<td>Gamma</td>
+<td>脱落〈前回18位 → 選外〉</td>
+<td>累計1億人超［公・資料169］／2,473万訪問［調・資料158］〈順に2026/5まで〈8/11公表〉、2026/6〉</td>
+<td>登録1億人超［公・資料38］／2,081万Web訪問［調・資料3］〈登録の観測日未確認／2026/10〉</td>
+<td>〈相対〉</td>
+<td>新規3件を含めて比較し主要20の外。利用減とは判定できない。</td>
+</tr>
+<tr>
+<td>Hailuo AI</td>
+<td>脱落〈前回19位 → 選外〉</td>
+<td>平均564.8万人［公・資料123］〈2025/1〜9〉</td>
+<td>前回値を引き継ぎ。直近の単独MAUは未確認</td>
+<td>〈相対〉</td>
+<td>9か月平均の観測が古く、直近の人数を得た候補を優先。</td>
+</tr>
+</tbody>
+</table></div>
+<p>変化なし　該当なし。未再確認　Meta AIの組み込みを含む全体MAUの新しい観測月。Grok Buildは旧DAUの原典と10月Webを再確認したが、製品単独の直近DAUは未確認。</p>
+<h2>E．企業・個人の課金状況</h2>
+<p>同じサービスでも、社数、契約数、席数、実際に使った人は別単位。時点の古い数値も残した。「未」は少なくとも一部が未再確認。★は数値または観測期間が変わった行。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>企業の有料〈社数・席数〉</th>
+<th>企業の導入割合〈母集団〉</th>
+<th>個人の有料〈契約数・課金率〉</th>
+<th>有料合計／課金率または有料比率〈定義を明記〉</th>
+<th>更新</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>有料業務ユーザー900万超（2026/2/27）、社・席内訳未確認［公・資料180］</td>
+<td>一般サービス単独は未確認。参考・OpenAIに支払う企業40.6%（米国Ramp対象企業、2026/10）［調・資料49］</td>
+<td>消費者向け契約5,000万超（2/27）［公・資料180］。12月の個人内訳未確認</td>
+<td>有料1億超、消費者・業務合算（12/2報道、観測日未確認）［報・資料4］。無料・業務を含む全体WAU12億超との規模比は約8%〈契約数ベースの概算〉［計・資料50］</td>
+<td>★</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>別製品参考：Gemini Enterprise 800万超有料席・2,800超社［公・資料181］、2026/2/4発表</td>
+<td>別製品参考：Fortune 100の約90%がGemini Enterprise利用［公・資料182］、2026/7。有料企業だけか未確認</td>
+<td>Gemini個人有料契約数・率未確認</td>
+<td>算出不可。Google全サブスク数や企業席数を一般アプリ人数へ転用しない</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Meta AI</td>
+<td>未確認</td>
+<td>未確認</td>
+<td>Meta AI単独有料数未確認</td>
+<td>算出不可。Meta OneのSNS契約・トライアル合計は転用しない［資料183］</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Doubao</td>
+<td>未確認</td>
+<td>未確認</td>
+<td>有料プランの存在は確認、契約数・率未確認［資料98］</td>
+<td>有料合計・率とも算出不可</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td>一般向け有料数未確認。Alibaba Cloud/APIは別</td>
+<td>未確認</td>
+<td>契約数・率未確認</td>
+<td>有料合計・率とも算出不可</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>Claude単独の企業有料社数・席数は未確認。Anthropic全社の直近12か月売上が顧客あたり10万USD以上は11,900超。会社が組織利用の目安とする金額区分［公・資料13］</td>
+<td>一般チャット単独は未確認。Anthropicに支払う企業44.8%（米国Ramp対象企業、2026/10）［調・資料49］</td>
+<td>個人単独の契約数・課金率は未確認</td>
+<td>参考・全製品（APIを含む）。2026/9/30までの12か月に売上があり、顧客あたり10万USD未満の区分は約4,000万顧客。企業・個人の内訳は非開示。期末契約数と全体課金率は算出不可［公・資料13］</td>
+<td>★</td>
+</tr>
+<tr>
+<td>Microsoft Copilot</td>
+<td>別製品参考：Microsoft 365 Copilot 3,000万超有料席［公・資料184］、2026/7/29。実活動人数未確認</td>
+<td>対象一般サービスの割合未確認</td>
+<td>一般Copilot有料契約数・率未確認</td>
+<td>算出不可。M365 Copilotと一般Copilotの母集団不一致</td>
+<td>未</td>
+</tr>
+<tr>
+<td>DeepSeek</td>
+<td>一般チャット有料数未確認。APIは別</td>
+<td>未確認</td>
+<td>契約数・率未確認</td>
+<td>算出不可。API課金を一般チャット契約へ代用しない</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>企業限定数未確認</td>
+<td>サービス単独未確認。SpaceXAIへの支払い6.3%（2026/10、米国Rampの企業。製品群）［調・資料49］</td>
+<td>個人限定の契約数・課金率未確認</td>
+<td>直接契約約190万（企業・個人未分離）／Grok＋X内GrokのMAU約1.17億（2026/3末）［公・資料91・資料178］。約1.6%〈概算〉［計・資料185］。X経由の有料契約を含まない</td>
+<td>★・未</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>数万enterprise clientsとの報道［報・資料153］、2026/4。有料限定・席数は未確認</td>
+<td>母集団付き割合未確認</td>
+<td>有料契約数・率未確認</td>
+<td>算出不可。通信会社の配布対象を契約実績にしない</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Gemini Notebook</td>
+<td>60万組織が利用［公・資料107］、2026/7、有料限定でない</td>
+<td>母集団付き割合未確認</td>
+<td>単独有料数未確認。Google AI契約全員を利用者としない</td>
+<td>有料合計・率とも算出不可</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Character.AI</td>
+<td>未確認</td>
+<td>未確認</td>
+<td>c.ai+契約数・率未確認</td>
+<td>有料合計・率とも算出不可</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Suno</td>
+<td>企業限定数未確認</td>
+<td>未確認</td>
+<td>個人限定の内訳未確認</td>
+<td>全体の有料購読200万超［公・資料186］（観測日未確認）。累計作成経験1億超との期間対応がなく率は算出不可。企業・個人内訳未確認</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td>有料絶対数未確認</td>
+<td>未確認</td>
+<td>契約数・率未確認</td>
+<td>算出不可。課金の伸び率だけでは絶対人数を計算しない</td>
+<td>未</td>
+</tr>
+<tr>
+<td>WorkBuddy</td>
+<td>有料企業数・席数は未確認［資料40・資料261］</td>
+<td>Tencentは企業導入の拡大を説明。分母と割合は未確認［資料40］</td>
+<td>個人有料契約数・課金率は未確認</td>
+<td>算出不可。共通契約のうちWorkBuddyに対応する有料数と、同じ範囲の利用者数の組が未確認</td>
+<td>新</td>
+</tr>
+<tr>
+<td>Muse</td>
+<td>未確認</td>
+<td>未確認</td>
+<td>有料契約数・率未確認［公・資料29］</td>
+<td>算出不可。Meta AIやMeta One、Muse Codeの他契約は加算しない</td>
+<td>新</td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td>約14万組織が利用［公・資料187］、2026/4。有料限定・企業有料席数未確認</td>
+<td>母集団付き割合未確認</td>
+<td>個人限定数・率未確認</td>
+<td>全体470万超paid subscribers［公・資料188］、2026/1。5,000万usersは7月・活動期間不明のため課金率算出不可</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Higgsfield</td>
+<td>個人・法人の分離未確認</td>
+<td>未確認</td>
+<td>個人単独の契約数・率は未確認</td>
+<td>世界の有料購読は100万弱［公・資料8］（9/29発表、観測日未確認）。同時発表の利用実績3,200万超は活動期間不明。MAUとの比は算出不可</td>
+<td>新</td>
+</tr>
+<tr>
+<td>ElevenLabs</td>
+<td>企業有料数未確認</td>
+<td>Fortune 500の75%超に利用従業員［公・資料189］、2026/2。会社の有料導入率ではない</td>
+<td>契約数・率未確認</td>
+<td>有料合計・率とも算出不可</td>
+<td>未</td>
+</tr>
+<tr>
+<td>Kling AI</td>
+<td>3万超enterprise users［公・資料190］、2026/2再掲。有料限定・人/社/API区分未確認</td>
+<td>未確認</td>
+<td>契約数・率未確認</td>
+<td>有料合計・率とも算出不可</td>
+<td>未</td>
+</tr>
+</tbody>
+</table></div>
+<p>12月のChatGPTの有料数は個人・業務合算。2月に公表された消費者向け購読5,000万超を使った前回の約5〜6%［計・資料193］とは分子が違い、課金率の推移を示さない。Rampの企業比率は、観測対象企業のうち当該ベンダーに支払いがあった企業の割合。支出の記録がない企業・経路は観測外。</p>
+<h3>契約数とプラン別の内訳</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>プラン名</th>
+<th>契約数</th>
+<th>割合〈分母を明記〉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>当時のPlus＋Pro（合算）</td>
+<td>約3,500万（2025/7）［報・資料194］</td>
+<td>同時期の全体WAU約7億に対して約5%〈概算・契約数ベース〉［計・資料195］。現在値・個別内訳は未確認</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>当時のSuperGrok＋Heavy＋Lite（合算）</td>
+<td>約190万（2026/3末）［公・資料91・資料178］</td>
+<td>Grok＋X内GrokのMAU約1.17億に対して約1.6%〈概算・契約数ベース〉［計・資料185］。各プランの割合は未確認</td>
+</tr>
+</tbody>
+</table></div>
+<p>この2件の個別内訳と、Gemini、Meta AI、Doubao、Qwen、Claude、Microsoft Copilot、DeepSeek、Perplexity、Gemini Notebook、Character.AI、Suno、Kimi、WorkBuddy、Muse、GitHub Copilot、Higgsfield、ElevenLabs、Kling AIのプラン別契約数は未確認。下表の比率から世界の契約数を逆算していない。</p>
+<h3>月額100米ドル級以上の個人向けプラン</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>上位プラン〈名称・月額。年払いのみは年額〉</th>
+<th>個人向けの有料契約に占める割合〈出典区分・調査主体・地域・時点〉</th>
+<th>無料を含む利用者に対する割合〈分母・出典区分〉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>Pro 100・100 USD／Pro 200・200 USD／Pro 500・500 USD［資料196・資料45］</td>
+<td>1.1%。a16zが比較したChatGPTの個人有料層のうち、当時の月100 USD級契約。現行3プランの合算範囲は未確認［調・資料12］</td>
+<td>算出不可。12月世界の個人・業務合算による約8%〈契約数ベースの概算〉とは母集団が合わない</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>Google AI Ultra 5x・100 USD、20x・200 USD（月14,500円／32,000円）［資料19］</td>
+<td>1.3%。a16zがGoogleについて比較した個人有料層の100 USD級契約。両価格帯の合算範囲は未確認［調・資料12］</td>
+<td>算出不可。Gemini個人の同条件の有料比率は未確認。Google Oneの全契約も分母が異なる</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>Max・100 USD／Ultra・200 USD［資料14］</td>
+<td>7.3%。a16zがClaudeの個人有料利用者のうち当時のMax（月100 USDから）への加入割合として記載。現在の100／200 USD別内訳は未確認［調・資料12］</td>
+<td>算出不可。同じ時期・地域のClaude個人利用者内の有料比率は未確認。Anthropic全社の顧客は別範囲</td>
+</tr>
+<tr>
+<td>Microsoft Copilot</td>
+<td>Microsoft 365 Pro・99.99 USD［資料197］</td>
+<td>未確認</td>
+<td>算出不可。個人契約の内訳・全利用者の人数とも未確認</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>X Super・100 USD／X Ultra・200 USD（日本Web 17,800円／34,800円）［資料23・資料71］</td>
+<td>未確認</td>
+<td>算出不可。2026/3の約1.6%は旧直接契約の全体MAUに対する概算で、新プランの比率と接続できない</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>Max・200 USD［資料198］</td>
+<td>未確認</td>
+<td>算出不可。個人のプラン内訳未確認</td>
+</tr>
+<tr>
+<td>Gemini Notebook</td>
+<td>Google AI Ultra 5x・100 USD、20x・200 USD（月14,500円／32,000円）［資料19］</td>
+<td>Notebook利用者に限った内訳は未確認。Google共通契約の1.3%を転用しない</td>
+<td>算出不可。Notebook単独の有料数・課金率が未確認</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td>Ultra・1,399 CNY＋従量。Max・699 CNY＋従量は判定保留（月ごとの自動更新。税の扱いにより境界をまたぎ得る）。［資料51・資料52］</td>
+<td>未確認</td>
+<td>算出不可。国内の個人有料契約内訳が未確認</td>
+</tr>
+<tr>
+<td>WorkBuddy</td>
+<td>旗艦版・通常月払い999 CNY（約148.99 USD）で上位と判定。月ごとの自動更新は700 CNY（約104.40 USD）。中国向け、税内訳未確認［計・資料52・資料261］</td>
+<td>共通契約内のWorkBuddy利用者の割合、個人有料層のプラン別契約数とも未確認</td>
+<td>算出不可。個人の有料比率と上位プラン構成を同じ母集団で確認できない</td>
+</tr>
+<tr>
+<td>Muse</td>
+<td>Maximum・100 USD［資料29］</td>
+<td>未確認</td>
+<td>算出不可。11月の世界アプリMAUは判明、個人有料内訳は未確認</td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td>Max・100 USD＋従量［資料199］</td>
+<td>未確認</td>
+<td>算出不可。有料470万超は2026/1、個人限定・プラン内訳とも未確認</td>
+</tr>
+<tr>
+<td>Higgsfield</td>
+<td>Ultra・129 USDから（クレジット3段階、最大額未確認）［資料32］</td>
+<td>未確認</td>
+<td>算出不可。9月公表の全有料100万弱は個人内訳なし、登録・活動の対象期間も異なる</td>
+</tr>
+<tr>
+<td>Kling AI</td>
+<td>Premier・207 USD／Ultra+・619 USD（通常表示価格。11/10の継続請求表示は各181.99／544.99 USD）［報・資料53］</td>
+<td>未確認</td>
+<td>算出不可。アプリ以外を含む同時期の契約者・利用者の対応が未確認</td>
+</tr>
+</tbody>
+</table></div>
+<p>100 USDに<strong>1 USD未満</strong>足りない場合は上位扱い。したがって99.99 USDは該当し、99 USDちょうどのElevenLabs Proは該当しない（税別、従量を除外）。Kimiは12/4 9時（日本時間）に公表済みの直近の中国外貨取引センター基準値、1 USD＝6.7052 CNY（12/3）で試算。699÷6.7052≒104.25 USD、1,399÷6.7052≒208.64 USD。12/4当日分の基準値は締切後となる。中国向け表示の税の扱いは未確認で、Maxは税抜相当で境目をまたぎ得る。Doubaoの最高500 CNYは同じ換算で約74.57 USD。WorkBuddyは、公式表が「月付」とする通常月払い999 CNYを判定に使った。自動更新を選んだ場合の割引は別欄にあり、700÷6.7052≒104.40 USD。仮にこの割引額を判定の基準にするなら、Kimi Maxと同様に税内訳不明のため保留となる。Kimiの国内公式表には月単位の価格として自動更新額のみが示され、別の通常月払い価格は確認できなかった。［資料51・資料52・資料56・資料261］</p>
+<p>3社の割合はa16zの10/5記事第1節で同じ段落に掲載される。地域・対象月・データ提供元をこの3値に直接結び付ける注記は確認できなかった。第2節に米国・2026年8月・YipitDataの電子レシートパネルと明記される4.5%は、3社の少なくとも一つに加入する対象者の割合で、分母も異なる。各国の全利用者に上位プランが占める割合は、掛け算の条件を満たさず算出不可。［資料12］</p>
+<h2>F．日本の利用規模・課金状況</h2>
+<p>主要20の中で、同一調査に掲載されている7件の「現在使っている」の点推定順。頻度条件のない複数回答。前回順位は6月、今回は9月の同系列。人口全体への人数換算は算出不可。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>順位〈根拠区分〉</th>
+<th>前回順位</th>
+<th>サービス</th>
+<th>日本の利用者数・利用率〈指標・母集団・時点〉</th>
+<th>日本の有料利用〈企業→個人、単位・割合の分母を明記〉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1位〈A〉※</td>
+<td>1位</td>
+<td>ChatGPT</td>
+<td>33.5%（前回6月30.3%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業有料数未確認 → 個人有料利用7.3%（AI利用就業者8,373人中、2025/10）［調・資料200］</td>
+</tr>
+<tr>
+<td>2位〈A〉※</td>
+<td>2位</td>
+<td>Gemini</td>
+<td>33.1%（前回6月29.0%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業有料数未確認 → 個人有料利用2.9%（AI利用就業者8,373人中、2025/10）［調・資料200］</td>
+</tr>
+<tr>
+<td>3位〈A〉</td>
+<td>3位</td>
+<td>Microsoft Copilot</td>
+<td>12.5%（前回6月15.0%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業有料数未確認 → 個人有料利用2.5%（AI利用就業者8,373人中、2025/10）［調・資料200］</td>
+</tr>
+<tr>
+<td>4位〈A〉</td>
+<td>4位</td>
+<td>Claude</td>
+<td>4.2%（前回6月3.6%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業有料数未確認 → 個人有料利用1.2%（AI利用就業者8,373人中、2025/10）［調・資料200］</td>
+</tr>
+<tr>
+<td>5位〈A〉※</td>
+<td>5位</td>
+<td>Perplexity</td>
+<td>2.0%（前回6月2.6%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業有料数未確認 → 個人有料利用1.1%（AI利用就業者8,373人中、2025/10）［調・資料200］</td>
+</tr>
+<tr>
+<td>6位〈A〉※</td>
+<td>6位</td>
+<td>Gemini Notebook</td>
+<td>1.8%（前回6月1.6%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業 → 個人とも日本の有料数・率未確認</td>
+</tr>
+<tr>
+<td>7位〈A〉※</td>
+<td>7位</td>
+<td>DeepSeek</td>
+<td>1.2%（前回6月1.4%）。全国20〜69歳パネル・9/2〜9、n=1,254［調・資料9・資料80］</td>
+<td>企業 → 個人とも日本の有料数・率未確認</td>
+</tr>
+</tbody>
+</table></div>
+<p>※点推定の順は1・2位が33.5%と33.1%、5〜7位が2.0%、1.8%、1.2%。いずれの組も日本の母集団での前後は判断できない。登録モニターの複数回答で、地域・性別・年代を補正。個人別の回答の重なりと補正後の差の誤差を公表資料から確認できないため、同率の認定や有意差検定はしていない。6月3〜10日は1,278人、9月2〜9日は1,254人。9月値は10/27公表。右端の個人有料利用は別調査（2025/10/24〜28、2/3公表）のAI利用就業者が分母。［資料9・資料80・資料200］</p>
+<p>別の国内行動ログでは、2026年5月にChatGPT 2,670万、Gemini参考1,190万、Claude 253万MAU［調・資料43］。スマホアプリとWebを対象とする拡大推計で、経路間の重複があり、デスクトップアプリは除外。回答率順の表に混ぜて人数順を付けない。</p>
+<h3>国内の特定集団に限った利用（補足）</h3>
+<p>日本在住の国際的なソフトウェア開発者への任意調査（9/1〜10/1、参加733人）。普段使うAIツールを複数回答した648人のうち、Claudeは468人（72.2%）、ChatGPTは300人（46.3%）、Geminiは249人（38.4%）、GitHub Copilotは152人（23.5%）、Microsoft Copilotは72人（11.1%）。調査時のCursorは選外参考欄に載せた。全国への拡大・有料内訳は未確認。［調・資料66］［計・資料67］</p>
+<p>主要20のうち、日本の単独利用規模未確認　Meta AI、Doubao、Qwen、Grok、Character.AI、Suno、Kimi、WorkBuddy、Muse、Higgsfield、ElevenLabs、Kling AI。</p>
+<h3>参考〈主要20の外〉</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>順位〈根拠区分〉</th>
+<th>前回順位</th>
+<th>サービス</th>
+<th>日本の利用者数・利用率〈指標・母集団・時点〉</th>
+<th>日本の有料利用〈企業→個人、単位・割合の分母を明記〉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>—</td>
+<td>—</td>
+<td>Grok Build〈調査当時Cursor〉</td>
+<td>日本在住の国際的なソフトウェア開発者で定期利用74/648人（11.4%）。9/1〜10/1、任意・複数回答［資料66・資料67］</td>
+<td>この設問では企業・個人とも有料内訳未確認</td>
+</tr>
+<tr>
+<td>—</td>
+<td>—</td>
+<td>Agent i</td>
+<td>623万MAU（2026/5、日本の10代以上の行動ログから拡大推計。Agent iはWebのみ）［調・資料43］</td>
+<td>企業 → 個人とも当該サービス単独の有料数・率未確認。LYPプレミアム全体を含めない［資料10］</td>
+</tr>
+</tbody>
+</table></div>
+<p>参考欄の2件は、それぞれ開発者の回答と国内の利用ログ。母集団が異なるので両者には順位を付けていない。Agent iの5月値は専用iOSアプリ提供前の観測。［資料10・資料43・資料66］</p>
+<h2>G．表に添える注記</h2>
+<blockquote>
+<p>この資料は、候補から選んだ主要20サービスの比較で、世界のすべてのサービスを網羅した上位20ではありません。順位はMAUを主軸とした、おおよその利用規模の目安です。〈A〉は比較可能な数値による直接比較、〈B〉は異なる指標からの推定、〈C〉は間接情報からの推定を示します。同率は根拠から同程度と判断したもの、順位保留は推定する手がかりが公開情報になかったものです。「前後は判断できない」と注記した順位は、おおよその位置だけを示します。「比較不可」は、前回または今回の順位がそれに当たり、順位の数字の違いが利用規模の変化を裏づけないことを示します。［計］は、明記した前提と計算式に基づく算出値です。登録数・ダウンロード数・契約数は、実際に使っている人数と同じ意味ではありません。前回からの順位の変動には、実際の利用者の増減のほかに、出典や指標の切り替え、他のサービスの変化によるものが含まれます。</p>
+</blockquote>
+<h2>H．対象期間の主な動き</h2>
+<h3>H-1．対象期間の出来事〈日付順〉</h3>
+<p>日付は提供元の現地日付を基本とし、日本の展開が日本時間で特定できたものは明記した。製品の提供開始・拡大と、会社が数字を公表した日は区別する。1サービスにつき最大3件。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>日付</th>
+<th>サービス</th>
+<th>区分</th>
+<th>出来事</th>
+<th>出典番号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10/27</td>
+<td>LingGuang〈候補〉</td>
+<td>〈モデル〉</td>
+<td>Antが2.0を提供。利用者の指示や文脈に応じ、継続的に用事を進める機能を導入。</td>
+<td>資料41</td>
+</tr>
+<tr>
+<td>10/28</td>
+<td>GitHub Copilot</td>
+<td>〈数字〉</td>
+<td>Microsoftが、前月のCopilot内でMAI Code Flashを使った人は300万と発表。モデル・期間を限った人数。</td>
+<td>資料11</td>
+</tr>
+<tr>
+<td>10/29</td>
+<td>ElevenLabs</td>
+<td>〈モデル〉</td>
+<td>SFX v3をElevenCreativeとAPIに導入。文章で複数の音を指定して効果音を作れる。</td>
+<td>資料35</td>
+</tr>
+<tr>
+<td>10/30</td>
+<td>SBI証券チャットサポート〈候補〉</td>
+<td>〈モデル〉</td>
+<td>SBI証券とRidge-iが共同開発した問い合わせに応じる顧客サポートサービスを提供開始。公表は11/2。</td>
+<td>資料42</td>
+</tr>
+<tr>
+<td>11/3</td>
+<td>WorkBuddy</td>
+<td>〈モデル〉</td>
+<td>デスクトップ版5.11.0の段階展開で、制作画面に画像編集を追加。画像・動画の成果物を同じキャンバスで開けるようにした。</td>
+<td>資料262</td>
+</tr>
+<tr>
+<td>11/5</td>
+<td>Muse</td>
+<td>〈モデル〉</td>
+<td>声でエージェントと対話し、表情のあるアバターを使える機能を発表・展開。対象地域に差がある。</td>
+<td>資料65</td>
+</tr>
+<tr>
+<td>11/6</td>
+<td>Meta AI／Muse</td>
+<td>〈モデル〉</td>
+<td>Muse Wonderを使って訓練した特化モデルを両サービスに展開。共通の発表を1行にし、各サービス1件と数えた。</td>
+<td>資料30</td>
+</tr>
+<tr>
+<td>11/6</td>
+<td>Perplexity</td>
+<td>〈モデル〉</td>
+<td>WebのMax契約者へTeammatesを提供。継続する仕事を割り当て、途中の処理を任せられる。</td>
+<td>資料58</td>
+</tr>
+<tr>
+<td>11/9</td>
+<td>Claude</td>
+<td>〈モデル〉</td>
+<td>Fable 5.2を個人の有料利用に開放。定額内と追加課金の違いはI2。組織向け審査制のMythosは個人向けに数えない。</td>
+<td>資料16・資料17</td>
+</tr>
+<tr>
+<td>11/10</td>
+<td>Agent i〈候補〉</td>
+<td>〈モデル〉</td>
+<td>iOS専用アプリの提供開始。4月からあったLINE・Yahoo! JAPAN経由に新しい入口が加わった。</td>
+<td>資料10</td>
+</tr>
+<tr>
+<td>11/10</td>
+<td>Gemini</td>
+<td>〈モデル〉</td>
+<td>Gemini 4 Carbonを個人のGoogle AI Ultra契約者へ展開。10月の限定提供とは別。</td>
+<td>資料20</td>
+</tr>
+<tr>
+<td>11/11</td>
+<td>Grok</td>
+<td>〈モデル〉</td>
+<td>Grok Bot 1.0を提供。チームでの委任、共同作業、会議中のチャット参加などを拡張。</td>
+<td>資料27</td>
+</tr>
+<tr>
+<td>11/12</td>
+<td>Gemini</td>
+<td>〈モデル〉</td>
+<td>Gemini 4 Hydrogenを無料を含む全利用層へ順次展開。自動選択では質問に応じて軽量モデルも使う。</td>
+<td>資料73</td>
+</tr>
+<tr>
+<td>11/16</td>
+<td>Gemini Notebook</td>
+<td>〈モデル〉</td>
+<td>手持ちの資料から操作できるWebサイトを構成し、別タブで開いたり共有したりできる機能を公開。</td>
+<td>資料39</td>
+</tr>
+<tr>
+<td>11/17</td>
+<td>ChatGPT</td>
+<td>〈モデル〉</td>
+<td>WorkとCodexのPlus以上でGPT-6.2 Astra／Solを提供開始。全無料チャットの既定一斉変更とは読めない。</td>
+<td>資料15</td>
+</tr>
+<tr>
+<td>11/17</td>
+<td>Gemini</td>
+<td>〈料金〉</td>
+<td>Tasks in Geminiを日本を含む6か国に無料で順次展開［公］。旧Sparkの後継・10月の名称移行は11/19の報道［報］。追加機能の一部は米国先行。</td>
+<td>資料22</td>
+</tr>
+<tr>
+<td>11/17</td>
+<td>GitHub Copilot</td>
+<td>〈モデル〉</td>
+<td>GPT-6.2 AstraとSolが選択肢に加わった。OpenAI本体の提供とは各製品ごとに数える。</td>
+<td>資料47</td>
+</tr>
+<tr>
+<td>11/17</td>
+<td>Suno</td>
+<td>〈モデル〉</td>
+<td>VisualsをWeb・iOS・Androidで開始。音楽に合わせ、指示や写真から画像・動画を作成できる。</td>
+<td>資料34</td>
+</tr>
+<tr>
+<td>11/18</td>
+<td>WorkBuddy</td>
+<td>〈数字〉</td>
+<td>Tencentは決算でDAU（1日あたりの利用者数）1,000万超を公表。利用者が1日に消費する大規模言語モデルのトークン総量で、中国最大のAIアプリになったとの自社見解を示した。</td>
+<td>資料40</td>
+</tr>
+<tr>
+<td>11/20</td>
+<td>Claude</td>
+<td>〈事業〉</td>
+<td>Anthropicが新規株式公開の完了を発表。公開資料で課金顧客の単位・集計範囲を照合できるようになった。</td>
+<td>資料13・資料46</td>
+</tr>
+<tr>
+<td>11/21</td>
+<td>Higgsfield</td>
+<td>〈モデル〉</td>
+<td>Editing Roomの提供を公式記事で確認。既存動画の選んだ場面を生成的に作り直せる。</td>
+<td>資料33</td>
+</tr>
+<tr>
+<td>11/23</td>
+<td>Character.AI</td>
+<td>〈規制〉</td>
+<td>米ミネソタ州司法長官らが利用者のチャット履歴を含む売却計画に異議を提出したと発表。12月の入札とは別の手続き。</td>
+<td>資料75</td>
+</tr>
+<tr>
+<td>11/23</td>
+<td>Muse</td>
+<td>〈規制〉</td>
+<td>英国の成人に提供地域を拡大。9月の初提供・10月の日本提供とは別の展開。</td>
+<td>資料65</td>
+</tr>
+<tr>
+<td>11/24</td>
+<td>小豆〈候補〉</td>
+<td>〈モデル〉</td>
+<td>Doubaoのチームが独立した個人向けAIエージェントを招待制公開ベータとして提供。親アプリへの将来の展開は数えない。</td>
+<td>資料69</td>
+</tr>
+<tr>
+<td>11/26（日本）</td>
+<td>Claude</td>
+<td>〈規制〉</td>
+<td>Claude Duetの研究プレビューが日本にも拡大。まず待機リスト登録済みの対象有料ユーザーに招待。</td>
+<td>資料44</td>
+</tr>
+<tr>
+<td>12/2</td>
+<td>Character.AI</td>
+<td>〈事業〉</td>
+<td>消費者向けプラットフォームの資産入札でSmirks and Pangsを落札者に選定。Disneyは一部知財等の別資産で落札。完了・所有移転とは区別。</td>
+<td>資料60</td>
+</tr>
+<tr>
+<td>12/2</td>
+<td>ChatGPT</td>
+<td>〈料金〉</td>
+<td>個人向けエージェントdotsの対象を、世界のChatGPT Plus契約者にも広げた。</td>
+<td>資料18</td>
+</tr>
+<tr>
+<td>12/2</td>
+<td>ChatGPT</td>
+<td>〈数字〉</td>
+<td>記者説明で有料1億超と公表。会社広報は個人・業務契約を含むと回答した。</td>
+<td>資料4</td>
+</tr>
+</tbody>
+</table></div>
+<p>特記なし（確認した一般向けサービス範囲）　DeepSeek。11/13は既存アプリの機能をAPIにも開いた発表で、アプリへの新規提供ではない［資料79］。未確認（期間内の新発表を調べ切れなかったもの）　Doubao本体、Qwen、Microsoft Copilot、Kimi、Kling AI。Qwen4-Maxの一般向け本体への搭載範囲はI、Kling 4.0の10月15日提供は期間前のためIに記した。Claudeは主力モデル、会社の公募、日本で使える範囲の変化を採用し、10/30の同額でのプラン改称はIに記した。Geminiは無料利用層に届くHydrogenを優先し、11/18のNeonはIに記した。Qwen Go!は10月に一般アプリ内で提供を始めた機能で、11月決算が改めて説明したもの。Qwenの利用者とは別に数えない［資料76］。外部調査の11月MAUはDに掲載した。</p>
+<h3>H-2．全体の重要な動き5件</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>順</th>
+<th>日付</th>
+<th>出来事</th>
+<th>勢力図への影響〈1〜2文〉</th>
+<th>出典番号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>12/2</td>
+<td>ChatGPT、有料1億超の内訳範囲を公表</td>
+<td>これまで消費者と業務に分かれていた支払いの規模に、新しい全体の目安ができた。個人だけの1億契約とは読めない。</td>
+<td>資料4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>11/17</td>
+<td>Google、Tasksを日本を含む6か国へ無料展開</td>
+<td>有料契約の有無を問わずエージェントを試せる層が広がった。実際に使った人数の増加はまだ算定できない。</td>
+<td>資料22</td>
+</tr>
+<tr>
+<td>3</td>
+<td>12/2</td>
+<td>dotsをChatGPT Plusへ拡大</td>
+<td>すでに利用者の多いChatGPTの中に、離席中にも働く入口が増えた。対象となる全契約をdotsの利用者には数えていない。</td>
+<td>資料18・資料4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>11/17</td>
+<td>GPT-6.2 Astra／SolをWorkとCodexで提供</td>
+<td>個人のPlusでも高度な作業の経路が開き、GitHub Copilotにも同世代が広がった。サービス間で同じモデルを選べることと、利用者の移動は別に観測する必要がある。</td>
+<td>資料15・資料47</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11/9</td>
+<td>Claude Fable 5.2を個人にも提供</td>
+<td>難しい長時間の作業を想定したモデルが業務・個人双方に届いた。Claudeの11月アプリ増は観測されたが、モデル単独の寄与率は分からない。</td>
+<td>資料16・資料17・資料1</td>
+</tr>
+</tbody>
+</table></div>
+<h2>I．主力モデルと個人向け料金</h2>
+<p>通貨はUSD（米ドル）、CNY（人民元）、JPY（円）。月払いの通常定額で比較し、年払い割引・API・企業専用プランは除外。日本価格は購入経路を明示した。税は明記できたもの以外は不明。＋従量は追加使用を選べる料金。確認時点は根拠が示す日付で、日付のない料金表を12/5に閲覧した場合、締切時点との完全な同一性は未確認。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>現行の主力モデル〈提供開始日〉</th>
+<th>無料プラン〈有無・主なモデル〉</th>
+<th>最安の有料プラン〈名称・月額〉</th>
+<th>最も高い有料プラン〈名称・月額〉</th>
+<th>確認時点</th>
+<th>更新</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>GPT-6.2 Astra〈11/17、ChatGPT Work・Codex〉［資料15］</td>
+<td>有。通常ChatのFree・GoはGPT-6 Luna。6.2 AstraはWork／Codexの対象プラン向け［資料72・資料15］</td>
+<td>Go・8 USD／日本iOS 1,400円［資料201・資料45］</td>
+<td>Pro 500・500 USD／日本iOS 84,000円［資料196・資料45］</td>
+<td>11/17、12/2。日本ストアは12/5照合</td>
+<td>★</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>Gemini 4 Carbon〈11/10、Ultra〉。Neonは別系列で11/18からProにも提供［資料20・資料21］</td>
+<td>有。チャットの自動選択はGemini 4 Hydrogenまたは軽量モデル。無料のTasksはHydrogen［資料73・資料22］</td>
+<td>Google AI Plus・4.99 USD／725円［資料202・資料19］</td>
+<td>Google AI Ultra 20x・200 USD／32,000円。5xは100 USD／14,500円［資料19］</td>
+<td>11/10〜18、日本価格12/5照合</td>
+<td>★</td>
+</tr>
+<tr>
+<td>Meta AI</td>
+<td>11/6にMuse Wonderで訓練した特化モデルを順次搭載。最高契約の既定の固有名未確認（前回Muse Spark 1.1）［資料30・資料203］</td>
+<td>有。無料・有料に使う特化モデルの個別名未確認［資料30］</td>
+<td>Meta One Core・7.99 USD〈共通契約〉［資料203］</td>
+<td>Meta One Premium・19.99 USD〈同〉［資料203］</td>
+<td>11/6、料金は10/26記録</td>
+<td>★・未〈モデル名・料金の再確認〉</td>
+</tr>
+<tr>
+<td>Doubao</td>
+<td>一般向けチャットの主力名・開始日未確認。SeedのAPI系列は別</td>
+<td>有・基础版、モデル未確認［資料56］</td>
+<td>専門版・標準套餐 68 CNY（中国iOS、自動更新）［資料56］</td>
+<td>専門版・高級套餐 500 CNY（同）［資料56］</td>
+<td>12/5に公式ストア照合、締切時点との同一性未確認</td>
+<td>未〈主力・無料モデル〉</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td>一般向けQwen4-Maxの単一既定は未確認。Cloud、QwenStudio、QwenWorkには11/16に提供［資料57］</td>
+<td>無料範囲・主なモデル未確認</td>
+<td>未確認</td>
+<td>未確認</td>
+<td>11/16発表と10月記録</td>
+<td>未〈一般向け搭載・無料・料金〉</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>Claude Fable 5.2〈11/9、一般向けの複雑な課題に位置づけ〉［資料16］</td>
+<td>有。Sonnet 5.5は一般公開。Sonnet 4.6もFreeからの選択終了は12/8予定。Fableは無料対象外［資料74・資料62・資料17］</td>
+<td>Pro・20 USD／日本iOS 3,000円［資料204・資料45］</td>
+<td>Ultra・200 USD＋従量／日本iOS 40,000円。Maxは100 USD／日本iOS 20,000円［資料14・資料45］</td>
+<td>10/30〜11/末、ストア12/5照合</td>
+<td>★</td>
+</tr>
+<tr>
+<td>Microsoft Copilot</td>
+<td>一般向けアプリの最高契約で既定のモデルは未確認。Microsoft 365業務専用の割当は別</td>
+<td>有、主なモデルは未確認［資料197］</td>
+<td>Microsoft 365 Personal・9.99 USD／2,130円［資料197・資料63］</td>
+<td>Microsoft 365 Pro・99.99 USD／16,000円［資料197・資料63］</td>
+<td>価格は12/5照合、米国10月基準も参照</td>
+<td>未〈主力・無料モデル〉</td>
+</tr>
+<tr>
+<td>DeepSeek</td>
+<td>V4.1 Flash 1017〈10/17、Web・アプリ〉。現行の単一最上位の位置づけは未確認［資料205］</td>
+<td>有。公式はアプリ内購入なし。現行のモデル別無料条件は未確認［資料64・資料205］</td>
+<td>一般アプリ内課金は該当なし。Webの個人定額は未確認［資料64］</td>
+<td>一般アプリ内課金は該当なし。Web未確認［資料64］</td>
+<td>10/17、無料説明12/5照合</td>
+<td>未〈主力の位置づけ・Web個人契約〉</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>Grok 4.7〈9/21、コード・知識作業。Web Expertは10/3までに確認〉［資料206・資料24］</td>
+<td>有。Grok Buildの無料経路は別表I2。Grokチャットの無料枠・モードごとの上限は未確認［資料23］</td>
+<td>X Plus・8 USD（日本Web 1,280円）［資料23・資料71］</td>
+<td>X Ultra・200 USD（日本Web 34,800円）。X Superは100 USD（17,800円）［資料23・資料71］</td>
+<td>9/21、10/3、10/12の公式資料</td>
+<td>未〈無料チャットのモデル条件〉</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>選択式。公式の提供例はGPT-6.1 Sol、Claude Opus 5.5（個別の搭載初日は未確認）［資料58］</td>
+<td>有、無料既定は未確認［資料198］</td>
+<td>Pro・20 USD［資料198］</td>
+<td>Max・200 USD［資料198・資料58］</td>
+<td>11/6機能、価格は10月記録</td>
+<td>未〈新しい全選択肢・無料モデル・料金〉</td>
+</tr>
+<tr>
+<td>Gemini Notebook</td>
+<td>ノート専用モデルの単一最上位・既定名は未確認。Gemini本体のCarbonをそのまま転記できない［資料39］</td>
+<td>有、モデル未確認［資料157・資料202］</td>
+<td>Google AI Plus・4.99 USD／725円［資料202・資料19］</td>
+<td>Google AI Ultra 20x・200 USD／32,000円。5xは100 USD／14,500円［資料19］</td>
+<td>11/16、価格12/5照合</td>
+<td>未〈主力・無料モデル〉</td>
+</tr>
+<tr>
+<td>Character.AI</td>
+<td>対話用生成エンジンの最上位名・提供開始日未確認</td>
+<td>有、モデル名未確認［資料59］</td>
+<td>c.ai lite・4.99 USD（週払いもある）［資料59］</td>
+<td>c.ai+・9.99 USD（月払い）［資料59］</td>
+<td>10/13の価格確認を10/14に提出した公的書面</td>
+<td>未〈モデル・12月の料金再確認〉</td>
+</tr>
+<tr>
+<td>Suno</td>
+<td>v6／v6-wild〈9/9〉、音楽生成の用途別［資料61・資料207］</td>
+<td>有・v6-mini［資料207・資料61］</td>
+<td>Pro・10 USD＋追加購入分［計・資料208］</td>
+<td>Premier・30 USD＋追加購入分［計・資料208］</td>
+<td>音源11/6更新資料、料金10/27記録</td>
+<td>未〈料金〉</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td>Kimi K3.1 Pro〈10/24案内、Codeは10/23〉。速度重視版Highspeedも提供［資料51・資料209］</td>
+<td>無料で使えるモデル名・上限未確認</td>
+<td>Go・49 CNY＋従量［資料51］</td>
+<td>Ultra・1,399 CNY＋従量。Maxは699 CNY＋従量［資料51］</td>
+<td>公式10/19購入画面、10/24モデル案内</td>
+<td>未〈無料モデル〉</td>
+</tr>
+<tr>
+<td>WorkBuddy</td>
+<td>旗艦版はモデル選択式。7/10の利用例はDeepSeek-V4-Pro、混元Hy3、Kimi-K2.6［資料264］。既定の単一モデル名・提供開始日は未確認［資料261］</td>
+<td>有。体験版はAutoで割り当て。モデル名は未確認［資料261］</td>
+<td>標準版・通常月払い99 CNY。月ごとの自動更新は70 CNY</td>
+<td>旗艦版・通常月払い999 CNY。月ごとの自動更新は700 CNY。中国向け、税内訳と日本の個人定額・提供条件は未確認</td>
+<td>7/1適用、9/28の料金記録と一致。公式料金表を12/6再閲覧。ページの更新日と締切時点の全文の同一性は未確認</td>
+<td>新・未〈既定名・日本価格〉</td>
+</tr>
+<tr>
+<td>Muse</td>
+<td>有料でMuse Wonderを利用可［報・資料29］。11/6からWonderで訓練した専用モデルも展開［公・資料30］。Maximumの既定名と、そのモデルを使い始めた日は未確認</td>
+<td>有・回数に上限。無料は基本的にMuse Spark［報・資料29］。9/8の提供元発表も当初のSpark採用を説明［公・資料28］</td>
+<td>Power・20 USD。日本Web 2,799円との11/22報道［資料29］</td>
+<td>Maximum・100 USD。日本Web 13,990円との同報道［資料29］</td>
+<td>10/23〜11/22、ヘルプ12/5照合</td>
+<td>新・未〈最高契約の既定名、現行プラン別の公式対応〉</td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td>選択式。GPT-6.2 Astra、GPT-6.2 Sol〈各11/17〉、ほかの選択肢は契約・環境による［資料47］</td>
+<td>有・Copilot Free。選べる現行モデルと利用枠は未再確認［資料199］</td>
+<td>Pro・10 USD＋従量［資料199］</td>
+<td>Max・100 USD＋従量［資料199］</td>
+<td>11/17、料金10月記録</td>
+<td>★・未〈無料モデル・料金〉</td>
+</tr>
+<tr>
+<td>Higgsfield</td>
+<td>選択式。画像Soul 2.0、動画Seedance 2.5、Kling系列など（提供開始日の内訳未確認）［資料32］</td>
+<td>有・Free。選べる例はNano Banana Pro、FLUX.2 Pro。月次クレジット付与はなく、生成には残高が必要［資料32］</td>
+<td>Starter・19 USD［資料32］</td>
+<td>Ultra・129 USDから（3,000／6,000／9,000クレジット。最大構成の額は未確認）［資料32］</td>
+<td>公式の2026/10価格確認</td>
+<td>新・未〈最高構成額・搭載日〉</td>
+</tr>
+<tr>
+<td>ElevenLabs</td>
+<td>音声合成Eleven v4〈9/28〉、リアルタイム用v4 Turbo。効果音専用のSFX v3は10/29［資料210・資料35］</td>
+<td>有。主な無償モデル・回数は未再確認［資料211］</td>
+<td>Starter・6 USD［資料211］</td>
+<td>Pro・99 USD＋従量（個人対象。Scale等は法人向け）［資料211］</td>
+<td>10/29の効果音更新、料金は10月記録</td>
+<td>未〈主力の現行性・無料モデル・料金〉</td>
+</tr>
+<tr>
+<td>Kling AI</td>
+<td>Kling 4.0〈10/15、映像生成〉［資料48］</td>
+<td>有・Basic、無料対象のエンジン未確認［報・資料53］</td>
+<td>Standard・10 USD（月次表示定価、継続請求8.80 USD）［報・資料53］</td>
+<td>Ultra+・619 USD（月次表示定価、継続請求544.99 USD）。Premierは207 USD（同181.99）［報・資料53］</td>
+<td>モデル10/15、価格画面の外部観察11/10</td>
+<td>未〈料金の公式原表・無料モデル〉</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>前回から確認した変更。</strong> ChatGPTはGPT-6 Astraから6.2 Astraへ、Geminiは4 Argonから4 Carbonへ、ClaudeはFable 5.1等の併記からFable 5.2へ更新。Claude Max 20xは10/30に同じ月200 USDのUltraへ移行した。Meta AIは従来のMuse Spark 1.1の記載から、提供元が明記した特化モデルへの移行を反映。無料のGeminiチャットではHydrogenを含む自動選択を確認した。GitHub Copilotは選択例をGPT-6 Astraから6.2 Astra／Solに更新した。［資料15・資料20・資料16・資料14・資料30・資料47・資料73］</p>
+<p>Character.AIの通常月額とKling 4.0は<strong>前回時点で提供済み</strong>。前回の未確認欄を補った。12月の新設・値上げとしては数えない。Klingの通常継続請求額を採っても最安・最高の順は同じ。Higgsfieldの129 USDはUltraの入口であり、9,000クレジット設定の価格としては使えない。［資料56・資料59・資料48・資料53・資料32］</p>
+<p><strong>最安・最高の選定に使った年間額［計・資料68］。</strong> 月額×12、年払いのみなら年額、追加従量を除く。米ドルはChatGPT 96／6,000、Gemini・Notebook 59.88／2,400、Meta AI 95.88／239.88、Claude 240／2,400、Microsoft Copilot 119.88／1,199.88、Grok 96／2,400、Perplexity 240／2,400、Character.AI 59.88／119.88、Suno 120／360、Muse 240／1,200、GitHub Copilot 120／1,200、ElevenLabs 72／1,188、Kling（表示定価）120／7,428、Higgsfield 228／1,548以上（最高構成は未確定）。中国の人民元はDoubao 816／6,000、Kimi 588／16,788、WorkBuddy 1,188／11,988（標準版と旗艦版の通常月払いを各12倍）。同じ2プランを月ごとに自動更新すると年840／8,400（70／700×12）、年ごとの自動更新は年672／6,720で、契約条件が異なる［資料261］。Qwen・DeepSeekのWeb個人定額は比較未完了。</p>
+<p>日本円の同一経路の月払いを年換算すると、ChatGPT（日本iOS）16,800／1,008,000円、Claude（日本iOS）36,000／480,000円、Google 8,700／384,000円、Microsoft 25,560／192,000円、X共通（日本Web税別）15,360／417,600円［資料71］。年払いを選べるプランでは、表では月払いの通常額を使った。Character.AIの年94.99 USD、Sunoの年96／288 USDは年払いの別条件。［資料19・資料45・資料63・資料59・資料208］</p>
+<p>税の扱いを明示できた米国向け価格はClaude・ElevenLabsが税別、Sunoは決済時に税計算。Appleの日本価格は日本ストアの購入表示額で、Web価格の円換算ではない。ほかは個別の税内訳を確認できなかった。共通契約のGoogle AI、X、Meta Oneを複数製品分の支払いとして加算していない。</p>
+<h2>I2．主要5社の最上位モデル</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>会社</th>
+<th>最上位モデル〈提供開始日。用途別の場合は用途〉</th>
+<th>日本の個人が使えるか</th>
+<th>日本の個人が使える最も安い個人向けプラン〈名称・月額・経路〉</th>
+<th>従量の経路</th>
+<th>確認時点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td>GPT-6.2 Astra〈11/17〉。OpenAIが最も能力の高いモデルと位置づけ［資料15］</td>
+<td>使える</td>
+<td>ChatGPT Plus・20 USD（日本iOS 3,000円）でChatGPT Work／Codex。11/17の発表は通常チャットへの6.2の追加を含まない。通常チャットの既存Pro推論はGPT-6 Astra［資料15・資料45・資料72］</td>
+<td>OpenAI API</td>
+<td>11/17の提供発表、日本価格12/5照合</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Claude Fable 5.2〈11/9〉。一般個人向けの最上位。Opus 5.5から難しい課題で切り替える先。Mythos 5.2は審査対象組織向け［資料16］</td>
+<td>使える</td>
+<td>Max・100 USD（日本iOS 20,000円）。Web・モバイル・Desktop・Cowork・Claude Code。Codeは2.1.321以降［資料14・資料17・資料45］</td>
+<td>Proの従量クレジット、API、対象経路の高速モード。Proに含まれた発売時の期間限定枠は終了［資料16・資料17］</td>
+<td>11/9提供、11/16米国時間に販促終了、現行ヘルプ照合</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Gemini 4 Carbon〈一般個人11/10〉。最も強力な推論モデルと公式に位置づけ。10/28は限定提供［資料20］</td>
+<td>使える</td>
+<td>Google AI Ultra 5x・14,500円（米国100 USD）。Geminiアプリ、Google Antigravity。Ultra 20xも対象［資料19・資料20］</td>
+<td>Gemini API等の従量経路</td>
+<td>11/10の米国・日本公式発表。日本価格12/5照合</td>
+</tr>
+<tr>
+<td>xAI</td>
+<td>Grok 4.7〈9/21〉。提供元がコーディング・知識作業向けで最も高性能と位置づけた。初日の案内はCursor、Grok Build、API等［資料24］</td>
+<td>使える。経路別の無料条件に差</td>
+<td>Grok Buildは無料枠（利用上限あり）。GrokチャットはExpertでの提供を確認。日本での同モードの最安定額・無料回数は未確認［資料24・資料23・資料25］</td>
+<td>xAI API。Buildの他社モデル加算はGrok 4.7の利用条件とは別</td>
+<td>9/21、10/3、11/30。無料Buildの案内は12/5照合</td>
+</tr>
+<tr>
+<td>Meta</td>
+<td>Muse Wonder Full〈10/12〉。公式はFullを同社で最も高度なモデルと明記。WonderとFullの関係はモデル一覧でも確認［資料31・資料70］</td>
+<td>使える。Metaの日本向け発表、地域条件、国内の提供経路調査を照合［資料70］</td>
+<td>Muse CodeのPower Usage・50 USD。日本円の公式月額は未確認。Everyday Usage・5 USDは標準Wonderまで。一般チャットでのFull選択は未確認</td>
+<td>Fullは定額Muse Code限定でAPIなし。標準WonderはAPIあり［資料70］</td>
+<td>10/12提供、日本公式10/13、11/9の地域ポリシー</td>
+</tr>
+</tbody>
+</table></div>
+<p>会社が公表した位置づけと、実際に一般個人へ提供された経路を確認した。日付は現地日付。日本向けiOS価格とWebの米ドル価格には税・決済経路の違いがある。ヘルプの更新日を特定できない場合、締切時点の完全な同一性は未確認。</p>
+<h2>I3．主要5社のパーソナルAIエージェント</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>会社</th>
+<th>製品名〈提供開始日・最初の提供地域〉</th>
+<th>3つの条件の確認</th>
+<th>日本の個人が使えるか〈基準日時点〉</th>
+<th>含まれる最も安い個人向けプラン〈名称・月額〉</th>
+<th>確認時点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td>ChatGPTのdots〈9/29、米国を含む対応地域。開始時は欧州経済領域・英国・スイス等に制限〉［資料18］</td>
+<td>1・2・3。個人用コンピューター／バックグラウンド実行／接続したブラウザ等を操作</td>
+<td>提供中。12/2に世界のPlusへ順次拡大</td>
+<td>ChatGPT Plus・20 USD（日本iOS 3,000円）［資料18・資料45］</td>
+<td>9/29、12/2</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Claude Duet〈10/21、米国の研究プレビュー〉［資料44］</td>
+<td>1・2・3。個人用クラウドコンピューター／定期・非同期実行／メール・接続アプリを操作</td>
+<td>待機リスト。日本で11/26から対象者に招待、契約だけで即利用とは限らない</td>
+<td>対象最安はPro・20 USD（日本iOS 3,000円）。招待条件あり［資料44・資料45］</td>
+<td>10/21、11/26（日本）</td>
+</tr>
+<tr>
+<td>Google</td>
+<td>Tasks in Gemini〈旧Gemini Spark〈名称移行は11/19報道。公式ヘルプにも改称の説明があるが日付不明〉。5/19、米国の限定テスターから。米国Ultraベータへの拡大日未確認〉［資料22］</td>
+<td>1・2・3。分離した仮想環境／留守中・定期実行／接続したアプリで操作</td>
+<td>提供中。日本は7/29に有料で開始、11/17から無料にも順次拡大</td>
+<td>無料。利用枠・連携・先行機能には地域・契約差［資料22］</td>
+<td>5/19、7/29、11/17。名称の同時代資料は11/19</td>
+</tr>
+<tr>
+<td>xAI</td>
+<td>Grok Bot〈8/11、複数地域。初日の全対象国は未確認〉［資料27］</td>
+<td>1・2・3。専用クラウド環境／スケジュール・継続実行／本人が接続したメール・カレンダー等を操作</td>
+<td>提供中。日本の専用アプリと対象プランを確認</td>
+<td>X Premium・30 USD。日本Web 5,280円（税・手数料別、12/1観察）。日本iOSの共通契約でも5,280円［資料23・資料27・資料71］</td>
+<td>8/11、10/12、11/11、日本ストア12/5照合</td>
+</tr>
+<tr>
+<td>Meta</td>
+<td>Muse〈9/8、米国〉［資料28］</td>
+<td>1・2・3。個人用仮想コンピューター／ユーザー離席中も作業／接続したブラウザ・メール等で操作</td>
+<td>提供中。日本は10/23に開始［資料29］</td>
+<td>無料。基本利用の上限あり。量を増やすPower・Maximumは任意［資料28・資料29］</td>
+<td>9/8、10/23、11/23</td>
+</tr>
+</tbody>
+</table></div>
+<p>条件1は利用者別の作業環境、2は離席中の継続、3は本人が接続した道具の操作。上記は提供元による機能説明で、個々の操作には本人の許可や確認を要する場合がある。プランの対象者数は、各エージェントの利用者数として集計できない。</p>
+<h2>J．機能の対応範囲</h2>
+<p>一般向けサービス内の公式機能が対象。セル末尾の数字はLの出典、※は表下の条件。追加候補の機能は今回新しく判定した。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>サービス</th>
+<th>文章・対話</th>
+<th>Web検索・調査</th>
+<th>画像</th>
+<th>動画</th>
+<th>音声</th>
+<th>音楽</th>
+<th>コード・アプリ</th>
+<th>資料・スライド・表</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>◎［資料212］［資料213］</td>
+<td>◎［資料214］</td>
+<td>◎［資料215］</td>
+<td>？</td>
+<td>？［資料216］※1</td>
+<td>？</td>
+<td>○［資料212］※2</td>
+<td>◎［資料217］［資料218］</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>◎［資料219］</td>
+<td>◎［資料220］</td>
+<td>○［資料221］</td>
+<td>◎［資料222］※3</td>
+<td>？［資料223］※1</td>
+<td>○［資料224］※3</td>
+<td>○［資料219］</td>
+<td>○［資料219］</td>
+</tr>
+<tr>
+<td>Meta AI</td>
+<td>○［資料225］</td>
+<td>？</td>
+<td>○［資料225］</td>
+<td>○［資料183］※7</td>
+<td>？［資料225］※1</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Doubao</td>
+<td>○［資料98］</td>
+<td>？</td>
+<td>○［資料98］</td>
+<td>○［資料98］</td>
+<td>？［資料98］※1</td>
+<td>？</td>
+<td>○［資料98］</td>
+<td>○［資料98］</td>
+</tr>
+<tr>
+<td>Qwen</td>
+<td>○［資料101］</td>
+<td>？</td>
+<td>○［資料101］</td>
+<td>○［資料101］</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料226］※8</td>
+<td>？※8</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>○［資料227］［資料228］</td>
+<td>◎［資料229］※4</td>
+<td>△［資料230］※5</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料228］</td>
+<td>◎［資料228］</td>
+</tr>
+<tr>
+<td>Microsoft Copilot</td>
+<td>○［資料231］</td>
+<td>○［資料231］</td>
+<td>○［資料232］</td>
+<td>？</td>
+<td>？［資料231］※1</td>
+<td>？</td>
+<td>○［資料233］［資料234］※18</td>
+<td>○［資料231］</td>
+</tr>
+<tr>
+<td>DeepSeek</td>
+<td>○［資料96］</td>
+<td>○［資料235］［資料236］※17</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料235］［資料237］</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Grok</td>
+<td>◎［資料90］</td>
+<td>○［資料90］</td>
+<td>○［資料90］</td>
+<td>○［資料90］</td>
+<td>？［資料90］※1</td>
+<td>？</td>
+<td>○［資料90］</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>○［資料238］</td>
+<td>◎［資料239］</td>
+<td>○［資料238］※6</td>
+<td>○［資料238］※6</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料240］</td>
+<td>○［資料240］</td>
+</tr>
+<tr>
+<td>Gemini Notebook</td>
+<td>○［資料107］</td>
+<td>◎［資料241］</td>
+<td>△［資料242］※10</td>
+<td>△［資料243］※10</td>
+<td>？［資料244］※10</td>
+<td>？</td>
+<td>○［資料107］※10</td>
+<td>◎［資料245］［資料246］※10</td>
+</tr>
+<tr>
+<td>Character.AI</td>
+<td>○［資料247］</td>
+<td>？</td>
+<td>△［資料248］※9</td>
+<td>△［資料247］［資料248］※9</td>
+<td>○［資料248］※9</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Suno</td>
+<td>△［資料249］※12</td>
+<td>？</td>
+<td>○★［資料34］※12</td>
+<td>◎★［資料34］※12</td>
+<td>？</td>
+<td>◎［資料249］［資料250］※12</td>
+<td>？</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Kimi</td>
+<td>○［資料251］</td>
+<td>◎［資料252］</td>
+<td>○［資料251］</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料251］</td>
+<td>◎［資料251］</td>
+</tr>
+<tr>
+<td>WorkBuddy</td>
+<td>○［資料263］</td>
+<td>◎［資料263・資料265］</td>
+<td>◎［資料262・資料263］※20</td>
+<td>○［資料263・資料265］※20</td>
+<td>？［資料263］</td>
+<td>？［資料263］</td>
+<td>○［資料261］※20</td>
+<td>◎［資料263］</td>
+</tr>
+<tr>
+<td>Muse</td>
+<td>○［資料28・資料29］</td>
+<td>？［資料28］</td>
+<td>？〈未確認〉</td>
+<td>？〈未確認〉</td>
+<td>？［資料65］</td>
+<td>？〈未確認〉</td>
+<td>？〈未確認〉</td>
+<td>？［資料28］</td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td>△［資料253］※16</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+<td>◎［資料254］</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Higgsfield</td>
+<td>？〈未確認〉</td>
+<td>？〈未確認〉</td>
+<td>◎［資料32・資料33・資料54］</td>
+<td>◎［資料32・資料33］</td>
+<td>◎［資料78］※19</td>
+<td>○［資料78］※19</td>
+<td>？〈未確認〉</td>
+<td>？〈未確認〉</td>
+</tr>
+<tr>
+<td>ElevenLabs</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料255］※13</td>
+<td>○［資料256］※13</td>
+<td>◎［資料257］※13</td>
+<td>◎［資料258］※13</td>
+<td>？</td>
+<td>？</td>
+</tr>
+<tr>
+<td>Kling AI</td>
+<td>？</td>
+<td>？</td>
+<td>○［資料190］</td>
+<td>◎［資料190］※11</td>
+<td>○［資料190］※11</td>
+<td>？</td>
+<td>？</td>
+<td>？</td>
+</tr>
+</tbody>
+</table></div>
+<p>◎は基本＋拡張2条件、○は基本、△は基本の一部を確認。×は非対応を確認、？は公表資料で判定不能。新規の？〈未確認〉は時間内に調査できなかった項目。○の拡張条件は、明示した場合を除き一部または両方が未確認。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>基本</th>
+<th>◎に必要な拡張2条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文章・対話</td>
+<td>自由な指示と文脈を保った文章生成・対話</td>
+<td>ファイル参照／指定箇所編集の専用機能</td>
+</tr>
+<tr>
+<td>Web検索・調査</td>
+<td>情報源を確認できる検索回答</td>
+<td>自動の多段階検索／出典付きのまとまった報告</td>
+</tr>
+<tr>
+<td>画像</td>
+<td>文章から画像を生成</td>
+<td>入力画像を変換／範囲を指定して部分編集</td>
+</tr>
+<tr>
+<td>動画</td>
+<td>文章から動画を生成</td>
+<td>入力画像から生成／既存動画を生成的に編集・延長</td>
+</tr>
+<tr>
+<td>音声</td>
+<td>指定文の読み上げ音声を生成</td>
+<td>声質・話し方を指定／利用条件に従った独自音声・声の複製</td>
+</tr>
+<tr>
+<td>音楽</td>
+<td>指示から楽曲・伴奏を生成</td>
+<td>歌詞と歌声／区間を編集・延長</td>
+</tr>
+<tr>
+<td>コード・アプリ</td>
+<td>指示からコードを生成</td>
+<td>実行・プレビュー／エージェントが複数ファイルを変更し動作確認</td>
+</tr>
+<tr>
+<td>資料・スライド・表</td>
+<td>編集可能な文書・スライド・表計算のどれかを作成</td>
+<td>うち2種類／全3種類</td>
+</tr>
+</tbody>
+</table></div>
+<p>変更はSunoの画像（？→○）と動画（？→◎）。11/17の公式ヘルプで、文章・写真からの映像生成に加え、完成済みクリップの背景・照明・人物の動きを指示で作り替えられることを確認した。画像も指示で変更できるが、範囲を指定する部分編集は未確認。楽曲の区間編集は音楽の◎にのみ数えた。［資料34・資料61・資料250］</p>
+<p>新規のMuseは対話の基本を確認。ブラウザで用事を代行する説明だけでは、検索回答に出典が付くか判定できない。合成音声で会話する機能も、指定文の読み上げ可否は未確認。Higgsfieldは指示による画像生成、写真の変換・部分編集、文章・静止画からの動画生成と既存ショットの修正を確認した。※19 Higgsfield Audioで台本を読み上げ、声質を選び、本人の同意がある音声を複製できる。Seed Audioでは指示から伴奏を生成可能。歌詞・歌声と、生成曲の区間編集・延長の両方は未確認。いずれも前回時点で提供済みの機能。［資料78］［資料28・資料29・資料32・資料33・資料54・資料65］</p>
+<p>※20　WorkBuddyは文脈と添付資料を引き継いで文章を生成し、編集可能なWord・Excel・PPTを作れる。文章による画像生成、入力画像の加工、指定した一部分だけを変える指示例を確認。動画は文章・写真からの生成を確認し、既存動画の編集・延長は未確認。調査ではWebの参照元を示す回答、複数段階の検索と突合、出典付き報告の生成手順を確認した［資料265］。コード生成は確認し、複数ファイルの変更から動作確認までを一貫して行う条件は未確認。指定文の読み上げ・楽曲生成も確認できなかった。7〜10月に資料のある機能は前回時点で提供済み。［資料261・資料262・資料263］</p>
+<p>前回からの条件を次のとおり引き継いだ。</p>
+<ul>
+<li>※1 音声会話・応答の再生だけでは指定文読み上げを確認できない。※2 ChatGPT本体と別画面のCodex・Soraを分けた。※3 Geminiの動画・音楽は年齢、地域、プランで範囲が異なる。</li>
+<li>※4 Claude Researchは対象有料プラン。Officeファイルの作成条件とは別。※5 Claudeの画像△はSVG等の図表。※6 Perplexityの画像・動画はプラン条件あり。※7 Meta AIは地域・段階配信の条件がある。</li>
+<li>※8 Qwenは招待限定機能を除く。※9 Character.AIの画像△は背景、動画△は静止画のアニメーション、音声○は短い指定台本。※10 Gemini Notebookの画像・動画△は資料に基づく図解・解説。資料の一部はDocs・Sheetsで編集。サイトの作成のみをコードの複数ファイル検証に数えない。［資料39］</li>
+<li>※11 Klingの音声○は動画中の指定せりふ。※12 Sunoの文章△は歌詞。楽曲編集には契約条件あり。※13 ElevenLabsの画像・動画は製品内の統合モデル。音声複製には権利・プランの条件がある。</li>
+<li>※15は今回選外となったGrok Buildの旧注記。※16 GitHub Copilotの対話△はコード分野に限ったもの。※17 DeepSeekの検索回答はリンクを確認できるが、報告書形式の拡張条件は未確認。※18 Microsoft Copilotのコードは一般サービスの生成に限定した。※14は前回の選外サービスに割り当てられた番号。</li>
+</ul>
+<p>未再確認〈サービス・項目〉　ChatGPT、Gemini、Meta AI、Doubao、Qwen、Claude、Microsoft Copilot、DeepSeek、Grok、Perplexity、Character.AI、Kimi、GitHub Copilot、ElevenLabs、Kling AIは8項目の各判定を前回から継承。Gemini Notebookはコード以外の7項目、Sunoは文章・Web・音声・コード・資料を継承。Sunoの音楽とGemini Notebookのコードは資料を照合し、記号を維持した。新規3件は各セルに今回の確認状況を示した。</p>
+<blockquote>
+<p>◎・○・△は、共通の判定条件に基づく機能の対応範囲を示します。成果物の品質・精度・使いやすさや、課金価値の評価ではありません。×は非対応を確認できたもの、？は公開情報では判定できなかったものです。？〈未確認〉は、今回の時間内に確認できなかったものです。有料プラン限定などの条件は別途注記しています。★は前回から判定が変わったものです。</p>
+</blockquote>
+<h2>K．分析本文</h2>
+<h3>1．同じ物差しで見ると、何が動いたか</h3>
+<p>世界のアプリで利用者を最も多く集めたのはChatGPTだった。11月の推計は約12.3億MAU。大きく増えたのは、そこを追うGeminiとClaudeだ。10月から11月にかけて同じ調査が示した伸びは、ChatGPTの6.19%に対し、Geminiが41.47%、Claudeが50.14%。ただし、伸び率と人数の差は違う。Claudeは約7,552万から約1.13億へ伸びたが、11月の規模はGeminiの約3.82億とはまだ開きがある。Museは前月比83.10%増の2,297万となり、月単位で使う人の存在を確認できた。いずれも利用経路をモバイルに限定した変化である。［資料1・資料2］</p>
+<p>対照的なのがDoubaoだ。前回の中国の調査では9月に4.19億、今回は別の調査で11月に約3.51億。この2点から人数を引き算すると減少に見えるが、今回の調査内部では10月比12.56%増だった。前回との数値の違いには対象端末や推計方法が含まれる。11月を扱う別の週次資料にもChatGPT 10.00億、Doubao 3.17億と異なる推計がある。測定の締め日と収集方法がそろうか分からないため、今回はAICPBが12月3日に公表した月次値に統一した。［資料77］［資料174・資料1・資料2］</p>
+<h3>2．利用できる人が広がった出来事</h3>
+<p>12月2日に明らかになったChatGPTの有料1億超は、無料利用を含む規模の大きさに加え、実際に支払いが発生する規模を捉えた点で大きい。同日にOpenAIは、離席しても作業を続けるdotsを世界のPlus契約者へ広げた。Googleはそれに先立つ11月17日、日本を含む6か国でTasksの無料展開を始めた。二社の変化から分かるのは、個人がこうした機能を試す際に必要だった契約条件が緩んだことだ。使えるようになった人が何人その日に使い、翌月も残ったかは、サービス本体のMAUからは読み取れない。［資料4・資料18・資料22］</p>
+<p>また、OpenAIのGPT-6.2 AstraはChatGPT Work・CodexとGitHub Copilotのどちらにも届けられた。同じモデルが別々のサービスの入口に置かれると、モデルの採用拡大が、特定のサービスの利用増として現れるとは限らない。今回、それぞれの出来事をHに載せ、利用者を別々に計上した理由でもある。［資料15・資料47］</p>
+<h3>3．世界では、入口によって見える市場が違う</h3>
+<p>ChatGPTはアプリで首位に立ち、Webの訪問でも首位、10月21日の会社発表で全経路の週間利用は12億超。12月2日の報道もこの水準を伝えた。指標が異なっても、先頭という判断は変わりにくい。続くGeminiとMeta AIは、ともに月間10億超という会社公表がある。前者はGeminiアプリの数字で、Google検索を通じてAIに接した人全員を含まない。後者はMetaの複数アプリの中でAIを使った人も含み、しかも観測の古さが違う。どちらにも「10億」と書けるが、現時点の僅差の競争を説明できる数字ではない。［資料1・資料3・資料171・資料4・資料5・資料154・資料6］</p>
+<p>中国市場を加えると、中位以下の景色も変わる。Doubaoには11月の単一アプリだけで約3.51億の推計があり、Qwenは以前の一般向け全経路と直近アプリの両方で数億規模が確認できる。一方、音楽のSunoは10月にアプリ2,116万、Webは約8,613万訪問。同じ人が制作途中に何度も戻るため、後者を加えて「約1億人」とはできない。訪問は、アプリだけでは捉えにくい活動の存在を示す補助情報として読む。［資料1・資料2・資料3・資料155］</p>
+<h3>4．日本ではChatGPTとGeminiが接近した</h3>
+<p>全国の20〜69歳を対象に、仕事を含め「現在使っている」サービスを同じ聞き方で尋ねると、6月から9月にChatGPTは30.3%から33.5%へ、Geminiは29.0%から33.1%へ伸びた。上昇はそれぞれ3.2ポイントと4.1ポイント。差は1.3ポイントから0.4ポイントに縮まった。これは標本の点推定の差で、日本の母集団での両者の前後は判断できない。一人で両方を選べる質問だから、Geminiが伸びた分だけChatGPTから人が移ったとは読めない。年齢別では20代の現在利用率はChatGPTが47%、Geminiが41%で、40〜60代では逆にGeminiが上回った。全国平均の接近にはこうした違いもある。［資料9］ 国内の有料利用を示す別調査では、対象者はすでにAIを利用する就業者であり、その率をこの全国パネルに掛けて課金者数を作ることもできない。［資料9・資料80・資料200］</p>
+<p>日本在住の国際的なソフトウェア開発者に限ると、普段使うツールとしてClaudeを挙げた人が648人中468人、ChatGPTは300人だった。調査全体の参加者733人と、この質問に回答した648人を区別する必要がある。国内一般で4.2%だったClaudeの利用が、専門職の環境では大きく見える。日本をひとつの市場として扱う際にも、一般向けチャットと職場の制作・開発では、必要な調査対象が違う。［資料9・資料66］</p>
+<h3>5．順位の境目では何を根拠にしたか</h3>
+<p>同月のアプリとWebの両方で順がそろったDeepSeekとGrok、GrokとPerplexity、Gemini NotebookとCharacter.AIでは、上に置く根拠がある。DoubaoとQwenの順は10月の世界アプリと9月の中国アプリで一致する。一方、ClaudeとMicrosoft Copilotは10月のアプリとWebで順が逆だった。Dはこうした隣接組を個別に示した。前回2〜20位には当時の隣接順を決められないとの注記があり、現在の根拠が強まった組でも前回からの順位変動を示す矢印は付けていない。［資料1・資料2・資料3・資料91・資料174］</p>
+<p>選定境界で判断を変えたのはWorkBuddy。10月のWebはWorkBuddy 2,439万訪問、Grok Build〈旧Cursor〉2,456万訪問と近い。Tencentは11/18にWorkBuddyのDAU1,000万超を公表した。Grok Buildで確認できた日次規模は3月公表の100万超で、どちらも下限のため倍率は出せない。WorkBuddyでは11月に中国アプリMAU710万も観測され、9月にはアプリ・ミニプログラム・PCの合計3,235.3万という別調査もある。後者は3経路の足し算であり、月間実人数に置き換えていない。直近の日次実利用を製品単独で確認できた証拠を重く見て15位に置いた。Kimi・Museとの隣接順までは判断できない。20位Klingは10月アプリ820万と制作実績が根拠。Grok BuildはIDE内の利用がWebに出にくい点を織り込んでも、同時期の活動人数を裏付けられず選外とした。［資料1・資料2・資料3・資料25・資料40・資料162・資料166・資料260］</p>
+<p>ほかにMuseは11月アプリ2,297万、Higgsfieldは登録規模4,000万超と10月Web4,989万訪問で新規選定。Gammaは登録1億超でも同月Web2,081万、Hailuoは単独MAUの観測が古く、両者を外した。測れる経路や期間が違うため、これを利用者減とは判定していない。［資料1・資料3・資料7・資料38・資料123］</p>
+<h3>6．売れた契約と、支払った人</h3>
+<p>ChatGPTは12月2日、個人・業務を含む有料1億超と報じられた。同じサービスの無料を含む全体WAUは12億超。両者が公表下限に近いと置くと、有料比率は約8%〈契約数ベースの概算〉になる。観測週、業務契約の席との対応、非アクティブ契約の数は非開示。下限同士の商は実際の比率の上限にも下限にもならない。個人のみの課金率は未確認。2月の消費者購読を分子にした約5〜6%とは範囲が異なり、増減は判断できない。［資料4・資料50・資料171・資料193］</p>
+<p>Anthropicの目論見書では、9月末までの12か月の売上が顧客あたり10万米ドル未満の層が約4,000万顧客。大口層を別に数えた全製品の売上区分で、Claudeを期末に契約している個人の人数は分からない。米国のRamp対象企業で10月にAnthropicに支払った割合44.8%、OpenAIに支払った割合40.6%も、APIや複数製品の決済を含み得る別の指標だ。a16zは各社の個人有料層の100米ドル級としてClaude 7.3%、Google 1.3%、ChatGPT 1.1%と記載した。この3値の対象地域・月・元データは特定できず、記事が別に示す米国電子レシートパネルの値と掛け合わせなかった。［資料12・資料13・資料49］</p>
+<p>中国の個人向け定額では、WorkBuddy旗艦版は通常月払い999 CNY（約149 USD）で上位プランに該当する。月ごとの自動更新は700 CNY（約104.40 USD）。Kimi Maxは公式表の月額699 CNY（自動更新、約104.25 USD）で、税の扱いによって境界をまたぎ得るため判定を保留した。いずれも個人有料契約に占める各プランの割合は未確認。［資料51・資料52・資料261］</p>
+<h3>7．同じ会社でも、モデルとエージェントへの入口は違う</h3>
+<p>日本で使える定額経路を比べると、GPT-6.2 AstraはPlusのWork・Codex、Claude Fable 5.2はMax、Gemini 4 CarbonはUltra 5xから確認できた。一方、エージェントのTasksとMuseには無料の入口があり、Claude Duetは有料契約者でも日本では招待を待つ。モデル発表に「利用可能」とあっても、通常のチャット、開発画面、従量API、個人環境で継続するエージェントは、それぞれ使える場所も参加条件も異なる。［資料15・資料16・資料17・資料20・資料22・資料29・資料44］</p>
+<p>Metaが最も高度と明記したMuse Wonder Fullの入口は、月50米ドルのMuse Codeである。日本でエージェントMuseを無料で使えることとは契約条件が異なる。［資料70］ MetaのMuseという語は、個人に作業環境を用意するサービス名にも、モデル系列Muse Wonderの一部にも現れる。Muse Wonderで特化モデルを訓練したという公表は、無料のMeta AIで基盤モデル本体を直接選べることを意味しない。Museの通常プランは無料で基本的にSpark、有料でWonderを使えると11/22に報じられた。最高契約の既定モデルは未確認。［資料29］ xAIでもGrokチャットと開発環境Grok Buildで、モデルの無料枠の案内が異なる。料金表を見る際は、最安のサービス契約額と、目当てのモデルを定額内で使うための額を別々に見ると判断しやすい。［資料23・資料24・資料25・資料30・資料31］</p>
+<h3>8．機能の広がりが分かる場面</h3>
+<p>Sunoでは作った曲に対して文章や写真からビジュアルを作れるようになり、画像の生成と、完成した動画の背景・照明・人物の動きを指示で変える機能を確認できた。曲作りの利用者が完成後に映像を加えられる一続きの制作手順が見える。Higgsfieldは既存映像のショットを選び、変更を指示して作り直す具体的な編集手順まで公表している。同じ「動画を作れる」でも、画像を動かせる段階と、仕上がった場面を指定して作り替えられる段階とでは、作業途中に戻れる範囲が異なる。［資料33・資料34・資料54］</p>
+<h3>9．この表でまだ測れないもの</h3>
+<p>埋め込みAI、開発環境、APIはスマホアプリの人数やWeb訪問に出にくい。反対に広告やニュースから一度だけ来た人もWeb訪問には入り得る。日本のAgent iは5月のブラウザ推計623万MAUを確認できたが、11月公開の専用アプリの継続率や、有料会員のうち実際にAIを利用した人数は未確認だ。代表者・価格の一部は締切後に閲覧した更新日不明のヘルプまたは10月の記録を用いた。今回は提供条件の変更日を特定できたものを優先し、経路の不明な数字や契約条件にはその限界を残した。［資料10・資料43・資料55］</p>
+<h2>L．出典と計算の対応</h2>
+<p>［公］は提供企業の公式資料・公的書面、［調］は外部調査・行動ログ推計、［報］は取材報道・価格観察、［計］は本稿の計算。企業が語った内容でも、記者を経由した数値は［報］とした。日付に年の記載がなければ2026年。元の公表日が特定できない資料では、確認日や当時の記録であることを記載した。動的な料金表等は締切後の閲覧を明示し、締切時の同一性を確かめられない箇所を未確認とした。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>出典番号</th>
+<th>主張・数値</th>
+<th>指標・地域・範囲・時点</th>
+<th>出典名</th>
+<th>URL</th>
+<th>情報源区分</th>
+<th>裏づけとなる記述の要約</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>資料1</td>
+<td>11月のアプリMAUと前月比</td>
+<td>2026/11、世界アプリ榜と中国国内榜。人数は調査推計</td>
+<td>AI产品榜（AICPB）11月版を報じるAI测试网〈12/3〉</td>
+<td><a href="https://aitest123.com/news/f90tka">原典</a></td>
+<td>［調（転載経由）］</td>
+<td>ChatGPT・Gemini・Claude・Muse、中国のDoubao、WorkBuddy・LingGuangの各値。サービス別表の順位と地域区分に従う。調査母集団の全仕様は未確認。</td>
+</tr>
+<tr>
+<td>資料2</td>
+<td>10月のアプリMAU</td>
+<td>2026/10、世界のモバイルアプリ別。デスクトップ・Web・APIを別扱い</td>
+<td>AI产品榜『2026年10月全球AI应用榜』掲載版〈正確な公開日未確認、11月掲載〉</td>
+<td><a href="https://www.python88.com/topic/202976">原典</a></td>
+<td>［調］</td>
+<td>榜の製品別月間アクティブ数を万単位で記載。企業公表の全経路MAUと加算しない。11月との増減は同調査の前月比を優先。</td>
+</tr>
+<tr>
+<td>資料3</td>
+<td>10月の製品別Web訪問</td>
+<td>世界のWebドメイン月間訪問、2026/10</td>
+<td>AI产品榜『2026年10月全球AI网站榜』掲載版〈11月、日未確認〉</td>
+<td><a href="https://www.python88.com/topic/203219">原典</a></td>
+<td>［調］</td>
+<td>Claude、DeepSeek、Notebook、Kimi、Suno、Higgsfield、Gammaに加え、Workbuddy 24.39M（前月比＋37.51%）、Vibe Coding表7位のcursor 24.56M（＋11.25%）。改称は資料25。掲載表には対象ドメインの文字列がなく、リダイレクトの集計範囲は未確認。訪問の回数で、利用者のユニーク数は不明。サイト内でAIを使わない閲覧もあり得る。</td>
+</tr>
+<tr>
+<td>資料4</td>
+<td>ChatGPT有料1億超、週間利用12億超</td>
+<td>世界、消費者＋業務。報道時点の説明。観測日・週は未確認</td>
+<td>Business Insider『ChatGPT hits 100 million paid users』〈12/2〉</td>
+<td><a href="https://www.businessinsider.com/chatgpt-hits-100-million-paid-users-2026-12">原典</a></td>
+<td>［報］</td>
+<td>会見での発言と広報による消費者・ビジネス契約の範囲確認。1億を個人限定にできない。WAUの12億超は以前の公式発表でも確認。</td>
+</tr>
+<tr>
+<td>資料5</td>
+<td>GeminiアプリMAU10億超</td>
+<td>全世界、2026年7〜9月期決算の説明。個別の観測月未確認</td>
+<td>Alphabet CEO『Q3 2026 earnings』〈10/28〉</td>
+<td><a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/">原典</a></td>
+<td>［公］</td>
+<td>決算資料・図版のGemini app月間利用。Google検索全体と組み込みAIの別指標を除外。</td>
+</tr>
+<tr>
+<td>資料6</td>
+<td>Meta親アプリ群の人数の範囲</td>
+<td>2026年7〜9月期、Meta全体</td>
+<td>Meta Reports Third Quarter 2026 Results〈10月決算発表〉</td>
+<td><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">原典</a></td>
+<td>［公］</td>
+<td>Family daily active peopleはMetaサービス群の人数。Meta AI単独の月間人数の更新には使用できない。</td>
+</tr>
+<tr>
+<td>資料7</td>
+<td>Higgsfieldの利用実績4,000万超、資金調達・運営</td>
+<td>世界、10月発表・ユーザー数の集計日未確認</td>
+<td>Higgsfield Series B Extension／Bloomberg〈ともに10/23〉</td>
+<td><a href="https://higgsfield.ai/blog/higgsfield-series-b-extension-tcv-nvidia">原典</a>・<a href="https://www.bloomberg.com/news/articles/2026-10-23/nvidia-tcv-invest-in-ai-video-startup-higgsfield-in-series-b-extension">関連資料2</a></td>
+<td>［公・報］</td>
+<td>公式の利用実績を同日報道が登録規模として紹介。人数のうち現在も使っている割合は未確認。共同創業者・CEOの肩書を含む。</td>
+</tr>
+<tr>
+<td>資料8</td>
+<td>Higgsfield利用3,200万超・有料購読100万弱</td>
+<td>世界、集計末日・期間未確認、9月発表</td>
+<td>Higgsfield『$1B Annualized Revenue Run Rate』〈9/29〉</td>
+<td><a href="https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate">原典</a></td>
+<td>［公］</td>
+<td>全体の利用と有料購読を別々に記載。利用実績はMAUと定義されておらず課金率は計算しない。</td>
+</tr>
+<tr>
+<td>資料9</td>
+<td>日本の9月現在利用率</td>
+<td>日本全国20〜69歳、9/2〜9、n=1,254、複数回答</td>
+<td>日本リサーチセンター『生成AIに関する調査』〈10/27〉</td>
+<td><a href="https://www.nrc.co.jp/report/261027.html">原典</a></td>
+<td>［調］</td>
+<td>本文およびサービス別図。利用は仕事を含む現在利用。登録パネルを地域・性別・年代で補正。6月値との比較は同じ設問。5〜7位の個別値はv1のサービス別図の記録を継承。工程4で再確認した本文は「2%以下」まで。個別回答の重なりと補正後の差の標準誤差は未確認。1・2位および5〜7位の母集団での前後は判断できない。</td>
+</tr>
+<tr>
+<td>資料10</td>
+<td>Agent iの日本iOS配信、既存の利用経路、LYP</td>
+<td>日本、11/10提供、会員連携は11月</td>
+<td>LINEヤフー公式リリース〈11/10〉、Impress Watch〈11/6〉</td>
+<td><a href="https://www.lycorp.co.jp/ja/news/release/020972/">原典</a>・<a href="https://www.watch.impress.co.jp/docs/news/2154114.html">関連資料2</a></td>
+<td>［公・報］</td>
+<td>LINE・Yahoo! JAPANに加え専用アプリが登場。LYPの加入者全体がAgent iを利用しているとは記載しない。</td>
+</tr>
+<tr>
+<td>資料11</td>
+<td>GitHub Copilotの一つのモデル利用者300万</td>
+<td>世界、10/28決算でいう前月、2026/9</td>
+<td>Microsoft FY2027 Q1 earnings call〈10/28〉</td>
+<td><a href="https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1">原典</a></td>
+<td>［公］</td>
+<td>CopilotでMAI Code Flashを使った利用者。Copilot全モデルのユニーク利用・有料数とは別。</td>
+</tr>
+<tr>
+<td>資料12</td>
+<td>月100 USD級の構成比。Claude 7.3%、Google 1.3%、ChatGPT 1.1%</td>
+<td>記事第1節で各社の個人有料層を比較。3値に直接対応する地域・対象月・データ提供元は未確認</td>
+<td>a16z『The Top 100 Gen AI Consumer Apps, 7th edition』〈10/5〉</td>
+<td><a href="https://a16z.com/100-gen-ai-apps-7/">原典・第1節と第2節</a></td>
+<td>［調］</td>
+<td>第1節のClaude Maxの段落と、その前後の購読者の説明を照合。第2節で米国のYipitData電子レシートパネル、8月と明記された4.5%は、3社のいずれかへの加入率。3構成比の専用図注は確認できず、属性を転用しない。</td>
+</tr>
+<tr>
+<td>資料13</td>
+<td>Anthropic全社の顧客あたり売上別区分</td>
+<td>全製品・APIを含む、2026/9/30までの直近12か月</td>
+<td>Anthropicの最終目論見書、SEC提出 Form 424B4〈11/19〉</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm">目論見書・MD&amp;Aの顧客拡大に関する段落</a></td>
+<td>［公］</td>
+<td>売上10万USD未満は約4,000万顧客で売上の26%。10万USD以上11,900超のうち100万USD以上1,900超、1,000万USD以上約250。大口指標は同じ組織のアカウントを集約。企業という区分を直接追跡せず、支出額を組織利用の目安とする。各階層の個人・法人内訳や現契約数は公表値から出せない。</td>
+</tr>
+<tr>
+<td>資料14</td>
+<td>Claudeの個人向けMax・Ultra</td>
+<td>通常月払い料金、2026/10/30</td>
+<td>Claude Changelog『Ultra plan』〈10/30〉</td>
+<td><a href="https://claude.com/changelog/ultra-plan">原典</a></td>
+<td>［公］</td>
+<td>従来のMaxの2段階をMax・Ultraとして案内。最大利用枠の価格は月200 USD。</td>
+</tr>
+<tr>
+<td>資料15</td>
+<td>GPT-6.2 Astra／Solの位置づけ・提供</td>
+<td>個人のChatGPT Work・Codexで11/17展開、APIは別</td>
+<td>OpenAI『Introducing GPT-6.2 Astra and GPT-6.2 Sol』〈11/17〉、開発者モデル一覧〈更新日未詳〉</td>
+<td><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">原典</a>・<a href="https://developers.openai.com/api/docs/models/all">関連資料2</a></td>
+<td>［公］</td>
+<td>Astraを同社の複雑な課題向け最高モデルと位置づけ。Plusを含む対象プランでWork・Codexを展開。API経路も提供。</td>
+</tr>
+<tr>
+<td>資料16</td>
+<td>Fable 5.2の個人提供・モデルの使い分け</td>
+<td>11/9提供、Mythosは対象を限定</td>
+<td>Anthropic『Claude Fable 5.2 and Mythos 5.2』〈11/9〉</td>
+<td><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">原典</a></td>
+<td>［公］</td>
+<td>Opusから複雑な作業で上に切り替えるモデルとしてFable・Mythosを明示。個人向けFableと検証済み組織向けMythosを区別する。</td>
+</tr>
+<tr>
+<td>資料17</td>
+<td>Fableの定額枠・追加課金・経路</td>
+<td>11/9発売時とキャンペーン終了後、一般個人</td>
+<td>Claude Help『Claude Fable models on your plan』『Fable 5.2 launch offers』〈日付不詳・11月の適用期間記載〉</td>
+<td><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan">原典</a>・<a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers">関連資料2</a></td>
+<td>［公］</td>
+<td>Max・Ultraの通常枠、Proの従量、発売記念の一時枠を区別。Web／アプリ／Claude Codeの必要バージョンを明記。</td>
+</tr>
+<tr>
+<td>資料18</td>
+<td>dotsの提供日・Plusへの拡大・個人環境</td>
+<td>9/29当初の提供地域、12/2世界にPlus対象拡大</td>
+<td>OpenAI『Introducing dots』『Bringing dots to more people in ChatGPT』〈9/29・12/2〉</td>
+<td><a href="https://openai.com/index/introducing-dots/">原典</a>・<a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">関連資料2</a></td>
+<td>［公］</td>
+<td>専用コンピューター、離席中の継続、接続した道具による作業、契約別提供範囲を説明。</td>
+</tr>
+<tr>
+<td>資料19</td>
+<td>Google AIの個人契約・日本料金</td>
+<td>日本Web、通常月額。Plus・Ultra各段階</td>
+<td>Google One公式発表〈5/19〉、Gemini日本契約ページ〈更新日未確認〉</td>
+<td><a href="https://gemini.google/jp/subscriptions/?hl=ja">原典</a>・<a href="https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/">関連資料2</a></td>
+<td>［公］</td>
+<td>日本のPlusとUltraの利用枠別料金を確認。Notebookを含む共通契約で個別利用者数は分離できない。</td>
+</tr>
+<tr>
+<td>資料20</td>
+<td>Gemini 4 Carbonの位置づけ・一般提供</td>
+<td>グローバルと日本のUltra契約、11/10</td>
+<td>Google『Gemini 4 Carbon now available』・同日本語版〈11/10、現地日付〉</td>
+<td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/">原典</a>・<a href="https://blog.google/intl/ja-jp/company-news/technology/gemini-4-carbon/">関連資料2</a></td>
+<td>［公］</td>
+<td>先行限定公開から個人Ultraへ展開、Geminiアプリ・Antigravityの入口を記載。開発者APIは別経路。</td>
+</tr>
+<tr>
+<td>資料21</td>
+<td>Gemini 4 Neonの一般提供</td>
+<td>日本を含むPro／Ultra、11/18</td>
+<td>Google Japan『Gemini 4 Neon のご紹介』〈11/18〉</td>
+<td><a href="https://blog.google/intl/ja-jp/company-news/technology/introducing-gemini-4-neon/">原典</a></td>
+<td>［公］</td>
+<td>推論時の応答速度に軸を置くモデルを有料契約に展開。Carbonの全契約を置き換えたとは扱わない。</td>
+</tr>
+<tr>
+<td>資料22</td>
+<td>Tasks in Geminiの無料提供、旧Spark、個別環境</td>
+<td>米国で5月先行、日本7/29に開始、11/17に無料展開</td>
+<td>Google米国・日本のGemini発表〈5/19・7/29・11/17〉、ITmedia〈11/19〉</td>
+<td><a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/">原典</a>・<a href="https://blog.google/intl/ja-jp/company-news/technology/gemini-spark-comes-to-japan/">関連資料2</a>・<a href="https://gemini.google/release-notes/">関連資料3</a>・<a href="https://www.itmedia.co.jp/news/article/2611/19/2000003319/">関連資料4</a>・<a href="https://support.google.com/gemini/answer/17094507?hl=ja">Googleヘルプ・Sparkの改称</a></td>
+<td>［公・報］</td>
+<td>クラウドの個別環境で、離席中にも接続ツールで作業する。日本を含む6か国の無料展開は11/17の公式発表。旧Sparkの後継・10月の名称移行は11/19報道。公式ヘルプにも改称の明記があるが日付不明、12/5閲覧時の文面と締切時点との同一性は未確認。</td>
+</tr>
+<tr>
+<td>資料23</td>
+<td>Xの統一個人プランと対象製品</td>
+<td>米ドル、10/12の通常価格。Grok・Build・Botは提供範囲が異なる</td>
+<td>Grok『X Subscription』〈10/12〉</td>
+<td><a href="https://grok.com/news/x-subscription">原典</a></td>
+<td>［公］</td>
+<td>Plus・Premium・Super・Ultraの月額と各製品での利用枠を区別した。</td>
+</tr>
+<tr>
+<td>資料24</td>
+<td>Grok 4.7の提供・位置づけ、Build無料枠</td>
+<td>9/21、10/3、後継の開発環境</td>
+<td>xAI『Grok 4.7』、Grok Release Notes、Available models〈9/21・10/3・ヘルプ日不明〉</td>
+<td><a href="https://spacexsi.com/news/grok-4-7">原典</a>・<a href="https://grok.com/release-notes/oct-03-2026">関連資料2</a>・<a href="https://grok.com/help/models-and-usage/available-models">関連資料3</a></td>
+<td>［公］</td>
+<td>9/21の提供元はコーディング・知識作業分野での最上位と明記。初日の案内はCursor、Grok Build、API等。Expertの案内、開発環境でFree・Plusにも含むという後の案内を照合した。</td>
+</tr>
+<tr>
+<td>資料25</td>
+<td>CursorからGrok Buildへの改称</td>
+<td>11/30、IDE・開発ツール</td>
+<td>Grok『Cursor is now Grok Build』〈11/30〉</td>
+<td><a href="https://grok.com/news/cursor-is-now-grok-build">原典</a></td>
+<td>［公］</td>
+<td>既存の製品、セッション、開発用クライアントを引き継ぐ。別サービスの新規DAUとは扱わない。</td>
+</tr>
+<tr>
+<td>資料26</td>
+<td>Grok BuildでOpenAIモデル提供継続</td>
+<td>12/2発表</td>
+<td>OpenAI、Cursor買収に伴う提供方針〈初出は対象期間前、12/2改訂〉</td>
+<td><a href="https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/">原典</a></td>
+<td>［公］</td>
+<td>今回は本文で使っていない。追記でSpaceXとの新しい合意を示し、当初のアクセス方針を変更。</td>
+</tr>
+<tr>
+<td>資料27</td>
+<td>Grok Bot、単独環境、対象契約</td>
+<td>8/11開始、11/11に1.0。デスクトップ・iOSなど</td>
+<td>Grok『Introducing Grok Bot』『Grok Bot 1.0』、X Subscription製品説明〈8/11・11/11・ヘルプ日未確認〉</td>
+<td><a href="https://grok.com/news/introducing-grok-bot">原典</a>・<a href="https://grok.com/news/grok-bot-1-0">関連資料2</a>・<a href="https://docs.x.ai/x-subscription/grok-bot">関連資料3</a>・<a href="https://apps.apple.com/jp/app/grok-bot/id6794501026">関連資料4</a></td>
+<td>［公］</td>
+<td>継続して動く専用計算環境と接続先への操作を説明。先行の契約名とX統一後のPremiumを区別。</td>
+</tr>
+<tr>
+<td>資料28</td>
+<td>Museサービスの提供・機能と無料利用</td>
+<td>9/8、米国から</td>
+<td>Meta『Introducing Muse, Your Personal AI Agent』・製品ページ〈9/8・製品ページ日不明〉</td>
+<td><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">原典</a>・<a href="https://ai.meta.com/muse/">関連資料2</a></td>
+<td>［公］</td>
+<td>個別の仮想コンピューターを使い、長時間の作業、本人の接続ツールとの連携を行う。</td>
+</tr>
+<tr>
+<td>資料29</td>
+<td>Museの日本提供、契約・料金</td>
+<td>日本10/23提供。11/22報道時の日本Web価格</td>
+<td>Meta日本発表〈10/23〉・契約ヘルプ（日付不明）、ITmedia Mobile〈11/22〉</td>
+<td><a href="https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/">原典</a>・<a href="https://www.meta.com/ja-jp/help/subscriptions/1021145227643680/">関連資料2</a>・<a href="https://www.itmedia.co.jp/mobile/articles/2611/22/news005.html">関連資料3</a></td>
+<td>［公・報］</td>
+<td>無料で開始できる。Power／Maximumと、別のMeta Oneを区別。日本円のWeb価格と、無料は基本Spark・有料ではWonder利用可という区別は11/22の報道。Maximumの既定は未確認。公式ヘルプは12/5閲覧、締切時の同一性未確認。</td>
+</tr>
+<tr>
+<td>資料30</td>
+<td>MuseとMeta AIの専用モデル</td>
+<td>両サービスで11/6展開</td>
+<td>Meta AI Research『Specialized models for Muse and Meta AI』〈11/6〉</td>
+<td><a href="https://research.meta.ai/blog/specialized-models-for-muse-and-metaai">原典</a></td>
+<td>［公］</td>
+<td>Muse Wonderで訓練した特化モデルの展開を説明。基盤モデルそのものの選択とは区別。</td>
+</tr>
+<tr>
+<td>資料31</td>
+<td>Muse Wonder系列、Muse Codeの個人経路</td>
+<td>10/12、開発者製品・API。日本の個人契約可否は未特定</td>
+<td>Meta AI Research『Muse Wonder』〈10/12〉・Muse Code／提供国ヘルプ〈日付不詳〉</td>
+<td><a href="https://research.meta.ai/blog/muse-wonder">原典</a>・<a href="https://dev.meta.ai/products/muse-code">関連資料2</a>・<a href="https://dev.meta.ai/help/accounts-and-login/supported-countries">関連資料3</a></td>
+<td>［公］</td>
+<td>WonderとWonder Fullの2モデルを同社の最も能力の高い系列と表現。どちらもMuse Codeへ、WonderはAPIにも提供。</td>
+</tr>
+<tr>
+<td>資料32</td>
+<td>Higgsfieldの製品内モデル・料金</td>
+<td>世界Web、10月に確認した通常料金</td>
+<td>Higgsfield『Higgsfield Pricing Explained』〈2026/10確認、記事の初出日未確認〉</td>
+<td><a href="https://higgsfield.ai/blog/higgsfield-pricing-explained">原典</a></td>
+<td>［公］</td>
+<td>Free、Starter、Ultra各枠、画像・動画・リップシンクの製品内機能。最大のクレジット構成の月額は確定できない。</td>
+</tr>
+<tr>
+<td>資料33</td>
+<td>Higgsfieldの既存動画の生成編集</td>
+<td>2026/11、WebのEditing Room</td>
+<td>Higgsfield『Editing Room』〈11/21〉ほか編集ガイド</td>
+<td><a href="https://higgsfield.ai/blog/higgsfield-editing-room">原典</a>・<a href="https://higgsfield.ai/blog/how-to-edit-videos-with-ai">関連資料2</a></td>
+<td>［公］</td>
+<td>既存の映像を場面ごとに扱い、選んだカットを指示で作り直せる。</td>
+</tr>
+<tr>
+<td>資料34</td>
+<td>Suno Visuals</td>
+<td>Web・iOS・Android、11/17</td>
+<td>Suno『Introducing Visuals』〈11/17〉</td>
+<td><a href="https://suno.com/blog/introducing-visuals">原典</a>・<a href="https://help.suno.com/en/articles/14662785">関連資料2</a>・<a href="https://help.suno.com/en/articles/14661313">関連資料3</a></td>
+<td>［公］</td>
+<td>曲に付ける画像と映像をテキスト・写真から作成。動画の完成クリップに指示して背景・動作等を変更できる。画像も指示編集は可能で、範囲指定は未確認。</td>
+</tr>
+<tr>
+<td>資料35</td>
+<td>ElevenLabs効果音SFX v3</td>
+<td>ElevenCreative・API、10/29</td>
+<td>ElevenLabs『Sound Effects v3』〈10/29〉</td>
+<td><a href="https://elevenlabs.io/blog/sound-effects-v3">原典</a></td>
+<td>［公］</td>
+<td>文章で効果音を作るモデル。楽曲生成や指定文章読み上げの可否とは別。</td>
+</tr>
+<tr>
+<td>資料36</td>
+<td>Adobe代表者就任</td>
+<td>12/1</td>
+<td>Adobe『Building the next chapter of Adobe』〈12/1〉・公式役員紹介</td>
+<td><a href="https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe">原典</a>・<a href="https://www.adobe.com/about-adobe/leaders/anil-chakravarthy.html">関連資料2</a></td>
+<td>［公］</td>
+<td>Anil ChakravarthyのPresident・CEO就任を確認。</td>
+</tr>
+<tr>
+<td>資料37</td>
+<td>Agent i運営会社の本社・代表者</td>
+<td>日本、会社概要12/5参照・締切時点との厳密な同一性未確認</td>
+<td>LINEヤフー『会社概要』〈更新日未確認〉</td>
+<td><a href="https://www.lycorp.co.jp/ja/company/overview">原典</a></td>
+<td>［公］</td>
+<td>会社名・所在地・代表取締役の会社自身による表記。</td>
+</tr>
+<tr>
+<td>資料38</td>
+<td>Gamma登録1億超</td>
+<td>世界、累計登録。対象日不明</td>
+<td>Gamma Research『Small Models』〈2026/11、日未確認〉</td>
+<td><a href="https://research.gamma.app/2026/11/small-models">原典</a></td>
+<td>［公］</td>
+<td>利用登録者の累計が大きい。月間に使ったことは示さない。</td>
+</tr>
+<tr>
+<td>資料39</td>
+<td>Gemini NotebookのInteractive Sites</td>
+<td>11/16、資料からWebサイトを生成</td>
+<td>Google『Interactive sites in Gemini Notebook』〈11/16〉</td>
+<td><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/">原典</a></td>
+<td>［公］</td>
+<td>ソースからサイトを組み立て、共有可能。複数ファイルのテストを行う開発用エージェントとは区別。</td>
+</tr>
+<tr>
+<td>資料40</td>
+<td>WorkBuddy DAU1,000万超</td>
+<td>製品単独。2026年7〜9月期決算で11/18に公表、DAUの特定の日・地域内訳・端末間重複の処理は未詳</td>
+<td>Tencent 2026 Third Quarter Results〈11/18〉、新華網〈11/19〉</td>
+<td><a href="https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=3">Tencent公式決算・事業ハイライト</a>・<a href="https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=1">Tencent決算発表・冒頭の会社見解</a>・<a href="https://www1.xinhuanet.com/tech/20261119/2de9c90cea4e406ea38469875a3b6439/c.html">同時代報道</a></td>
+<td>［公・報］</td>
+<td>Tencentは利用者の日間LLMトークン総消費量を基準に、中国最大のAIアプリとの自社見解を示した。新華網は「国内最大級の一つ」と報道。DAUは別に公表した1,000万超であり、人数による中国順位・MAU・有料人数は未確認。</td>
+</tr>
+<tr>
+<td>資料41</td>
+<td>LingGuang 2.0</td>
+<td>中国、10/27の製品公開</td>
+<td>Ant Group、LingGuang 2.0発表〈10/27〉</td>
+<td><a href="https://www.antgroup.com/en/news-media/press-releases/1793066400000">原典</a></td>
+<td>［公］</td>
+<td>個人の依頼を継続実行するAIと、生成するミニアプリの使い方を説明。</td>
+</tr>
+<tr>
+<td>資料42</td>
+<td>SBI証券チャットサポート</td>
+<td>日本、10/30から提供</td>
+<td>SBIグループ／SBI証券・Ridge-i共同開発発表〈11/2〉</td>
+<td><a href="https://www.sbigroup.co.jp/news/pr/2026/1102_16710.html">原典</a></td>
+<td>［公］</td>
+<td>開始日、運営・開発関係を記載。証券口座をAIチャットの利用者数に転用しない。</td>
+</tr>
+<tr>
+<td>資料43</td>
+<td>Agent i 623万、ChatGPT 2,670万、Gemini 1,190万、Claude 253万</td>
+<td>国内10代以上の2026/5 MAU推計。Agent iはWeb測定</td>
+<td>ヴァリューズ『生成AIサービスの利用動向』企業発表〈10/9〉</td>
+<td><a href="https://prtimes.jp/main/html/rd/p/000000231.000007396.html">原典</a></td>
+<td>［調］</td>
+<td>Web・スマホアプリの行動ログに基づく国内推計。デスクトップアプリ対象外。各サービスで捉える経路が異なり、日本の人口に率を掛けていない。</td>
+</tr>
+<tr>
+<td>資料44</td>
+<td>Claude Duet 米国／日本、招待・作業環境</td>
+<td>10/21米国の研究プレビュー、11/26に日本拡大</td>
+<td>Claude Duet公式製品・解説〈プレビュー当初・更新日未確認〉、ITmedia AI+〈11/26〉</td>
+<td><a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">原典</a>・<a href="https://claude.com/product/claude-duet">関連資料2</a>・<a href="https://claude.com/resources/articles/claude-duet">関連資料3</a>・<a href="https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/">関連資料4</a></td>
+<td>［公・報］</td>
+<td>自分用のコンピューター、長時間の処理、接続アプリによる操作を提供。日本は待機リスト・招待制。</td>
+</tr>
+<tr>
+<td>資料45</td>
+<td>OpenAI・Anthropicの日本iOS価格</td>
+<td>日本ストアの個人向けアプリ内購入。12/5照合</td>
+<td>Apple App Store日本、各社アプリの購入欄〈動的・公表日未確認〉</td>
+<td><a href="https://apps.apple.com/jp/app/chatgpt/id6448311069">原典</a>・<a href="https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684">関連資料2</a></td>
+<td>［公］</td>
+<td>アプリ内の月額価格。米国Web通常料金とは別経路で、締切直前との差は完全には照合できない。</td>
+</tr>
+<tr>
+<td>資料46</td>
+<td>Anthropic IPOの完了</td>
+<td>11/20</td>
+<td>Anthropic『IPO close』〈11/20〉</td>
+<td><a href="https://www.anthropic.com/news/ipo-close">原典</a></td>
+<td>［公］</td>
+<td>募集完了を発表。売上等は生成AIサービス単独の契約数の代用にしない。</td>
+</tr>
+<tr>
+<td>資料47</td>
+<td>GitHub CopilotでGPT-6.2 Astra／Sol提供</td>
+<td>11/17現地日付、利用経路・プラン条件あり</td>
+<td>GitHub Changelog、GPT-6.2 Astra and Sol now available〈本文11/17、URL日付11/18〉</td>
+<td><a href="https://github.blog/changelog/2026-11-18-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/">原典</a></td>
+<td>［公］</td>
+<td>自社サービス内で両モデルを提供。ChatGPTの課金者数には足さない。</td>
+</tr>
+<tr>
+<td>資料48</td>
+<td>Kling 4.0の提供日</td>
+<td>10/15、一般の映像生成</td>
+<td>Kuaishou IR『Kling AI Officially Launches Next-Generation Kling 4.0』〈10/16発表・提供10/15〉</td>
+<td><a href="https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising/">原典</a></td>
+<td>［公］</td>
+<td>10月前半に公開。11月の新規モデルとして数えない。</td>
+</tr>
+<tr>
+<td>資料49</td>
+<td>Anthropic 44.8%、OpenAI 40.6%、SpaceXAI 6.3%</td>
+<td>米国Ramp対象企業、2026/10。ベンダー別の支払い</td>
+<td>Ramp『November 2026 AI Index』〈11/11〉</td>
+<td><a href="https://ramp.com/data/ai-index-nov-2026">原典</a></td>
+<td>［調］</td>
+<td>観測企業を分母に、当該事業者への決済がある企業を集計。企業顧客の世界全数、無料利用、単独製品の導入率とは異なる。</td>
+</tr>
+<tr>
+<td>資料50</td>
+<td>ChatGPTの有料比率・約8%〈契約数ベースの概算〉</td>
+<td>世界、個人・業務合算の有料と無料・有料を含む全体WAU。12/2報道、観測日・週は未特定</td>
+<td>本稿計算、Business Insider〈12/2〉・OpenAI〈10/21〉</td>
+<td><a href="https://www.businessinsider.com/chatgpt-hits-100-million-paid-users-2026-12">有料とWAU</a>・<a href="https://openai.com/index/chatgpt-ads-expands-26-new-countries/">WAUの公式発表</a></td>
+<td>［計］</td>
+<td>有料1億超と全体WAU12億超の公表下限を代表値と仮定し、1億÷12億×100を整数に丸めて約8%。同一サービス全体の規模比。下限からどれだけ離れるか、非アクティブ契約・席数と実人数の差は不明。個人課金率にも実際の比率の上下限にも使えない。</td>
+</tr>
+<tr>
+<td>資料51</td>
+<td>Kimiの個人向け契約、モデル</td>
+<td>中国10/19・10/24、プラン額は人民元</td>
+<td>Kimi Membership overview／Kimi K3.1 Pro〈10/19・10/24〉</td>
+<td><a href="https://www.kimi.com/en/help/membership/membership-overview">原典</a>・<a href="https://www.kimi.com/help/membership/membership-overview">中国向け料金表・10/19購入画面</a>・<a href="https://www.kimi.com/en/blog/kimi-k3-1-pro">関連資料2</a></td>
+<td>［公］</td>
+<td>中国向け購入画面の月額は自動更新。Maxは699 CNY、Ultraは1,399 CNYで、別の通常月払い額と税内訳は未確認。定額部分と追加利用を区分。一般サービスとKimi Codeで提供時期に差がある。</td>
+</tr>
+<tr>
+<td>資料52</td>
+<td>1 USD＝6.7052 CNY（12/3）</td>
+<td>中国外貨取引センター、締切以前に公表された直近の対米ドル中間値</td>
+<td>中国外貨取引センター／中国新聞網の同日発表値〈12/3〉</td>
+<td><a href="https://www.chinamoney.org.cn/english/bmkcpr/index.html">原典</a>・<a href="https://www.chinanews.com/cj/2026/12-03/10741774.shtml">関連資料2</a></td>
+<td>［公・報］</td>
+<td>各月額を6.7052で割る。WorkBuddy旗艦版の通常月払い999 CNYは約148.99 USD、自動更新700 CNYは約104.40 USD。Kimi Maxの699 CNYは約104.25 USD。1,399・500 CNYも同率で計算。円価格が存在する契約まで同じレートで換算しない。</td>
+</tr>
+<tr>
+<td>資料53</td>
+<td>Klingの月払い・初回価格と継続請求の違い</td>
+<td>世界の英語版Web、11/10・11/29の月次表示</td>
+<td>ViewMade『Kling pricing in 2026』〈11/29確認、11月掲載〉、CastTake〈11/10確認、初出日未確認〉</td>
+<td><a href="https://viewmade.com/guides/kling-pricing-2026">原典</a>・<a href="https://casttake.com/kling-ai-pricing">関連資料2</a>・<a href="https://kling.ai/app/membership/membership-plan">関連資料3</a></td>
+<td>［報］</td>
+<td>11/29確認の資料でもStandard 10 USDとUltra+ 619 USDの表示、継続時8.80と544.99を照合。公式購入ページの過去の額を外部が記録。</td>
+</tr>
+<tr>
+<td>資料54</td>
+<td>Higgsfieldの画像部分編集</td>
+<td>公式Web、8/17</td>
+<td>Higgsfield『Edit Photos with AI』〈8/17〉</td>
+<td><a href="https://higgsfield.ai/blog/edit-photos-with-ai-higgsfield">原典</a></td>
+<td>［公］</td>
+<td>対象を選んで入力写真の一部分を変更する操作手順を掲載。</td>
+</tr>
+<tr>
+<td>資料55</td>
+<td>暫定順位・選定と比較不可の判断</td>
+<td>主要20候補の世界規模、対象期間と利用経路はD参照</td>
+<td>本稿の比較判断〈12/4基準〉、AICPB原系列等</td>
+<td><a href="https://www.python88.com/topic/202976">原典</a>・<a href="https://www.python88.com/topic/203219">関連資料2</a>・<a href="https://aitest123.com/news/f90tka">関連資料3</a></td>
+<td>［調・本稿判断］</td>
+<td>重複が分からないため訪問とMAUは足し算せず、同系列の直接的な比較を優先。総合数値・機能点数は算出していない。</td>
+</tr>
+<tr>
+<td>資料56</td>
+<td>Doubaoの中国iOS月額</td>
+<td>中国の公式ストア、12/5照合。締切時点との同一性未確認</td>
+<td>Apple App Store中国、豆包〈公表日未確認〉</td>
+<td><a href="https://apps.apple.com/cn/app/id6459478672">原典</a></td>
+<td>［公］</td>
+<td>専門版の複数の中国元価格を掲載。無料ダウンロードとモデル別無制限利用を混同しない。</td>
+</tr>
+<tr>
+<td>資料57</td>
+<td>Qwen4-Maxの提供範囲</td>
+<td>11/16、クラウド・QwenStudio・QwenWork等</td>
+<td>Alibaba Group『Alibaba Unveils Qwen4-Max』〈11/16〉</td>
+<td><a href="https://data.alibabagroup.com/ecms-files/1532295521/cecc5998-4c9c-4267-9e18-dafbfe2aa10f/%5BPress%20Release%5D%20Alibaba%20Unveils%20Qwen4-Max.pdf">原典</a></td>
+<td>［公］</td>
+<td>発表にある経路を確認。一般向けアプリ全体の既定モデルがすべて置き換わったという根拠にはしない。</td>
+</tr>
+<tr>
+<td>資料58</td>
+<td>Perplexity選択モデル、Teammates</td>
+<td>11/6、WebのMax対象</td>
+<td>Perplexity Changelog『Teammates, fully local Computer on Mac, and voice mode』〈11/6〉</td>
+<td><a href="https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode">原典</a>・<a href="https://www.perplexity.ai/changelog">関連資料2</a></td>
+<td>［公］</td>
+<td>Teammatesを対象契約へ提供。アプリに統合されたモデルの選択肢は時期・経路で変わる。</td>
+</tr>
+<tr>
+<td>資料59</td>
+<td>Character.AI個人向け価格</td>
+<td>米国、10/13の購読条件</td>
+<td>米国州当局の裁判提出書面『States’ Notice of Interest』〈10/14〉</td>
+<td><a href="https://news.delaware.gov/files/2026/10/States-Notice-of-Interest-as-Filed.pdf">原典</a></td>
+<td>［公］</td>
+<td>無料・c.ai lite・c.ai+の料金記載。裁判書面の確認日時を残し、12月現在の改定有無は未確認。</td>
+</tr>
+<tr>
+<td>資料60</td>
+<td>Character.AI資産入札とCEO</td>
+<td>12/2、落札者選定段階</td>
+<td>Character.AI『Successful Completion of Section 363 Sales Auction』〈12/2〉</td>
+<td><a href="https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/">原典</a></td>
+<td>［公］</td>
+<td>対象資産ごとに落札者が異なる。会社がColin AdamsをCEOとして記載。最終譲渡済みと扱わない。</td>
+</tr>
+<tr>
+<td>資料61</td>
+<td>Suno v6系列・製品の生成条件</td>
+<td>9/9提供、11/6案内</td>
+<td>Suno『Introducing v6』／Help〈9/9・11/6〉</td>
+<td><a href="https://suno.com/release-notes/introducing-v6">原典</a>・<a href="https://help.suno.com/en/articles/13924993">関連資料2</a></td>
+<td>［公］</td>
+<td>v6系列の種類、製品内で音楽を生成する条件。Visualsは11月の別機能。</td>
+</tr>
+<tr>
+<td>資料62</td>
+<td>Claudeの旧モデルの選択終了予定</td>
+<td>12/8予定を事前案内。締切時点の状態と区別</td>
+<td>Claude Changelog、Sonnet 4.6のセレクター提供終了の事前案内〈11月〉</td>
+<td><a href="https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector">原典</a></td>
+<td>［公］</td>
+<td>締切後の予定。その日時をすでに切替済みとはしない。個々のアカウントに表示される無料既定は未特定。</td>
+</tr>
+<tr>
+<td>資料63</td>
+<td>Microsoft個人向け料金</td>
+<td>米国・日本、Web。12/5照合</td>
+<td>Microsoft Copilot 個人向けプラン〈公表日未確認〉</td>
+<td><a href="https://www.microsoft.com/ja-jp/copilot/pricing/individuals">原典</a>・<a href="https://www.microsoft.com/en-us/copilot/pricing/individuals">関連資料2</a></td>
+<td>［公］</td>
+<td>PersonalとProの通常月額のドル・円表示を確認。業務向けの席数を含めない。</td>
+</tr>
+<tr>
+<td>資料64</td>
+<td>DeepSeekアプリは無料</td>
+<td>公式スマホアプリ、Webの個人契約は別</td>
+<td>DeepSeek製品発表〈日付未確認〉</td>
+<td><a href="https://www.deepseek.com/news/deepseek-app/">原典</a></td>
+<td>［公］</td>
+<td>アプリ内購入を不要とする公式説明。APIの従量価格はこの表から除外。</td>
+</tr>
+<tr>
+<td>資料65</td>
+<td>Museの音声・アバター／英国提供</td>
+<td>11/5製品更新、11/23英国の成人へ展開</td>
+<td>Meta『Give Your Muse a Voice』／英国展開発表〈11/5・11/23〉</td>
+<td><a href="https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/">原典</a>・<a href="https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/">関連資料2</a></td>
+<td>［公］</td>
+<td>音声対話とアバター、および英国での提供開始を確認。指定文の読み上げ・複製条件は別。</td>
+</tr>
+<tr>
+<td>資料66</td>
+<td>日本在住の国際的な開発者の定期利用</td>
+<td>9/1〜10/1、調査733人・当該設問648人、複数回答</td>
+<td>TokyoDev Developer Survey 2026・結果公開記事〈2026/11〉</td>
+<td><a href="https://2026.surveys.tokyodev.com/en-US/ai-usage/">原典</a>・<a href="https://www.tokyodev.com/articles/the-2026-tokyodev-developer-survey-results-are-out">関連資料2</a></td>
+<td>［調］</td>
+<td>Claude 468、ChatGPT 300、Gemini 249、GitHub Copilot 152、Cursor 74、Microsoft Copilot 72。AIを定期利用するツールを自由参加の調査で質問。全国代表への補正は確認できない。468はClaude欄。別掲Claude Codeの442を足さない。Cursorは今回の主要20の外。</td>
+</tr>
+<tr>
+<td>資料67</td>
+<td>国内開発者の回答割合</td>
+<td>9/1〜10/1、AIツール設問の回答者648人</td>
+<td>本稿計算、TokyoDev〈11月公表〉</td>
+<td><a href="https://2026.surveys.tokyodev.com/en-US/ai-usage/">原典</a></td>
+<td>［計］</td>
+<td>各製品を選んだ回答者数÷648×100、小数第1位に丸める。Claude 468、ChatGPT 300、Gemini 249、GitHub Copilot 152、Cursor 74、Microsoft Copilot 72。複数回答なので合計は100%を超え得る。</td>
+</tr>
+<tr>
+<td>資料68</td>
+<td>モデル・プラン表の定額年換算</td>
+<td>各社の個人月払い定額、国・通貨・時点はI参照</td>
+<td>本稿計算、各社の料金表〈Iの確認時点〉</td>
+<td><a href="https://chatgpt.com/pricing/">原典</a>・<a href="https://gemini.google/jp/subscriptions/">関連資料2</a>・<a href="https://claude.com/pricing/">関連資料3</a>・<a href="https://grok.com/news/x-subscription">関連資料4</a></td>
+<td>［計］</td>
+<td>各行に明記した最安／最高の月払い額を各々12倍。追加利用と初月割引は除外し、年払いのみは年額をそのまま比べる。比較は同一サービス・同一通貨内に限る。WorkBuddyは資料261の通常月払い99×12＝1,188、999×12＝11,988 CNY。月ごとの自動更新なら70×12＝840、700×12＝8,400 CNY。</td>
+</tr>
+<tr>
+<td>資料69</td>
+<td>小豆（Xiaodou）の独立アプリの公開ベータ</td>
+<td>中国、11/24、招待を受けた一般利用者から</td>
+<td>小豆白皮書（公式、更新日不詳）／澎湃による会社発表の転載、TechNode〈11/24〉</td>
+<td><a href="https://xiaodou.my/">原典</a>・<a href="https://www.thepaper.cn/newsDetail_forward_34551661">関連資料2</a>・<a href="https://technode.com/2026/11/24/bytedance-opens-invitation-only-beta-for-xiaodou-personal-ai-assistant/">関連資料3</a></td>
+<td>［公・報］</td>
+<td>Doubaoチームが独立したパーソナルAIを招待制で公開。Doubaoの利用数と同一視しない。</td>
+</tr>
+<tr>
+<td>資料70</td>
+<td>Metaの個人向け最上位はMuse Wonder Full、Power Usageから</td>
+<td>10/12開始、日本の個人向け開発者経路を照合。地理規約11/9版</td>
+<td>Meta Developers『Put your ideas to work with Muse Wonder and Muse Wonder Full』〈10/12〉、Meta Japan〈10/13〉、地域規約〈11/9〉等</td>
+<td><a href="https://dev.meta.ai/resources/blog/build-with-muse-wonder">原典</a>・<a href="https://dev.meta.ai/docs/muse-wonder">関連資料2</a>・<a href="https://dev.meta.ai/products/muse-code">関連資料3</a>・<a href="https://about.fb.com/ja/news/2026/10/introducing-muse-wonder-models/">関連資料4</a>・<a href="https://dev.meta.ai/legal/geographic-use-policy">関連資料5</a>・<a href="https://satorinote.com/meta-muse-wonder-2602/">関連資料6</a></td>
+<td>［公・報］</td>
+<td>公式開発者発表がFullを最高モデルと明記。FullはMuse CodeのPower／Maximum専用でAPI非提供。日本語の提供発表、制限地域の規約、国内の提供先調査を照合した。</td>
+</tr>
+<tr>
+<td>資料71</td>
+<td>X共通契約の日本Web／日本iOS</td>
+<td>日本Web 12/1、iOSは10/31の過去記録も照合</td>
+<td>Space Decode（公式画面の12/1観察）／Grokプラン・Apple日本ストア（更新日未詳）／BotWorks〈10/31確認〉</td>
+<td><a href="https://space-decode.com/explore/company/grok-pricing">原典</a>・<a href="https://grok.com/plans">関連資料2</a>・<a href="https://apps.apple.com/jp/app/grok-build/id6767085653">関連資料3</a>・<a href="https://botworksjapan.com/guides/pricing-japan">関連資料4</a></td>
+<td>［報・公］</td>
+<td>日本Webの通常月額Plus／Premium／Super／Ultraは1,280／5,280／17,800／34,800円（税・手数料別）。日本iOSのPremium 5,280円は税込表示。割引を除く。</td>
+</tr>
+<tr>
+<td>資料72</td>
+<td>ChatGPTの普通のChatとWork／Codexのモデル</td>
+<td>一般個人、10月と11/17の公式提供記録</td>
+<td>OpenAI Help『Intelligent UI in ChatGPT』、ChatGPTリリースノート〈10月・11/17、ヘルプ更新日不詳〉</td>
+<td><a href="https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt">原典</a>・<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">関連資料2</a></td>
+<td>［公］</td>
+<td>通常ChatのFree・GoはGPT-6 Luna。Pro推論はGPT-6 Astra。11/17の6.2の発売発表はWorkとCodexのもの。</td>
+</tr>
+<tr>
+<td>資料73</td>
+<td>Gemini 4 Hydrogenの無料提供と自動選択</td>
+<td>11/12、無料を含むGeminiの一般向けチャットとタスク</td>
+<td>Google Japan『Gemini 4 Hydrogen を、本日よりすべての人に提供開始』〈11/12〉、Geminiモデルヘルプ〈更新日不詳〉</td>
+<td><a href="https://blog.google/intl/ja-jp/company-news/technology/gemini-4/introducing-gemini-4-hydrogen/">原典</a>・<a href="https://support.google.com/gemini/answer/18648722?hl=ja">関連資料2</a></td>
+<td>［公］</td>
+<td>無料プランには自動モードを用意し、質問に応じてHydrogenか軽量モデルを選ぶ。</td>
+</tr>
+<tr>
+<td>資料74</td>
+<td>Claude無料で利用可能なモデル</td>
+<td>個人Web・iOS・Android、9月リリース後</td>
+<td>Anthropic『Claude Sonnet』〈9月提供、ページ更新日は未確認〉</td>
+<td><a href="https://www.anthropic.com/claude/sonnet">原典</a>・<a href="https://claude.com/changelog?model=sonnet">関連資料2</a></td>
+<td>［公］</td>
+<td>Sonnet 5.5で誰でも対話できると明記。4.6については12/8のFreeを含むセレクター提供終了予告を別途確認。</td>
+</tr>
+<tr>
+<td>資料75</td>
+<td>Character.AIの売却条件に州が異議</td>
+<td>米国、11/23</td>
+<td>Minnesota Attorney General、Character.AI売却計画に関する発表〈11/23〉</td>
+<td><a href="https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp">原典</a></td>
+<td>［公］</td>
+<td>州当局が米国のアカウントのチャット履歴を伴う売却に関し異議を表明。アカウント数を現役利用者に置き換えない。</td>
+</tr>
+<tr>
+<td>資料76</td>
+<td>一般Qwenアプリの20以上の用途・組み込みQwen Go!</td>
+<td>10月の機能を11/19決算で説明</td>
+<td>Alibaba Group September Quarter 2026 Results〈11/19〉</td>
+<td><a href="https://www.alibabagroup.com/en-US/document-2060147792046718976">原典</a>・<a href="https://data.alibabagroup.com/ecms-files/1567773279/2c7cfa39-3aa7-466f-b4d2-fb597bc48fd5/September%20Quarter%202026%20Results.pdf">関連資料2</a></td>
+<td>［公］</td>
+<td>Qwenアプリの個人向け機能、QwenWorkの企業向け機能、グループの収益を分離して記載。</td>
+</tr>
+<tr>
+<td>資料77</td>
+<td>別推計での11月アプリMAUの違い</td>
+<td>11/23〜29を扱う週次産業資料。月間推計欄の確定日・観測法は未確認</td>
+<td>『传媒行业周观察』掲載版〈12/2掲載〉</td>
+<td><a href="https://www.baogaobox.com/reports/261202000127747.html">原典</a></td>
+<td>［調（別系列）］</td>
+<td>11月欄のChatGPT 10.00億、Doubao 3.17億、Gemini 1.74億と、12/3のAICPB月次報告に差。系列を混ぜた前月比は作らない。</td>
+</tr>
+<tr>
+<td>資料78</td>
+<td>Higgsfieldの指定文読み上げ・声設定・声複製・音楽生成</td>
+<td>Web製品のAudio。Seed Audio 1.0は6/26提供</td>
+<td>Higgsfield Audio公式解説、アバターガイド、製品更新履歴〈6/26等〉</td>
+<td><a href="https://higgsfield.ai/blog/higgsfield-audio-ai-voice-tools">原典</a>・<a href="https://higgsfield.ai/blog/how-to-make-ai-avatar-2026">関連資料2</a>・<a href="https://higgsfield.ai/creator-hub/changelog">関連資料3</a></td>
+<td>［公］</td>
+<td>指定文を音声にし、プリセット・話し方を選べる。許可された音声の複製を説明。Seed Audioで文章から音楽・伴奏を生成。歌詞・歌声と編集の全条件は未確認。</td>
+</tr>
+<tr>
+<td>資料79</td>
+<td>DeepSeekの対象期間のAPI更新、本体の変更と区別</td>
+<td>11/13、開発者API。既存の一般向けWeb・アプリと区別</td>
+<td>DeepSeek『The full DeepSeek App experience, now via API』〈11/13〉、更新履歴</td>
+<td><a href="https://api-docs.deepseek.com/news/news261113/">原典</a>・<a href="https://api-docs.deepseek.com/updates/">関連資料2</a></td>
+<td>［公］</td>
+<td>一般アプリに存在した機能をAPIでも利用可能にした。一般サービスに11月から新規搭載された根拠には用いない。</td>
+</tr>
+<tr>
+<td>資料80</td>
+<td>日本の当時利用率：ChatGPT30.3%、Gemini29.0%、Copilot15.0%、Claude3.6%、Perplexity2.6%、NotebookLM1.6%、DeepSeek1.4%</td>
+<td>2026/6/3–10、日本20–69歳、NRC登録Webモニターn=1,278、複数回答、エリア・性・年代ウエイト。公表7/10</td>
+<td>日本リサーチセンター「生成AIについて 2026年6月調査」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.nrc.co.jp/report/260710.html">調査本文</a>／<a href="https://www.nrc.co.jp/report/png/f3867c0ace5607f7d338a176606c90f3b7069e7b.png">利用率の原図</a>／<a href="https://www.nrc.co.jp/report/png/9cb7e3773bef2c0d3de41973eb7dfe6a73bc456d.png">期間・標本数の原図</a></td>
+<td>［調］</td>
+<td>当時本文を再確認。少数サービスの詳細値と標本条件は当時の比較元の原図記録を継承。仕事を含む当時利用。MAU・経験率ではない。本文と原図を確認。Genspark1.0%も記載。人口への人数換算は行わない</td>
+</tr>
+<tr>
+<td>資料81</td>
+<td>当時ののFoundationによるGroup PBC支配と取締役任命権。原文確認済み</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>OpenAI Our Structure〈公開日未特定〉</td>
+<td><a href="https://openai.com/our-structure/">原典</a></td>
+<td>［公］</td>
+<td>当時ののFoundationによるGroup PBC支配と取締役任命権。原文確認済み</td>
+</tr>
+<tr>
+<td>資料82</td>
+<td>2015年設立・San Francisco拠点との説明。厳密な設立都市の直接明記ではない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>OpenAI 米上院への証言（2023/5/16）〈公開日未特定〉</td>
+<td><a href="https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate/">原典</a></td>
+<td>［公］</td>
+<td>2015年設立・San Francisco拠点との説明。厳密な設立都市の直接明記ではない</td>
+</tr>
+<tr>
+<td>資料83</td>
+<td>CEOとSan Francisco HQ明記</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>OpenAI Residency〈公開日未特定〉</td>
+<td><a href="https://openai.com/residency/">原典</a></td>
+<td>［公］</td>
+<td>CEOとSan Francisco HQ明記</td>
+</tr>
+<tr>
+<td>資料84</td>
+<td>Google/Alphabet CEO Sundar Pichai</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／2026/7/22 Alphabet Q2 CEO remarks〈公開日未特定〉</td>
+<td><a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/">原典</a></td>
+<td>［公］</td>
+<td>Google/Alphabet CEO Sundar Pichai</td>
+</tr>
+<tr>
+<td>資料85</td>
+<td>米国創業・Mountain View本社。検索抽出で確認、原文openの本文抽出は限定的。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Our story〈公開日未特定〉</td>
+<td><a href="https://about.google/company-info/our-story/">原典1</a> ／ <a href="https://about.google/intl/es_us/our-story/">原典2</a></td>
+<td>［公］</td>
+<td>米国創業・Mountain View本社。検索抽出で確認、原文openの本文抽出は限定的。</td>
+</tr>
+<tr>
+<td>資料86</td>
+<td>Dario CEO</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Anthropic Leadership〈公開日未特定〉</td>
+<td><a href="https://www.anthropic.com/company/leadership">原典</a></td>
+<td>［公］</td>
+<td>Dario CEO</td>
+</tr>
+<tr>
+<td>資料87</td>
+<td>米国本社</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Anthropic Transparency〈公開日未特定〉</td>
+<td><a href="https://www.anthropic.com/transparency/voluntary-commitments">原典</a></td>
+<td>［公］</td>
+<td>米国本社</td>
+</tr>
+<tr>
+<td>資料88</td>
+<td>2021年創業、初期チームのSan Francisco拠点。法人創業地の直接明記ではない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Anthropic Series B（2022/4/29）〈公開日未特定〉</td>
+<td><a href="https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai">原典</a></td>
+<td>［公］</td>
+<td>2021年創業、初期チームのSan Francisco拠点。法人創業地の直接明記ではない</td>
+</tr>
+<tr>
+<td>資料89</td>
+<td>米国創業歴、本社移転、現CEO</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Facts about Microsoft〈公開日未特定〉</td>
+<td><a href="https://news.microsoft.com/facts-about-microsoft/">原典</a></td>
+<td>［公］</td>
+<td>米国創業歴、本社移転、現CEO</td>
+</tr>
+<tr>
+<td>資料90</td>
+<td>（本文でCanvas inline editing、file/PDF、文脈継続、検索引用、画像動画・コード・音声会話。Copyright SpaceXAI LLC）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Grok公式〈公開日未特定〉</td>
+<td><a href="https://x.ai/grok">原典</a></td>
+<td>［公］</td>
+<td>（本文でCanvas inline editing、file/PDF、文脈継続、検索引用、画像動画・コード・音声会話。Copyright SpaceXAI LLC）</td>
+</tr>
+<tr>
+<td>資料91</td>
+<td>Grok：1.17億MAU、SuperGrok系有料約190万</td>
+<td>2026-03-31／MAUはX内Grok利用を含む。有料はSuperGrok・Heavy・Lite直接契約／世界、地域内訳未確認</td>
+<td>SpaceX EU Prospectus、2026-06-05〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。SpaceX公式ホスト。PDF pp65/74がMAU、p140が有料。X Premium系約440万は別。直接有料÷AI利用MAUの約1.6%は範囲の異なる参考比で、全体の実測課金率ではない。</td>
+</tr>
+<tr>
+<td>資料92</td>
+<td>本社SF、2022創業</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Perplexity公式LinkedIn会社プロフィール〈公開日未特定〉</td>
+<td><a href="https://www.linkedin.com/company/perplexity-ai">原典</a></td>
+<td>［公］</td>
+<td>本社SF、2022創業</td>
+</tr>
+<tr>
+<td>資料93</td>
+<td>Meta AI：10億超MAU</td>
+<td>世界／2025 Q3発表／Metaの各アプリ内利用を含む</td>
+<td>Meta Q3 2025 Prepared Remarks〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://s21.q4cdn.com/399680738/files/doc_financials/2025/q3/META-Q3-2025-Prepared-Remarks.pdf">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。Meta AI利用を示す月間人数。SNS全体人数でも単独Meta AIアプリ人数でもない。</td>
+</tr>
+<tr>
+<td>資料94</td>
+<td>大学の寮からFacebookを開始したという本人の一次証言。現職・現本社の根拠にはしない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Harvard掲載・Zuckerberg本人演説（2017/5/25）〈公開日未特定〉</td>
+<td><a href="https://news.harvard.edu/gazette/story/2017/05/mark-zuckerbergs-speech-as-written-for-harvards-class-of-2017/">原典</a></td>
+<td>［公］</td>
+<td>大学の寮からFacebookを開始したという本人の一次証言。現職・現本社の根拠にはしない</td>
+</tr>
+<tr>
+<td>資料95</td>
+<td>Item2本社、署名CEO、Note1法人設立</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／Meta2025 Form10-K〈公開日未特定〉</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">原典</a></td>
+<td>［公］</td>
+<td>Item2本社、署名CEO、Note1法人設立</td>
+</tr>
+<tr>
+<td>資料96</td>
+<td>運営名・対話入口、モデル名と区別</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>DeepSeek公式〈公開日未特定〉</td>
+<td><a href="https://deepseek.com/">原典</a></td>
+<td>［公］</td>
+<td>運営名・対話入口、モデル名と区別</td>
+</tr>
+<tr>
+<td>資料97</td>
+<td>会長Rubo Liang、設立史</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ByteDance公式〈公開日未特定〉</td>
+<td><a href="https://www.bytedance.com/en/">原典</a></td>
+<td>［公］</td>
+<td>会長Rubo Liang、設立史</td>
+</tr>
+<tr>
+<td>資料98</td>
+<td>（Webツールではl=en-GB&amp;uo=4付き旧slugから取得成功。developer Beijing Chuntian Zhiyun、画像動画・コード・文書PPT・自然音声出力。音楽生成は説明になし）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Doubao公式App Store説明〈公開日未特定〉</td>
+<td><a href="https://apps.apple.com/cn/app/id6459478672">原典</a></td>
+<td>［公］</td>
+<td>（Webツールではl=en-GB&amp;uo=4付き旧slugから取得成功。developer Beijing Chuntian Zhiyun、画像動画・コード・文書PPT・自然音声出力。音楽生成は説明になし）</td>
+</tr>
+<tr>
+<td>資料99</td>
+<td>2023年4月・12月の公式説明：単一世界本社なし、当時の梁汝波会長兼CEO。当時の体制更新は未確認。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>TikTok Newsroom：ByteDanceの本社体制〈公開日未特定〉</td>
+<td><a href="https://newsroom.tiktok.com/the-truth-about-tiktok?lang=en-AU">原典1</a> ／ <a href="https://newsroom.tiktok.com/mengupas-mitos-dan-fakta-tentang-tiktok-dari-kantor-pusat-hingga-penyimpanan-data?lang=id-ID">原典2</a></td>
+<td>［公］</td>
+<td>2023年4月・12月の公式説明：単一世界本社なし、当時の梁汝波会長兼CEO。当時の体制更新は未確認。</td>
+</tr>
+<tr>
+<td>資料100</td>
+<td>杭州設立、Eddie Wu CEO</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Alibaba Group Introduction〈公開日未特定〉</td>
+<td><a href="https://www.alibabagroup.com/en-US/about-alibaba">原典</a></td>
+<td>［公］</td>
+<td>杭州設立、Eddie Wu CEO</td>
+</tr>
+<tr>
+<td>資料101</td>
+<td>一般向け公式アプリ説明、9/18更新、画像動画と海外提供法人</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／Qwen公式Google Play〈公開日未特定〉</td>
+<td><a href="https://play.google.com/store/apps/details?id=com.tongyi.intl">原典</a></td>
+<td>［公］</td>
+<td>一般向け公式アプリ説明、9/18更新、画像動画と海外提供法人</td>
+</tr>
+<tr>
+<td>資料102</td>
+<td>2023春設立、北京住所。CEOの明示は確認できず</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Moonshot AI About〈公開日未特定〉</td>
+<td><a href="https://www.moonshot.ai/about">原典</a></td>
+<td>［公］</td>
+<td>2023春設立、北京住所。CEOの明示は確認できず</td>
+</tr>
+<tr>
+<td>資料103</td>
+<td>アカウント・プラン・既存会話継続、Work/Code/Chat3モード。更新日を改称実施日と断定しない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Mistral Help：Le Chat is now Vibe〈公開日未特定〉</td>
+<td><a href="https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe">原典</a></td>
+<td>［公］</td>
+<td>アカウント・プラン・既存会話継続、Work/Code/Chat3モード。更新日を改称実施日と断定しない</td>
+</tr>
+<tr>
+<td>資料104</td>
+<td>2026-04-07公開、フランス本社・独立企業、Arthur Mensch CEO署名</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Mistral European AI playbook〈公開日未特定〉</td>
+<td><a href="https://europe.mistral.ai/">原典</a></td>
+<td>［公］</td>
+<td>2026-04-07公開、フランス本社・独立企業、Arthur Mensch CEO署名</td>
+</tr>
+<tr>
+<td>資料105</td>
+<td>Arthur Mensch共同創業CEO、2023年4月設立</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Mistral AI About〈公開日未特定〉</td>
+<td><a href="https://mistral.ai/about/">原典</a></td>
+<td>［公］</td>
+<td>Arthur Mensch共同創業CEO、2023年4月設立</td>
+</tr>
+<tr>
+<td>資料106</td>
+<td>Character Technologies Inc.、Delaware設立、Silicon Valley本社、Menlo Park住所</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Character.AI About〈公開日未特定〉</td>
+<td><a href="https://character.ai/about">原典</a></td>
+<td>［公］</td>
+<td>Character Technologies Inc.、Delaware設立、Silicon Valley本社、Menlo Park住所</td>
+</tr>
+<tr>
+<td>資料107</td>
+<td>Gemini Notebook：3,000万超利用者、60万組織</td>
+<td>2026-07-16／活動期間・地域内訳未定義</td>
+<td>Google「NotebookLM is now Gemini Notebook」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。peopleとorganizations using。MAUとは明記せず、組織数も有料企業数に読み替えない。</td>
+</tr>
+<tr>
+<td>資料108</td>
+<td>独立・自己資金運営、分散組織。採用ページも閲覧済み</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Midjourney Home／Careers〈公開日未特定〉</td>
+<td><a href="https://www.midjourney.com/home">原典1</a> ／ <a href="https://www.midjourney.com/careers">原典2</a></td>
+<td>［公］</td>
+<td>独立・自己資金運営、分散組織。採用ページも閲覧済み</td>
+</tr>
+<tr>
+<td>資料109</td>
+<td>ReutersでSan Francisco-based、2022サービス開始。2026-05-27規約に法人MidjourneyInc、SouthSanFranciscoの通知住所。公式採用ページはremote創業、SF/London/NYの3拠点。住所を単独でHQと決めず報道との組合せを明示</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Reuters／CNA記事・Midjourney利用規約〈公開日未特定〉</td>
+<td><a href="https://www.channelnewsasia.com/business/warner-bros-discovery-sues-ai-photo-generator-midjourney-stealing-superman-scooby-doo-5333476">原典1</a> ／ <a href="https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service">原典2</a></td>
+<td>［報］</td>
+<td>ReutersでSan Francisco-based、2022サービス開始。2026-05-27規約に法人MidjourneyInc、SouthSanFranciscoの通知住所。公式採用ページはremote創業、SF/London/NYの3拠点。住所を単独でHQと決めず報道との組合せを明示</td>
+</tr>
+<tr>
+<td>資料110</td>
+<td>Anil ChakravarthyのCEO就任は12月1日で、基準日はShantanu Narayen</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Adobe：Anil Chakravarthy次期CEO発表〈公開日未特定〉</td>
+<td><a href="https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo">原典</a></td>
+<td>［公］</td>
+<td>Anil ChakravarthyのCEO就任は12月1日で、基準日はShantanu Narayen</td>
+</tr>
+<tr>
+<td>資料111</td>
+<td>GenerateMusic原曲、Speech台本/声/速度/感情、Effectsが一般提供。歌詞歌声や楽曲区間編集は未確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Adobe：Fireflyの音楽・音声・効果音一般提供〈公開日未特定〉</td>
+<td><a href="https://blog.adobe.com/en/publish/2026/08/20/adobe-firefly-expands-its-creative-ai-studio-generate-music-speech-and-sound-effects-in-one-place">原典</a></td>
+<td>［公］</td>
+<td>GenerateMusic原曲、Speech台本/声/速度/感情、Effectsが一般提供。歌詞歌声や楽曲区間編集は未確認</td>
+</tr>
+<tr>
+<td>資料112</td>
+<td>2026記事でCalifornia発祥、San Jose本社、Shantanu会長CEO。2019記事でLos Altos1982創業と1994San Jose本社設置</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>AdobeのCalifornia創業史・San Jose本社〈公開日未特定〉</td>
+<td><a href="https://blog.adobe.com/en/publish/2026/08/03/honoring-adobe-california-story-investing-in-future">原典1</a> ／ <a href="https://blog.adobe.com/en/publish/2019/06/24/adobe-breaks-ground-on-north-tower-in-san-jose">原典2</a></td>
+<td>［公］</td>
+<td>2026記事でCalifornia発祥、San Jose本社、Shantanu会長CEO。2019記事でLos Altos1982創業と1994San Jose本社設置</td>
+</tr>
+<tr>
+<td>資料113</td>
+<td>2026-01-19更新。契約主体をLeonardo Interactive Pty Ltd T/A Leonardo.Ai (ACN 662 209 485)と明示</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Leonardo Terms of Service〈公開日未特定〉</td>
+<td><a href="https://www.leonardo.ai/terms-of-service">原典</a></td>
+<td>［公］</td>
+<td>2026-01-19更新。契約主体をLeonardo Interactive Pty Ltd T/A Leonardo.Ai (ACN 662 209 485)と明示</td>
+</tr>
+<tr>
+<td>資料114</td>
+<td>買収後もLeonardo独立サービスを維持。19M登録は旧時点なので最新規模には不使用</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Canva：Leonardo.Ai買収発表〈公開日未特定〉</td>
+<td><a href="https://www.canva.com/newsroom/news/leonardo-ai/">原典</a></td>
+<td>［公］</td>
+<td>買収後もLeonardo独立サービスを維持。19M登録は旧時点なので最新規模には不使用</td>
+</tr>
+<tr>
+<td>資料115</td>
+<td>Leonardo.Ai：登録者2,900万</td>
+<td>世界／2025-01-13発表／登録ベース</td>
+<td>Google Cloud／Leonardo.Ai共同発表〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。registered usersであり活動人数・MAUではない。</td>
+</tr>
+<tr>
+<td>資料116</td>
+<td>2026-02-19公開・05-05更新。JJ Fiasson co-founder/CEO、Canva family</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Leonardo Yours to Create〈公開日未特定〉</td>
+<td><a href="https://leonardo.ai/news/leonardo-ai-yours-to-create">原典</a></td>
+<td>［公］</td>
+<td>2026-02-19公開・05-05更新。JJ Fiasson co-founder/CEO、Canva family</td>
+</tr>
+<tr>
+<td>資料117</td>
+<td>Norouzi共同創業CEO、Toronto本社/SFofficeと、Toronto+SF HQの両記述があり注記</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Ideogram 4.0発表〈公開日未特定〉</td>
+<td><a href="https://ideogram.ai/news/ideogram-4.0/">原典</a></td>
+<td>［公］</td>
+<td>Norouzi共同創業CEO、Toronto本社/SFofficeと、Toronto+SF HQの両記述があり注記</td>
+</tr>
+<tr>
+<td>資料118</td>
+<td>Runway：日本の個人利用者数百万人</td>
+<td>日本／2026-06-29発表／利用期間未定義</td>
+<td>Runway／MIXI戦略提携発表〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://runway.com/news/runway-and-mixi-announce-strategic-partnership">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。日本は個人・企業とも第3市場と説明。企業顧客の過去12か月300%増は基数なし。個人の数百万人を日本MAUとは扱わない。</td>
+</tr>
+<tr>
+<td>資料119</td>
+<td>Stripe2023-02-01は2018年NYUで知り合った創業者が米国で会社設立・NYbasedと記載。現公式はNY/SF/Seattle/London/Paris/TelAviv/Tokyoオフィス。創業者の出身地Chile/Greeceをサービス発祥国としない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Stripe共同顧客取材  ／現Runway About〈公開日未特定〉</td>
+<td><a href="https://stripe.com/newsroom/stories/runway">原典1</a> ／ <a href="https://runway.com/about">原典2</a></td>
+<td>［公］</td>
+<td>Stripe2023-02-01は2018年NYUで知り合った創業者が米国で会社設立・NYbasedと記載。現公式はNY/SF/Seattle/London/Paris/TelAviv/Tokyoオフィス。創業者の出身地Chile/Greeceをサービス発祥国としない</td>
+</tr>
+<tr>
+<td>資料120</td>
+<td>Kling AI：6,000万creators、3万enterprise users</td>
+<td>世界／2025年12月時点／2026-01-13発表</td>
+<td>Kuaishou IR「Kling AI Annualized Revenue Run Rate Hits USD240 Million」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-annualized-revenue-run-rate-hits-usd240-million">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。活動期間と有料条件を明記しない。enterprise usersを有料社数・席数に置換しない。</td>
+</tr>
+<tr>
+<td>資料121</td>
+<td>corporate headquartersは北京海淀区、中国と明記</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Kuaishou Investor FAQs〈公開日未特定〉</td>
+<td><a href="https://ir.kuaishou.com/investor-resources/investor-faqs">原典</a></td>
+<td>［公］</td>
+<td>corporate headquartersは北京海淀区、中国と明記</td>
+</tr>
+<tr>
+<td>資料122</td>
+<td>本文でCheng Yixiao co-founder・executive director・chairman・CEOを確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Kuaishou Senior Management〈公開日未特定〉</td>
+<td><a href="https://ir.kuaishou.com/about-us/senior-management">原典</a></td>
+<td>［公］</td>
+<td>本文でCheng Yixiao co-founder・executive director・chairman・CEOを確認</td>
+</tr>
+<tr>
+<td>資料123</td>
+<td>Hailuo AI：平均MAU564.8万、累計4,234.8万、課金31.11万</td>
+<td>世界Web＋アプリ／MAUと課金は2025年1〜9月、累計は9月末</td>
+<td>MiniMax正式目論見書、2025-12-31〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時、本文242ページの表・定義を再確認。本文pp241〜243。MAUは端末・Webアカウントで個人重複あり。課金は9か月中の取引利用者で月額契約数ではなく、平均MAUとの率は算出しない。</td>
+</tr>
+<tr>
+<td>資料124</td>
+<td>CEO・会長等</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>MiniMax Management〈公開日未特定〉</td>
+<td><a href="https://ir.minimax.io/corporate-information/management">原典</a></td>
+<td>［公］</td>
+<td>CEO・会長等</td>
+</tr>
+<tr>
+<td>資料125</td>
+<td>Mellis Inc.、Web/app/API、text/image/video入力</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Pika Terms〈公開日未特定〉</td>
+<td><a href="https://pika.art/terms-of-service">原典</a></td>
+<td>［公］</td>
+<td>Mellis Inc.、Web/app/API、text/image/video入力</td>
+</tr>
+<tr>
+<td>資料126</td>
+<td>Pika：平均MAU140万、登録1,640万、有料25万未満</td>
+<td>MAUは2025年上期の世界Web/mobile／報道2025-10-09。有料の厳密時点は未詳</td>
+<td>Fast Company、Pika’s Demi Guo特集〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.fastcompany.com/91396771/pika-demi-guo-social-ai-video-app">原典・掲載ページ</a></td>
+<td>［報］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。公開本文で会社説明の数値を確認。活動・登録・有料を区別。有料と上期平均MAUの時点が対応せず率は算出しない。</td>
+</tr>
+<tr>
+<td>資料127</td>
+<td>Demi Guo共同創業者・CEO、米国Palo Alto拠点。当時の公式採用ページを確認。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Pika Careers〈公開日未特定〉</td>
+<td><a href="https://pika.art/careers">原典</a></td>
+<td>［公］</td>
+<td>Demi Guo共同創業者・CEO、米国Palo Alto拠点。当時の公式採用ページを確認。</td>
+</tr>
+<tr>
+<td>資料128</td>
+<td>Suno, Inc.。2026-09-03有効の規約をopen確認。Cambridgeの法務連絡住所</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Suno Terms〈公開日未特定〉</td>
+<td><a href="https://about.suno.com/terms">原典</a></td>
+<td>［公］</td>
+<td>Suno, Inc.。2026-09-03有効の規約をopen確認。Cambridgeの法務連絡住所</td>
+</tr>
+<tr>
+<td>資料129</td>
+<td>SunoのCambridge本社を記者が訪問。CEO Mikey Shulmanと同時確認できる。公式規約322の連絡住所も同市だが、連絡住所だけで本社としない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［報］AP取材記事（TechXplore公開PDF転載）、2026-02-26〈公開日未特定〉</td>
+<td><a href="https://techxplore.com/news/2026-02-ai-song-generator-startups-suno.pdf">原典</a></td>
+<td>［公］</td>
+<td>SunoのCambridge本社を記者が訪問。CEO Mikey Shulmanと同時確認できる。公式規約322の連絡住所も同市だが、連絡住所だけで本社としない</td>
+</tr>
+<tr>
+<td>資料130</td>
+<td>冒頭で契約法人をEleven Labs Inc.と明記。EEA/英国/スイス外の一般向け契約対象で、日本もこの範囲。米NY連絡住所は本社所在地と即断しない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］ElevenLabs Terms of Service (non-EEA)、最終更新2026-03-31〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/terms-of-use">原典</a></td>
+<td>［公］</td>
+<td>冒頭で契約法人をEleven Labs Inc.と明記。EEA/英国/スイス外の一般向け契約対象で、日本もこの範囲。米NY連絡住所は本社所在地と即断しない</td>
+</tr>
+<tr>
+<td>資料131</td>
+<td>Attachment FのElevenLabs Order FormがEleven Labs Inc.をDelaware設立会社と明記。法人登記国を創業国や本社に置き換えない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］Maryland Health Benefit Exchange, Eleven Labs Enterprise Subscription IFB、発行日2026-01-15（ファイル名は1月14日版）〈公開日未特定〉</td>
+<td><a href="https://www.marylandhbe.com/wp-content/uploads/2026/01/Eleven-Labs-Enterprise-Subscription-IFB-BPM053769-FINAL-REVISED-Jan-14-2026.pdf">原典</a></td>
+<td>［公］</td>
+<td>Attachment FのElevenLabs Order FormがEleven Labs Inc.をDelaware設立会社と明記。法人登記国を創業国や本社に置き換えない</td>
+</tr>
+<tr>
+<td>資料132</td>
+<td>出資企業の公式発表がElevenLabsの2022年London創業とMati Staniszewski CEOを明記。発祥国は英国、創業者の国籍とは別</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］Liberty Global Ventures announces strategic investment in leading voice AI company ElevenLabs、2025-11-25〈公開日未特定〉</td>
+<td><a href="https://www.libertyglobal.com/liberty-global-elevenlabs/">原典</a></td>
+<td>［公］</td>
+<td>出資企業の公式発表がElevenLabsの2022年London創業とMati Staniszewski CEOを明記。発祥国は英国、創業者の国籍とは別</td>
+</tr>
+<tr>
+<td>資料133</td>
+<td>London HQ</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ElevenLabs UK HQ〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/blog/uk-mou-and-expansion">原典</a></td>
+<td>［公］</td>
+<td>London HQ</td>
+</tr>
+<tr>
+<td>資料134</td>
+<td>CEO Mati、創業者のPoland育ち、3製品系統</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ElevenLabs press〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/press">原典</a></td>
+<td>［公］</td>
+<td>CEO Mati、創業者のPoland育ち、3製品系統</td>
+</tr>
+<tr>
+<td>資料135</td>
+<td>当時CEOページ</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Canva Melanie Perkins〈公開日未特定〉</td>
+<td><a href="https://www.canva.com/newsroom/news/author/melanie-perkins/">原典</a></td>
+<td>［公］</td>
+<td>当時CEOページ</td>
+</tr>
+<tr>
+<td>資料136</td>
+<td>豪州Sydney発祥、open確認済み。ただし創業期資料で当時の本社の根拠としては弱い</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Canva seed round〈公開日未特定〉</td>
+<td><a href="https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/">原典</a></td>
+<td>［公］</td>
+<td>豪州Sydney発祥、open確認済み。ただし創業期資料で当時の本社の根拠としては弱い</td>
+</tr>
+<tr>
+<td>資料137</td>
+<td>当時の公式採用サイトが会社HQを豪州SydneyのSurry Hillsと明記。新キャンパスの将来開業予告とは混同しない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］Canva Careers, Australia、2026-09-21閲覧〈公開日未特定〉</td>
+<td><a href="https://www.lifeatcanva.com/en/locations/australia/">原典</a></td>
+<td>［公］</td>
+<td>当時の公式採用サイトが会社HQを豪州SydneyのSurry Hillsと明記。新キャンパスの将来開業予告とは混同しない</td>
+</tr>
+<tr>
+<td>資料138</td>
+<td>San Francisco、Notion Labs</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Notion about〈公開日未特定〉</td>
+<td><a href="https://www.notion.com/about">原典</a></td>
+<td>［公］</td>
+<td>San Francisco、Notion Labs</td>
+</tr>
+<tr>
+<td>資料139</td>
+<td>出資者による本人取材。SFで初版開発、2015年京都で再構築。Notion AI固有の開発地点とは別</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Sequoia・Notion創業者への直接取材（2022/10/13）〈公開日未特定〉</td>
+<td><a href="https://sequoiacap.com/article/notion-spotlight">原典</a></td>
+<td>［公］</td>
+<td>出資者による本人取材。SFで初版開発、2015年京都で再構築。Notion AI固有の開発地点とは別</td>
+</tr>
+<tr>
+<td>資料140</td>
+<td>発信者はNotion日本法人であり二次記事ではない。冒頭に米国サンフランシスコ本社、Ivan Zhao共同創業者兼CEOを明記。2023年著者欄への依存を解消</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］Notion Labs Japan合同会社「Notion、Developer Platformを発表」、PR TIMES、2026-05-27〈公開日未特定〉</td>
+<td><a href="https://prtimes.jp/main/html/rd/p/000000081.000088144.html">原典</a></td>
+<td>［公］</td>
+<td>発信者はNotion日本法人であり二次記事ではない。冒頭に米国サンフランシスコ本社、Ivan Zhao共同創業者兼CEOを明記。2023年著者欄への依存を解消</td>
+</tr>
+<tr>
+<td>資料141</td>
+<td>SF、文書スライドサイト</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Gamma about〈公開日未特定〉</td>
+<td><a href="https://gamma.app/about">原典</a></td>
+<td>［公］</td>
+<td>SF、文書スライドサイト</td>
+</tr>
+<tr>
+<td>資料142</td>
+<td>CEO</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Gamma Grant Lee〈公開日未特定〉</td>
+<td><a href="https://gamma.app/insights/author/grant-lee">原典</a></td>
+<td>［公］</td>
+<td>CEO</td>
+</tr>
+<tr>
+<td>資料143</td>
+<td>Item 2.01で合併完了、AnysphereがSpaceXの完全子会社として存続と明記。買収権・買収予定とは区別できる</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］SpaceX Form 8-K、2026-08-14〈公開日未特定〉</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm">原典</a></td>
+<td>［公］</td>
+<td>Item 2.01で合併完了、AnysphereがSpaceXの完全子会社として存続と明記。買収権・買収予定とは区別できる</td>
+</tr>
+<tr>
+<td>資料144</td>
+<td>Cursor公式も買収完了を確認する。基準日にCursorの親会社はSpaceXとする</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］Cursor is now a part of SpaceX、2026-08-14〈公開日未特定〉</td>
+<td><a href="https://cursor.com/blog/joining-spacex">原典</a></td>
+<td>［公］</td>
+<td>Cursor公式も買収完了を確認する。基準日にCursorの親会社はSpaceXとする</td>
+</tr>
+<tr>
+<td>資料145</td>
+<td>CEO Michael Truell・米国所在。国籍/基盤モデルの議論は本調査に不要なので転記しない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>US House letter to Anysphere 2026-04-29〈公開日未特定〉</td>
+<td><a href="https://homeland.house.gov/wp-content/uploads/2026/04/2026.04.29-Homeland-China-Select-Letter-to-Anysphere-Inc.pdf">原典</a></td>
+<td>［公］</td>
+<td>CEO Michael Truell・米国所在。国籍/基盤モデルの議論は本調査に不要なので転記しない</td>
+</tr>
+<tr>
+<td>資料146</td>
+<td>GitHub Copilot：5,000万users</td>
+<td>世界／2026-07-29決算発表／活動期間定義未明示</td>
+<td>Microsoft FY2026 Q4 earnings〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。GitHub全体2.25億とCopilot5,000万を分離して記載。usersをMAUと読み替えない。</td>
+</tr>
+<tr>
+<td>資料147</td>
+<td>Jay Parikh EVP CoreAI Microsoft。Dohmkeを当時CEOとしない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>GitHub Leadership〈公開日未特定〉</td>
+<td><a href="https://github.com/about/leadership">原典</a></td>
+<td>［公］</td>
+<td>Jay Parikh EVP CoreAI Microsoft。Dohmkeを当時CEOとしない</td>
+</tr>
+<tr>
+<td>資料148</td>
+<td>GitHub・OpenAI共同開発。開発地点の国は明示されない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>GitHub Copilot提供開始（2021/6/29）〈公開日未特定〉</td>
+<td><a href="https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/">原典</a></td>
+<td>［公］</td>
+<td>GitHub・OpenAI共同開発。開発地点の国は明示されない</td>
+</tr>
+<tr>
+<td>資料149</td>
+<td>Amjad Masad CEO、Replit Inc</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Replit about〈公開日未特定〉</td>
+<td><a href="https://replit.com/about">原典</a></td>
+<td>［公］</td>
+<td>Amjad Masad CEO、Replit Inc</td>
+</tr>
+<tr>
+<td>資料150</td>
+<td>創業者がJordanで着想、New Yorkで事業開始、San Mateoで法人化と説明</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Replit Going Global（2021/1/27、2023/10/5更新）〈公開日未特定〉</td>
+<td><a href="https://replit.com/blog/global">原典</a></td>
+<td>［公］</td>
+<td>創業者がJordanで着想、New Yorkで事業開始、San Mateoで法人化と説明</td>
+</tr>
+<tr>
+<td>資料151</td>
+<td>2010年Ammanの個人開発という起源のみ引用。母体人数はAI人数に使わない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Replit Celebrating 20 Million Developers（2023/2/16）〈公開日未特定〉</td>
+<td><a href="https://replit.com/blog/20-million-developers">原典</a></td>
+<td>［公］</td>
+<td>2010年Ammanの個人開発という起源のみ引用。母体人数はAI人数に使わない</td>
+</tr>
+<tr>
+<td>資料152</td>
+<td>Replit全体：6,000万users、Fortune 500の85%に利用者</td>
+<td>世界／2026-09-08／Replit全体、AI単独ではない</td>
+<td>Replit「Replit opens London office」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://replit.com/news/replit-opens-london-office">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。母体の人数・導入割合であり、生成AI利用者数やAI有料企業率への代用は禁止。</td>
+</tr>
+<tr>
+<td>資料153</td>
+<td>Perplexity：1億超MAU、企業顧客数万</td>
+<td>地域内訳未確認／2026-04-08報道／検索＋エージェント機能</td>
+<td>Investing.comによるFinancial Times取材の紹介〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.investing.com/news/stock-market-news/perplexity-revenue-jumps-50-in-pivot-to-ai-agents-ft-93CH-4601924">原典・掲載ページ</a></td>
+<td>［報］</td>
+<td>当時本文を再確認。FT原文未確認の二次報道。対象端末・重複処理不詳。enterprise clientsは有料との明示なし。</td>
+</tr>
+<tr>
+<td>資料154</td>
+<td>Meta AI 10億人超</td>
+<td>月間利用、組み込み含む、2025/10</td>
+<td>Meta・AIによる推薦更新〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/">公式記事</a></td>
+<td>［公］</td>
+<td>Metaの複数アプリ内で使われるAI。古い観測として保持</td>
+</tr>
+<tr>
+<td>資料155</td>
+<td>Qwen：全プラットフォーム3億超MAU</td>
+<td>全プラットフォーム／2026年2月／発表2026年3月。地域別内訳未確認</td>
+<td>Alibaba Group決算関連発表〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.alibabagroup.com/en-US/document-1971445322303406080">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時本文を再確認。consumer-facing Qwen across all platforms。中国アプリ単体の113と範囲が違い、数値差を利用減少とは解さない。</td>
+</tr>
+<tr>
+<td>資料156</td>
+<td>Le Chat→Vibe</td>
+<td>8/12案内、アカウント・会話継続</td>
+<td>Mistral Help〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe">公式案内</a></td>
+<td>［公］</td>
+<td>Work・Code・Chatをまとめた後継。固定候補番号12を継続</td>
+</tr>
+<tr>
+<td>資料157</td>
+<td>NotebookLM改称、3,000万人超・60万組織超</td>
+<td>7/16発表。MAU・有料とは未詳</td>
+<td>Google・Gemini Notebook〈7/16発表・10月版の記録〉</td>
+<td><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/">公式発表</a></td>
+<td>［公］</td>
+<td>同じサービスの後継として扱う。資料に基づく作成・要約機能を参照</td>
+</tr>
+<tr>
+<td>資料158</td>
+<td>Notebook・Gamma・Cursor等の訪問</td>
+<td>世界Web月間訪問、2026/6</td>
+<td>AICPB・Global AI Websites Ranking〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.aicpb.com/en/ai-rankings/products/global-ai-rankings/websites">掲載表</a></td>
+<td>［調］</td>
+<td>訪問回数であり人数ではない。GitHub本体、Notion本体などAI機能と分離できないドメインは代用しない</td>
+</tr>
+<tr>
+<td>資料159</td>
+<td>会社・運営に関する情報</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>CanvaによるLeonardo買収発表〈公開日未特定〉</td>
+<td><a href="https://www.canva.com/newsroom/news/leonardo-ai/">CanvaによるLeonardo買収発表</a></td>
+<td>［公］</td>
+<td>親会社関係と豪州の事業背景。買収後の所在地・現代表は未確認。</td>
+</tr>
+<tr>
+<td>資料160</td>
+<td>会社・運営に関する情報</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Ideogram 4.0発表〈公開日未特定〉</td>
+<td><a href="https://ideogram.ai/news/ideogram-4.0/">Ideogram 4.0発表</a></td>
+<td>［公］</td>
+<td>Mohammad Norouzi CEO。Toronto／San Franciscoに関する公式検索記述を参照、所在地の表現差をBに残した。</td>
+</tr>
+<tr>
+<td>資料161</td>
+<td>会社・運営に関する情報</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Runway Summit〈公開日未特定〉</td>
+<td><a href="https://summit.runwayml.com/">Runway Summit</a></td>
+<td>［公］</td>
+<td>Cristóbal Valenzuelaの共同CEO表記。検索表示で確認、会社基本情報全体の確認は未了。</td>
+</tr>
+<tr>
+<td>資料162</td>
+<td>Kling作成者6,000万超、企業顧客3万超</td>
+<td>累計実績、2/5発表</td>
+<td>Kuaishou・Kling 3.0 launch〈2/5発表・10月版の記録〉</td>
+<td><a href="https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be">公式発表</a></td>
+<td>［公］</td>
+<td>作成者と企業顧客。企業が有料かは未確定。画像・動画の製品機能も参照</td>
+</tr>
+<tr>
+<td>資料163</td>
+<td>MiniMax全製品3億超をHailuo単独へ代用しない</td>
+<td>2026年上期決算、8/26。製品群・モデル全体</td>
+<td>MiniMax First Half 2026 Financial Results〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.minimax.io/news/minimax-announces-first-half-2026-financial-results-1787744160">原典</a></td>
+<td>［公］</td>
+<td>当時本文確認。Hailuo等のAI-native製品とOpen Platformを区別。確認した本文の会社全体人数からHailuo単独MAUを作らない</td>
+</tr>
+<tr>
+<td>資料164</td>
+<td>会社・運営に関する情報</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Pika Careers〈公開日未特定〉</td>
+<td><a href="https://pika.art/careers">Pika Careers</a></td>
+<td>［公］</td>
+<td>製品・会社の手がかり。創業者表記を現CEOとみなしていない。</td>
+</tr>
+<tr>
+<td>資料165</td>
+<td>Canva AI 7,500万人</td>
+<td>AI機能利用、期間定義未詳、9/15報道</td>
+<td>Techjournal・Canva取材記事〈9/15報道・10月版の記録〉</td>
+<td><a href="https://www.techjournal.uk/p/canva-doubles-down-on-ai-features">報道本文</a></td>
+<td>［報］</td>
+<td>記者の地の文に7,500万人と記載。数値の発言者・集計期間・計測方法は確認できない。親サービス全体とは別の表現だが主要20の選定変更には不使用</td>
+</tr>
+<tr>
+<td>資料166</td>
+<td>Cursor：DAU100万超</td>
+<td>2026-03-31／地域内訳・重複処理未明示</td>
+<td>JFrog公式提携発表〈2026/3/31。今回も本文を照合〉</td>
+<td><a href="https://investors.jfrog.com/files/doc_news/JFrog-Brings-Enterprise-Grade-Software-Supply-Chain-Security-to-Over-1M-AI-Developers-with-New-Cursor-AI-Coding-Agent-2026.pdf">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時本文を再確認。提携企業の公式発表でありCursor自社開示や独立推計と区別。独自倍率でMAUへ換算しない。</td>
+</tr>
+<tr>
+<td>資料167</td>
+<td>GitHub Copilot 5,000万人／M365 Copilot有料3,000万席超</td>
+<td>世界、7/29決算説明</td>
+<td>Microsoft FY2026 Q4 earnings〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4">公式説明</a></td>
+<td>［公］</td>
+<td>前者は利用者の期間定義未詳、後者は企業向け席。別製品・別単位</td>
+</tr>
+<tr>
+<td>資料168</td>
+<td>Replit自然言語開発5,000万人超</td>
+<td>利用者、期間未詳、10/26確認</td>
+<td>Anthropic・Replit導入事例〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://claude.com/customers/replit">公式事例</a></td>
+<td>［公］</td>
+<td>見出し・冒頭5,000万超、本文4,000万超が併存。AIで開発する対象だがMAUは確認できず、数値差を伸び率にしない</td>
+</tr>
+<tr>
+<td>資料169</td>
+<td>Gamma：累計利用者1億超、作成物6.25億超</td>
+<td>210か国・地域／2026年5月までの全期間データ／2026-08-11公開</td>
+<td>Gamma「The Creation Index」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://gamma.app/insights/creation-index">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時本文を再確認。lifetime dataと明記。MAUではなく、作成物件数も人数と区別。個人の重複処理は未確認。</td>
+</tr>
+<tr>
+<td>資料170</td>
+<td>Copilot製品群の公式MAUを単独一般Copilotへ転用しない</td>
+<td>FY2026 Q1、2025/10/29決算説明</td>
+<td>Microsoft公式決算説明〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1">原典</a></td>
+<td>［公］</td>
+<td>今回は本文で使っていない。family of Copilotsは業務・コード・セキュリティ・科学・医療・個人向けを含む製品群。Dの一般Microsoft Copilot単独とは範囲が異なる</td>
+</tr>
+<tr>
+<td>資料171</td>
+<td>ChatGPT 12億人超</td>
+<td>世界WAU、10/21発表</td>
+<td>OpenAI・広告提供地域拡大〈2026/10/21、工程4で原典を再確認〉</td>
+<td><a href="https://openai.com/index/chatgpt-ads-expands-26-new-countries/">公式記事</a></td>
+<td>［公］</td>
+<td>広告拡大の説明に週間利用規模を併記。広告主数とは別</td>
+</tr>
+<tr>
+<td>資料172</td>
+<td>ChatGPT：モバイルMAU10億</td>
+<td>世界／2026年5月／iOS＋Google Play。Web除外</td>
+<td>Sensor Tower「State of AI 2026」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://sensortower.com/blog/state-of-ai-2026">原典・掲載ページ</a></td>
+<td>［調］</td>
+<td>当時本文を再確認。公式調査ブログの人数と図の対象範囲を確認。Web＋モバイルのTrue Audienceシェアとは別指標。中国Android等の捕捉に限界。</td>
+</tr>
+<tr>
+<td>資料173</td>
+<td>Gemini 10億人超</td>
+<td>GeminiアプリMAU、8/11</td>
+<td>Google・One billion monthly users〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/">公式記事</a></td>
+<td>［公］</td>
+<td>アプリの月間利用。Google検索全体の人数ではない</td>
+</tr>
+<tr>
+<td>資料174</td>
+<td>Doubao 4.19億、Qwen 1.58億、DeepSeek 1.23億</td>
+<td>中国ネイティブアプリの活動ユーザー規模、2026/9、10/20公表</td>
+<td>QuestMobile・2026年Q3レポート〈10/20公表・10月版の記録〉</td>
+<td><a href="https://www.questmobile.com.cn/research/report/2112396781593624578/">調査本文</a></td>
+<td>［調］</td>
+<td>本文は個別3値を「活跃用户规模」と記載。月間の活動規模として参照するが、個別値の厳密なMAU定義・重複処理は未確認。図表の再取得は403で失敗。Webや国外を含む値へ拡張しない</td>
+</tr>
+<tr>
+<td>資料175</td>
+<td>アプリMAUの横断比較</td>
+<td>世界アプリ、2026/6、7/6更新の掲載版</td>
+<td>AICPB・Global AI Apps Ranking〈7/6更新・10月版の記録〉</td>
+<td><a href="https://www.aicpb.com/en/ai-rankings/products/global-ai-rankings/apps">掲載表</a></td>
+<td>［調］</td>
+<td>Dに採用したアプリ別MAU。公式全体人数と別。測定元の原データ・全補正手順は未確認</td>
+</tr>
+<tr>
+<td>資料176</td>
+<td>Claude 10.1億、DeepSeek 3.60億等</td>
+<td>世界Web月間訪問、2026/9</td>
+<td>AlphaMoat・AI Websites Global〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.alphamoat.ai/zh/ranking/ai-websites-global">掲載表</a></td>
+<td>［調］</td>
+<td>ランキングの月・ドメイン別訪問を使用。重複排除人数ではない。推計の詳細な監査は未実施</td>
+</tr>
+<tr>
+<td>資料177</td>
+<td>中国除外の横断比較</td>
+<td>2026/8、アプリ／Webユニーク訪問を別掲載、10/21公表</td>
+<td>Meltwater・Digital 2027〈2026/10/21公表〉／Similarweb〈10/21公表・10月版の記録〉</td>
+<td><a href="https://www.meltwater.com/en/blog/digital-2027">公開解説</a></td>
+<td>［調］</td>
+<td>ChatGPT・Geminiが大きく、アプリ側でCopilotが上位。Webとアプリを合算できない。図表と本文のCopilot指数に差があり指数の数値は不採用。年号2027は公式資料名であり、2026/10/21という公表日と区別</td>
+</tr>
+<tr>
+<td>資料178</td>
+<td>Grok AI 1.17億MAU、直接有料190万の照合</td>
+<td>2026/3/31。X全体5.5億やX有料440万と区別</td>
+<td>SEC公開のSpaceX関連審査書簡〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.sec.gov/Archives/edgar/data/1181412/000000000026005505/filename1.pdf">原典</a></td>
+<td>［公〈検索表示のみ〉］</td>
+<td>SECの公開検索表示で値とプラン区分を照合。PDF本文再取得は失敗。当時の比較元EU目論見書の全文を当時再監査したとは扱わない</td>
+</tr>
+<tr>
+<td>資料179</td>
+<td>ElevenLabs 7,880万訪問</td>
+<td>世界ドメイン訪問、2026/9</td>
+<td>Semrush・elevenlabs.io overview〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.semrush.com/website/elevenlabs.io/overview/">調査ページ</a></td>
+<td>［調］</td>
+<td>9月の推計訪問。比較会社が違う資料176と僅差順位を作らない</td>
+</tr>
+<tr>
+<td>資料180</td>
+<td>ChatGPT：9億超WAU、個人向け有料5,000万超、有料業務ユーザー900万超</td>
+<td>世界／2026-02-27。同一発表。Web・アプリの集約・重複処理詳細未確認</td>
+<td>OpenAI「Scaling AI for everyone」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://openai.com/index/scaling-ai-for-everyone/">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、10/27に本文を再確認。WAU、consumer subscribers、paying business usersを区別。有料業務ユーザーを企業社数・席数に読み替えず、個人契約と無条件合算しない。</td>
+</tr>
+<tr>
+<td>資料181</td>
+<td>Gemini Enterprise：有料800万超席、2,800超社</td>
+<td>世界／2026-02-04発表／企業向けプラットフォーム</td>
+<td>Alphabet Q4 2025 CEO remarks〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。一般向けGeminiアプリと別範囲。席数を実人数にせず、Google全体の有料契約数もGemini個人契約に代用しない。</td>
+</tr>
+<tr>
+<td>資料182</td>
+<td>Fortune 100の約90%がGemini Enterprise利用</td>
+<td>世界のFortune 100企業、2026Q2、7/22公表</td>
+<td>Alphabet Q2 2026 CEO remarks〈7/22公表・10月版の記録〉</td>
+<td><a href="https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/">Google原発表</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。Gemini Enterpriseの利用企業割合。課金確認済み割合とは明示されず、Gemini一般アプリ利用率と別</td>
+</tr>
+<tr>
+<td>資料183</td>
+<td>Meta One等：1,500万件の契約＋トライアル</td>
+<td>2026-09-15公開、09-16更新／Instagram・Facebook・WhatsAppの単品・bundle等</td>
+<td>Meta「Introducing Meta One」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。subscriptions and trialsの合計。Meta AI単体の有料契約者1,500万人とは言えず、無料試用も含むため参考枠のみ。</td>
+</tr>
+<tr>
+<td>資料184</td>
+<td>Microsoft 365 Copilot：有料3,000万超席</td>
+<td>世界／FY2026 Q4／2026-07-29発表</td>
+<td>Microsoft FY2026 Q4 earnings〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。企業向けMicrosoft 365 Copilotのpaid seats。一般Microsoft Copilotの利用人数・有料個人数とは別範囲。同資料のGitHub数値は［資料146］。</td>
+</tr>
+<tr>
+<td>資料185</td>
+<td>Grok直接有料契約のMAU比約1.6%</td>
+<td>2026/3/31、直接有料プラン／Grok＋X内AIのMAU</td>
+<td>本調査による計算〈公表日の個別特定は未了・10月版の記録〉</td>
+<td>材料は<a href="https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf">R013・公式目論見書</a></td>
+<td>［計］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。190万÷1.17億×100＝約1.6%。直接プランのみ、X経由の有料Grokを分子に含めない。契約の非活動・複数契約・利用者の重複処理未詳。全課金率・個人課金率ではない</td>
+</tr>
+<tr>
+<td>資料186</td>
+<td>Suno有料200万超</td>
+<td>2026年初、企業・個人分離未詳</td>
+<td>Suno Careers〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://suno.com/careers">公式採用ページ</a></td>
+<td>［公］</td>
+<td>1億人の作成経験と有料購読200万超を別々に説明。対応するMAUはない</td>
+</tr>
+<tr>
+<td>資料187</td>
+<td>GitHub Copilot：約14万組織が利用</td>
+<td>世界／2026-04-29決算発表／organizations</td>
+<td>Microsoft FY2026 Q3 earnings〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q3">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。useと表記。有料企業社数や有料席数と明示されず、組織数のまま扱う。</td>
+</tr>
+<tr>
+<td>資料188</td>
+<td>GitHub Copilot：有料加入者470万超</td>
+<td>世界／2026-01-28決算発表／法人・個人内訳不明</td>
+<td>Microsoft FY2026 Q2 earnings〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。paid subscribersの合計。7月の5,000万usersとは時点・活動期間定義が違い、単純に課金率を出さない。</td>
+</tr>
+<tr>
+<td>資料189</td>
+<td>ElevenLabs：Fortune 500の75%超の企業の従業員が技術を使用</td>
+<td>Fortune 500企業を母集団／2026-02-12</td>
+<td>ElevenLabs「ElevenLabs secures first-of-its-kind AI Agent insurance」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://elevenlabs.io/blog/aiuc-announcement">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。従業員による利用の広がりであり、企業の正式導入・有料契約率ではない。300万超のvoice agentsも人数に数えない。</td>
+</tr>
+<tr>
+<td>資料190</td>
+<td>Kling AI：6,000万超creators、3万超enterprise users再掲</td>
+<td>2026-02-05発表／世界／活動期間未定義</td>
+<td>Kuaishou IR「Kling AI Launches 3.0 Model」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。205と同水準の規模を再掲。新発表日だけで12月からの純増・活動人数更新とは解さず、有料限定とも解さない。</td>
+</tr>
+<tr>
+<td>資料191</td>
+<td>Cursor：Fortune 500の半分超で利用</td>
+<td>Fortune 500企業を母集団／2025-06-06</td>
+<td>Cursor「Series C」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://cursor.com/blog/series-c">原典・掲載ページ</a></td>
+<td>［公］</td>
+<td>今回は本文で使っていない。当時の比較元記録から継承、当時全文の再確認未了。利用企業の割合であり、有料契約企業率や全社導入率とは明記しない。</td>
+</tr>
+<tr>
+<td>資料192</td>
+<td>Cursor：過去の有料加入者36万超</td>
+<td>世界／2025年3月値／個人・企業内訳不明</td>
+<td>Contrary Research「Cursor」〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://research.contrary.com/company/cursor">原典・掲載ページ</a></td>
+<td>［報］</td>
+<td>今回は本文で使っていない。当時の比較元記録から継承、当時全文の再確認未了。二次集計の過去値。リンク先も第三者記事で公式一次未確認。当時値として使わず、個人契約欄にも限定しない。</td>
+</tr>
+<tr>
+<td>資料193</td>
+<td>ChatGPTの有料比率〈概算〉約5.6%〈約5〜6%〉</td>
+<td>世界、2026/2/27同時発表。消費者向け購読者／全体WAU</td>
+<td>10月版による条件付き計算〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://openai.com/index/scaling-ai-for-everyone/">材料の公式発表</a></td>
+<td>［計〈材料は公〉］</td>
+<td>5,000万÷9億×100≒5.6%。双方の公表下限を代表値と置いた目安で、実際の比率の上下限や誤差幅ではない。各実数の下限超過幅は不明。分子は非アクティブ契約、分母は業務利用を含み得る。企業有料ユーザーは分子に足さず、個人の実測課金率・10月の現況率と呼ばない</td>
+</tr>
+<tr>
+<td>資料194</td>
+<td>ChatGPT Plus/Pro合計約3,500万、有料比約5%との報道</td>
+<td>2025/7、世界、11/25報道。分母ChatGPT WAU全体</td>
+<td>Reuters（Investing.com転載）, OpenAI projects 220 million paying ChatGPT users by 2030〈11/25報道・10月版の記録〉</td>
+<td><a href="https://www.investing.com/news/stock-market-news/openai-projected-at-least-220-million-people-will-pay-for-chatgpt-by-2030-the-information-reports-4378677">公開記事</a></td>
+<td>［報］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。The Informationの取材を紹介。Reutersは独立確認できずと明記。元の有料取材記事未閲覧。2030年予測は本調査の実績に使わない</td>
+</tr>
+<tr>
+<td>資料195</td>
+<td>ChatGPT約5%の過去参考比</td>
+<td>2025/7、個人プラン契約／ChatGPT全体WAU</td>
+<td>本調査による計算〈公表日の個別特定は未了・10月版の記録〉</td>
+<td>材料は<a href="https://www.investing.com/news/stock-market-news/openai-projected-at-least-220-million-people-will-pay-for-chatgpt-by-2030-the-information-reports-4378677">R043</a>・<a href="https://www.investing.com/news/stock-market-news/openai-hits-12-billion-in-annualized-revenue-the-information-reports-4161615">R044</a></td>
+<td>［計］</td>
+<td>当時の比較元記録から継承、当時全文の再確認未了。3,500万÷7億×100＝約5%。同月だが厳密な観測日・重複処理未詳。分子に非アクティブ契約、分母に業務利用を含み得る。現時点・個人限定課金率ではない。元報道の約5%とも整合</td>
+</tr>
+<tr>
+<td>資料196</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>ChatGPT料金・機能／Pro tiers／リリースノート〈公開日未特定〉</td>
+<td><a href="https://chatgpt.com/pricing/">ChatGPT料金・機能</a>・<a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">Pro tiers</a>・<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">リリースノート</a></td>
+<td>［公］</td>
+<td>当時のモデル、Pro 500、ファイル・Canvas・調査・開発・資料作成。スライドは10/16の項目。動的ページの数値欠落は別の公式ヘルプで補完。</td>
+</tr>
+<tr>
+<td>資料197</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Microsoft個人向け料金〈公開日未特定〉</td>
+<td><a href="https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/individuals">Microsoft個人向け料金</a></td>
+<td>［公］</td>
+<td>Personalの9.99 USD、Proの99.99 USD、個人向けOffice内の作成機能。企業向けM365 Copilotの価格ではない。</td>
+</tr>
+<tr>
+<td>資料198</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Perplexity公式Hub／Maxの説明〈公開日未特定〉</td>
+<td><a href="https://www.perplexity.ai/en-GB/hub">Perplexity公式Hub</a>・<a href="https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max">Maxの説明</a></td>
+<td>［公］</td>
+<td>Pro 20 USD／Max 200 USD、Research等。料金・一部機能は検索表示での確認にとどまり、元ページ全体の取得は未了。</td>
+</tr>
+<tr>
+<td>資料199</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>GitHub Copilotプラン比較〈公開日未特定〉</td>
+<td><a href="https://github.com/features/copilot/plans">GitHub Copilotプラン比較</a></td>
+<td>［公］</td>
+<td>Pro 10、Pro+ 39、Max 100 USD。モデル選択、エージェント、追加クレジット、実行環境。プレビューの他社エージェントだけに依存して機能判定しない。</td>
+</tr>
+<tr>
+<td>資料200</td>
+<td>日本の個人有料利用：ChatGPT7.3%、Gemini2.9%、Copilot2.5%、Claude1.2%、Perplexity1.1%</td>
+<td>2025/10/24–28。全国就業者スクリーニング19,855人のうち、業務または日常生活でAI利用の8,373人。複数回答。2026/2/3公表</td>
+<td>パーソル総合研究所「生成AIとはたらき方に関する実態調査」〈2026/2/3公表・10月版の記録〉</td>
+<td><a href="https://rc.persol-group.co.jp/thinktank/data/generative-ai/">概要</a>／<a href="https://rc.persol-group.co.jp/wp-content/uploads/thinktank/data/generative-ai.pdf">原報告PDF・p3方法、p32有料表</a></td>
+<td>［調］</td>
+<td>当時PDFのテキスト表と方法を再確認。各サービスの利用者を分母にした率ではない。労働力調査の性×年代構成に割付。公開表の表示率を使用、人数との丸め以外の差の処理は未確認。PDFの抽出表と原文を照合</td>
+</tr>
+<tr>
+<td>資料201</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Introducing ChatGPT Go〈公開日未特定〉</td>
+<td><a href="https://openai.com/index/introducing-chatgpt-go/">Introducing ChatGPT Go</a></td>
+<td>［公］</td>
+<td>Goの米国8 USD。本文を確認。1月の記事にある当時のPro価格を当時の最高額へ転記していない。</td>
+</tr>
+<tr>
+<td>資料202</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Google AIプラン／Google I/Oの契約更新／Notebookの9月更新〈公開日未特定〉</td>
+<td><a href="https://one.google.com/about/google-ai-plans/">Google AIプラン</a>・<a href="https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/">Google I/Oの契約更新</a>・<a href="https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/">Notebookの9月更新</a></td>
+<td>［公］</td>
+<td>Ultraの200 USD、Plusの4.99 USD相当、地域条件、共通契約・生成機能。</td>
+</tr>
+<tr>
+<td>資料203</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Meta One／Muse SparkのMeta AI提供／Muse Image〈公開日未特定〉</td>
+<td><a href="https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/">Meta One</a>・<a href="https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts/">Muse SparkのMeta AI提供</a>・<a href="https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai/">Muse Image</a></td>
+<td>［公］</td>
+<td>Core／Premiumの通常料金、Meta AIの生成・作成。WhatsAppのみの安いプランは対象外。7月の機能記事は検索で取得した公式記述を含む。</td>
+</tr>
+<tr>
+<td>資料204</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Claude料金・機能／Max plan／Fable〈公開日未特定〉</td>
+<td><a href="https://claude.com/pricing/">Claude料金・機能</a>・<a href="https://support.claude.com/en/articles/11049741-what-is-the-max-plan">Max plan</a>・<a href="https://www.anthropic.com/claude/fable">Fable</a></td>
+<td>［公］</td>
+<td>Proの月払いと年払いを区別。Fable 5.1の9/1案内・提供先、コード・編集可能ファイル作成。Maxの上限価格は公式ヘルプ検索表示で確認。</td>
+</tr>
+<tr>
+<td>資料205</td>
+<td>V4.1 Flash 1017</td>
+<td>10/17、Web・アプリ</td>
+<td>DeepSeek更新履歴〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://api-docs.deepseek.com/updates/">公式更新履歴</a></td>
+<td>［公］</td>
+<td>APIページだがWeb・アプリ更新を明示した部分のみサービス搭載の根拠に使用</td>
+</tr>
+<tr>
+<td>資料206</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Grok 4.7／Grok機能〈公開日未特定〉</td>
+<td><a href="https://x.ai/news/grok-4-7">Grok 4.7</a>・<a href="https://x.ai/grok">Grok機能</a></td>
+<td>［公］</td>
+<td>対話・ファイル・Canvas、引用付き検索・調査、画像・動画・音声対話。価格は当時の関連資料。</td>
+</tr>
+<tr>
+<td>資料207</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>Suno料金／v6発表／当時のモデル〈公開日未特定〉</td>
+<td><a href="https://suno.com/pricing">Suno料金</a>・<a href="https://about.suno.com/blog/introducing-v6">v6発表</a>・<a href="https://help.suno.com/en/articles/13924737-current-models-v6">現行モデル</a></td>
+<td>［公］</td>
+<td>v6系・無料v6-mini、歌詞・歌声・区間編集。年払い表示の8／24 USDを通常月額としない。モデル発表は公式検索記述を含む。</td>
+</tr>
+<tr>
+<td>資料208</td>
+<td>Suno Pro月額10 USD、Premier30 USDの計算</td>
+<td>10/27再確認の当時の通常料金。10/26との同一性は未保証、税は決済時加算</td>
+<td>Suno公式Pricing〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://suno.com/pricing">原典</a></td>
+<td>［計〈材料は公〉］</td>
+<td>Pro：年払い8×12＝96 USD、年間節約24 USDから(96＋24)÷12＝10。Premier：(24×12＋72)÷12＝30。年間節約額が通常月払いとの比較という前提。月払いUIの直接取得値ではない。年間定額比較120/360、年払い96/288 USD。追加購入分は除外</td>
+</tr>
+<tr>
+<td>資料209</td>
+<td>Kimi K3.1 Pro</td>
+<td>全体記事10/24、Code更新10/23</td>
+<td>Kimi公式ブログ／Code更新履歴〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://www.kimi.com/en/blog/kimi-k3-1-pro">発表</a>・<a href="https://www.kimi.com/code/docs/en/kimi-code/whats-new.html">Code更新</a></td>
+<td>［公］</td>
+<td>Web・アプリ・Work・Code等の提供と、後日の重み公開予定を区別</td>
+</tr>
+<tr>
+<td>資料210</td>
+<td>Eleven v4／Turbo</td>
+<td>9/28</td>
+<td>ElevenLabs公式ブログ・更新履歴〈公表日の個別特定は未了・10月版の記録〉</td>
+<td><a href="https://elevenlabs.io/blog/eleven-v4">ブログ</a>・<a href="https://elevenlabs.io/docs/changelog/2026/9/28">更新履歴</a></td>
+<td>［公］</td>
+<td>音声生成・表現指定・音声複製。APIのみの説明は一般製品機能と分離</td>
+</tr>
+<tr>
+<td>資料211</td>
+<td>個人向け料金・製品案内</td>
+<td>適用範囲・時点は本文および要約。10月版から引継ぎ</td>
+<td>ElevenLabs料金／製品紹介〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/pricing">ElevenLabs料金</a>・<a href="https://elevenlabs.io/about">製品紹介</a></td>
+<td>［公］</td>
+<td>個人向けStarter〜Proと企業向けScale以上を区別。税別の明記、音声複製・画像・動画・音楽の制作機能。初月割引は通常料金にしない。</td>
+</tr>
+<tr>
+<td>資料212</td>
+<td>原文閲覧済み、2か月前更新。writing blocksはselected text/entire draftの修正・直接編集・undo/redo。code blocksは生成編集・Web preview・Python実行。利用可能なactionにプラン/端末等の差</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／OpenAI Help「Working with writing blocks and code blocks in ChatGPT」〈公開日未特定〉</td>
+<td><a href="https://help.openai.com/en/articles/20001246">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、2か月前更新。writing blocksはselected text/entire draftの修正・直接編集・undo/redo。code blocksは生成編集・Web preview・Python実行。利用可能なactionにプラン/端末等の差</td>
+</tr>
+<tr>
+<td>資料213</td>
+<td>原文閲覧済み、1日前更新。PDF、spreadsheets、docs、images、pasted textを文脈として使える</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／OpenAI Help「Projects in ChatGPT」〈公開日未特定〉</td>
+<td><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、1日前更新。PDF、spreadsheets、docs、images、pasted textを文脈として使える</td>
+</tr>
+<tr>
+<td>資料214</td>
+<td>自動の多段階調査、引用付き報告書。原文閲覧済み。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>OpenAI Introducing deep research〈公開日未特定〉</td>
+<td><a href="https://openai.com/index/introducing-deep-research/">原典</a></td>
+<td>［公］</td>
+<td>自動の多段階調査、引用付き報告書。原文閲覧済み。</td>
+</tr>
+<tr>
+<td>資料215</td>
+<td>原文閲覧済み、10日前更新。当時のImages2.5、全プランWeb/mobile、画像upload編集・領域選択編集</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／OpenAI Help「Images in ChatGPT」〈公開日未特定〉</td>
+<td><a href="https://help.openai.com/en/articles/11084440">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、10日前更新。当時のImages2.5、全プランWeb/mobile、画像upload編集・領域選択編集</td>
+</tr>
+<tr>
+<td>資料216</td>
+<td>（当時の音声・画像、9/17 Word選択編集ただし外部Word必要）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ChatGPT Release Notes〈公開日未特定〉</td>
+<td><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">原典</a></td>
+<td>［公］</td>
+<td>（当時の音声・画像、9/17 Word選択編集ただし外部Word必要）</td>
+</tr>
+<tr>
+<td>資料217</td>
+<td>生成文書/表計算/プレゼンを明記</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ChatGPT Library〈公開日未特定〉</td>
+<td><a href="https://help.openai.com/en/articles/20001052">原典</a></td>
+<td>［公］</td>
+<td>生成文書/表計算/プレゼンを明記</td>
+</tr>
+<tr>
+<td>資料218</td>
+<td>添付資料から編集可能な3種の成果物を作成。外部連携・端末条件あり。原文閲覧済み。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>OpenAI Help：ChatGPT Workの文書・表・プレゼン作成〈公開日未特定〉</td>
+<td><a href="https://help.openai.com/en/articles/20001278">原典</a></td>
+<td>［公］</td>
+<td>添付資料から編集可能な3種の成果物を作成。外部連携・端末条件あり。原文閲覧済み。</td>
+</tr>
+<tr>
+<td>資料219</td>
+<td>（ファイル入力、選択編集、コードプレビュー、文書・スライド）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Gemini Canvas〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemini/answer/16047321?hl=en">原典</a></td>
+<td>［公］</td>
+<td>（ファイル入力、選択編集、コードプレビュー、文書・スライド）</td>
+</tr>
+<tr>
+<td>資料220</td>
+<td>計画作成、反復検索、引用付き報告書。プラン・年齢条件あり。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Gemini Deep Research Help／Workspace公式紹介〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemini/answer/15719111?hl=en">原典1</a> ／ <a href="https://workspace.google.com/blog/ai-and-machine-learning/meet-deep-research-your-new-ai-research-assistant">原典2</a></td>
+<td>［公］</td>
+<td>計画作成、反復検索、引用付き報告書。プラン・年齢条件あり。</td>
+</tr>
+<tr>
+<td>資料221</td>
+<td>画像生成・編集の公式項目。個別機能ページの詳細原文確認は未了。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Gemini Apps Help〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemini/?hl=en">原典</a></td>
+<td>［公］</td>
+<td>画像生成・編集の公式項目。個別機能ページの詳細原文確認は未了。</td>
+</tr>
+<tr>
+<td>資料222</td>
+<td>Gemini Apps内のテキスト・画像・動画入力、既存動画編集。対象有料プラン、18歳以上。原文閲覧済み。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Gemini Apps：動画生成・編集〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemini/answer/16126339?hl=en">原典</a></td>
+<td>［公］</td>
+<td>Gemini Apps内のテキスト・画像・動画入力、既存動画編集。対象有料プラン、18歳以上。原文閲覧済み。</td>
+</tr>
+<tr>
+<td>資料223</td>
+<td>Gemini Live・応答の音声再生、声の選択。設定はモバイル、言語差あり。任意台本の逐語TTSを確認したものではない。原文閲覧済み</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Gemini Apps Help, Change Gemini’s voice〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemini/answer/15277943?hl=en">原典</a></td>
+<td>［公］</td>
+<td>Gemini Live・応答の音声再生、声の選択。設定はモバイル、言語差あり。任意台本の逐語TTSを確認したものではない。原文閲覧済み</td>
+</tr>
+<tr>
+<td>資料224</td>
+<td>（指示から音楽歌詞、vocals有無選択、18歳以上、Proでfull track、区間編集未確認）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Gemini music〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemini/answer/16901237?hl=en">原典</a></td>
+<td>［公］</td>
+<td>（指示から音楽歌詞、vocals有無選択、18歳以上、Proでfull track、区間編集未確認）</td>
+</tr>
+<tr>
+<td>資料225</td>
+<td>2025/4/29、9/12更新。文章/音声、画像生成編集、web検索、文書テスト</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／Introducing the Meta AI App〈公開日未特定〉</td>
+<td><a href="https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/">原典</a></td>
+<td>［公］</td>
+<td>2025/4/29、9/12更新。文章/音声、画像生成編集、web検索、文書テスト</td>
+</tr>
+<tr>
+<td>資料226</td>
+<td>通常公開アプリのコード生成・debug・説明。2026/8/25版、18歳以上。App Store原文閲覧済み。補助のQwen Studioは原文未抽出で主根拠にしない。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Qwen公式App Store〈公開日未特定〉</td>
+<td><a href="https://apps.apple.com/id/app/qwen-alibaba-ai-assistant/id6757738627?platform=ipad">原典1</a> ／ <a href="https://qwen.ai/qwenchat">原典2</a></td>
+<td>［公］</td>
+<td>通常公開アプリのコード生成・debug・説明。2026/8/25版、18歳以上。App Store原文閲覧済み。補助のQwen Studioは原文未抽出で主根拠にしない。</td>
+</tr>
+<tr>
+<td>資料227</td>
+<td>（編集可能文書、Slide/Docs有料beta、対話中生成）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Claude Artifacts〈公開日未特定〉</td>
+<td><a href="https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them">原典</a></td>
+<td>［公］</td>
+<td>（編集可能文書、Slide/Docs有料beta、対話中生成）</td>
+</tr>
+<tr>
+<td>資料228</td>
+<td>（26/8/6、Free含む全プラン、Word/Excel/PPT生成とコード実行）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Claude create/edit files〈公開日未特定〉</td>
+<td><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">原典</a></td>
+<td>［公］</td>
+<td>（26/8/6、Free含む全プラン、Word/Excel/PPT生成とコード実行）</td>
+</tr>
+<tr>
+<td>資料229</td>
+<td>（26/6/2、連鎖検索と引用回答、有料全プラン）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Claude Research〈公開日未特定〉</td>
+<td><a href="https://support.claude.com/en/articles/11088861-use-research-on-claude">原典</a></td>
+<td>［公］</td>
+<td>（26/6/2、連鎖検索と引用回答、有料全プラン）</td>
+</tr>
+<tr>
+<td>資料230</td>
+<td>（26/3/16、写真・イラスト生成なし、HTML/SVG図表）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Claude images〈公開日未特定〉</td>
+<td><a href="https://support.claude.com/en/articles/9002504-can-claude-produce-images">原典</a></td>
+<td>［公］</td>
+<td>（26/3/16、写真・イラスト生成なし、HTML/SVG図表）</td>
+</tr>
+<tr>
+<td>資料231</td>
+<td>（Pages編集、podcast、自動多段検索、段階展開）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Microsoft Your AI Companion〈公開日未特定〉</td>
+<td><a href="https://blogs.microsoft.com/blog/2025/04/04/your-ai-companion/">原典</a></td>
+<td>［公］</td>
+<td>（Pages編集、podcast、自動多段検索、段階展開）</td>
+</tr>
+<tr>
+<td>資料232</td>
+<td>生成・画像入力・対話修正</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／Using image generation in Microsoft Copilot〈公開日未特定〉</td>
+<td><a href="https://support.microsoft.com/en-us/microsoft-copilot/using-image-generation-in-microsoft-copilot">原典</a></td>
+<td>［公］</td>
+<td>生成・画像入力・対話修正</td>
+</tr>
+<tr>
+<td>資料233</td>
+<td>2026/4/15。自然言語からコード生成・説明。検索ツールでは取得失敗したが、通常ブラウザで公開本文を確認済み。一般CopilotとGitHub Copilotを区別。米国向け説明・地域差あり</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Microsoft, Learn to use AI for coding with Copilot〈公開日未特定〉</td>
+<td><a href="https://www.microsoft.com/he-il/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/learn-to-use-ai-for-coding-with-copilot">原典</a></td>
+<td>［公］</td>
+<td>2026/4/15。自然言語からコード生成・説明。検索ツールでは取得失敗したが、通常ブラウザで公開本文を確認済み。一般CopilotとGitHub Copilotを区別。米国向け説明・地域差あり</td>
+</tr>
+<tr>
+<td>資料234</td>
+<td>原文閲覧済み、2026/8/18更新。個人MSA向けCopilotのcode実行（計算・graphs）、検索・file upload等。APIやGitHub製品の機能ではない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／Microsoft Copilot Transparency Note〈公開日未特定〉</td>
+<td><a href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、2026/8/18更新。個人MSA向けCopilotのcode実行（計算・graphs）、検索・file upload等。APIやGitHub製品の機能ではない</td>
+</tr>
+<tr>
+<td>資料235</td>
+<td>原文閲覧済み、2026/3/27更新。§1.2 text/tables/code、§4.4第三者Webリンク、§5.2 Search設定。サービスはWeb/app/API等を含むため個別のWeb提供は[資料236,資料237]で補強</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／DeepSeek Terms of Use〈公開日未特定〉</td>
+<td><a href="https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、2026/3/27更新。§1.2 text/tables/code、§4.4第三者Webリンク、§5.2 Search設定。サービスはWeb/app/API等を含むため個別のWeb提供は[資料236,資料237]で補強</td>
+</tr>
+<tr>
+<td>資料236</td>
+<td>原文閲覧済み、2024/12/10。Web Search、複数keyword・複数page、file uploads改善</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／DeepSeek Web release〈公開日未特定〉</td>
+<td><a href="https://deepseek.com/news/v2-5-final/">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、2024/12/10。Web Search、複数keyword・複数page、file uploads改善</td>
+</tr>
+<tr>
+<td>資料237</td>
+<td>原文閲覧済み、2024/9/5。code generation能力とWeb/API両提供。最新の高度coding能力は加点しない</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>公／DeepSeek-V2.5 Release〈公開日未特定〉</td>
+<td><a href="https://api-docs.deepseek.com/news/news0905/">原典</a></td>
+<td>［公］</td>
+<td>原文閲覧済み、2024/9/5。code generation能力とWeb/API両提供。最新の高度coding能力は加点しない</td>
+</tr>
+<tr>
+<td>資料238</td>
+<td>（画像・動画生成、ファイル入力、Computer。プラン制限あり）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Perplexity plans〈公開日未特定〉</td>
+<td><a href="https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you">原典</a></td>
+<td>［公］</td>
+<td>（画像・動画生成、ファイル入力、Computer。プラン制限あり）</td>
+</tr>
+<tr>
+<td>資料239</td>
+<td>（multi-step→structured cited report）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Perplexity Deep Research〈公開日未特定〉</td>
+<td><a href="https://www.perplexity.ai/en-GB/hub/products/deep-research">原典</a></td>
+<td>［公］</td>
+<td>（multi-step→structured cited report）</td>
+</tr>
+<tr>
+<td>資料240</td>
+<td>（Computer内report/spreadsheet/deck/website、実形式追加未確認）</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Perplexity changelog〈公開日未特定〉</td>
+<td><a href="https://www.perplexity.ai/en-GB/changelog/deep-research-command-panel-forking-inline-actions-and-enterprise-controls">原典</a></td>
+<td>［公］</td>
+<td>（Computer内report/spreadsheet/deck/website、実形式追加未確認）</td>
+</tr>
+<tr>
+<td>資料241</td>
+<td>検索計画、多段階多数サイト調査、引用付きレポート、Word/Sheets等ソース対応</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google：NotebookLM Deep Researchと追加ファイル形式〈公開日未特定〉</td>
+<td><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-deep-research-file-types/">原典</a></td>
+<td>［公］</td>
+<td>検索計画、多段階多数サイト調査、引用付きレポート、Word/Sheets等ソース対応</td>
+</tr>
+<tr>
+<td>資料242</td>
+<td>ソースの図解画像、色や焦点を文章指定、PNG出力、18歳以上</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Infographic〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemininotebook/answer/16758265?hl=en">原典</a></td>
+<td>［公］</td>
+<td>ソースの図解画像、色や焦点を文章指定、PNG出力、18歳以上</td>
+</tr>
+<tr>
+<td>資料243</td>
+<td>ソースの説明動画、形式・言語・スタイル・題材指定。Cinematicは18歳以上・英語</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Video Overviews〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemininotebook/answer/16454555">原典</a></td>
+<td>［公］</td>
+<td>ソースの説明動画、形式・言語・スタイル・題材指定。Cinematicは18歳以上・英語</td>
+</tr>
+<tr>
+<td>資料244</td>
+<td>資料要約をAI話者が説明、内容や形式の指示は可。指定文の逐語読み上げ条件は確認できず</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Audio Overview〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemininotebook/answer/16212820">原典</a></td>
+<td>［公］</td>
+<td>資料要約をAI話者が説明、内容や形式の指示は可。指定文の逐語読み上げ条件は確認できず</td>
+</tr>
+<tr>
+<td>資料245</td>
+<td>生成レポートをDocsへ、表をSheetsへ、データ表と出典を別タブにexport</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Create a notebook〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemininotebook/answer/16206563?hl=en">原典</a></td>
+<td>［公］</td>
+<td>生成レポートをDocsへ、表をSheetsへ、データ表と出典を別タブにexport</td>
+</tr>
+<tr>
+<td>資料246</td>
+<td>各slideに修正指示、文章/layout/visualの変更、並べ替え、pptx/pdf出力。PPTXネイティブ編集可能性は未確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Google Slide Deck〈公開日未特定〉</td>
+<td><a href="https://support.google.com/gemininotebook/answer/16757456?hl=en">原典</a></td>
+<td>［公］</td>
+<td>各slideに修正指示、文章/layout/visualの変更、並べ替え、pptx/pdf出力。PPTXネイティブ編集可能性は未確認</td>
+</tr>
+<tr>
+<td>資料247</td>
+<td>2025-06-02。AvatarFX Web live、画像から動画、文字対話と創作、c.ai+モバイルImagine animation</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Character.AI New Ways to Create〈公開日未特定〉</td>
+<td><a href="https://blog.character.ai/character-ai-unveils-new-ways-to-create/">原典</a></td>
+<td>［公］</td>
+<td>2025-06-02。AvatarFX Web live、画像から動画、文字対話と創作、c.ai+モバイルImagine animation</td>
+</tr>
+<tr>
+<td>資料248</td>
+<td>2025-09-03更新。AvatarFX画像+短い台本から動画。Imageはチャットに基づく背景生成。一部市場未対応、Feedはモバイル</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Character Community Feed〈公開日未特定〉</td>
+<td><a href="https://support.character.ai/hc/en-us/articles/40696393615387-Introducing-Community-Feed">原典</a></td>
+<td>［公］</td>
+<td>2025-09-03更新。AvatarFX画像+短い台本から動画。Imageはチャットに基づく背景生成。一部市場未対応、Feedはモバイル</td>
+</tr>
+<tr>
+<td>資料249</td>
+<td>歌詞・楽曲生成、ヘルプ原典open確認済み</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Suno making music〈公開日未特定〉</td>
+<td><a href="https://help.suno.com/en/categories/550017">原典</a></td>
+<td>［公］</td>
+<td>歌詞・楽曲生成、ヘルプ原典open確認済み</td>
+</tr>
+<tr>
+<td>資料250</td>
+<td>区間置換、歌詞編集、延長。Pro/Premier条件の補助原典2は検索確認。</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Suno Song Editor〈公開日未特定〉</td>
+<td><a href="https://help.suno.com/en/articles/6141505">原典1</a> ／ <a href="https://help.suno.com/en/articles/3271873">原典2</a></td>
+<td>［公］</td>
+<td>区間置換、歌詞編集、延長。Pro/Premier条件の補助原典2は検索確認。</td>
+</tr>
+<tr>
+<td>資料251</td>
+<td>ファイル・ブラウザ・terminal・code/image/audio generation組込み、編集可能Word/Excel/PPT成果物、Webアプリ実行preview。画像部分編集や指定台本音声は未確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Kimi Agent Overview〈公開日未特定〉</td>
+<td><a href="https://www.kimi.com/en/help/agent/agent-overview">原典</a></td>
+<td>［公］</td>
+<td>ファイル・ブラウザ・terminal・code/image/audio generation組込み、編集可能Word/Excel/PPT成果物、Webアプリ実行preview。画像部分編集や指定台本音声は未確認</td>
+</tr>
+<tr>
+<td>資料252</td>
+<td>複数検索、引用付き体系レポート、ファイル参照、Word/PPT/Excel書出し</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Kimi Deep Research〈公開日未特定〉</td>
+<td><a href="https://www.kimi.ai/features/deep-research">原典</a></td>
+<td>［公］</td>
+<td>複数検索、引用付き体系レポート、ファイル参照、Word/PPT/Excel書出し</td>
+</tr>
+<tr>
+<td>資料253</td>
+<td>コード関連の対話に設計を限定し、コード外一般質問に向かないと明示。文章対話は△</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］GitHub Copilot Chat application card、2026-09-21閲覧〈公開日未特定〉</td>
+<td><a href="https://docs.github.com/en/copilot/responsible-use/chat">原典</a></td>
+<td>［公］</td>
+<td>コード関連の対話に設計を限定し、コード外一般質問に向かないと明示。文章対話は△</td>
+</tr>
+<tr>
+<td>資料254</td>
+<td>コード修正・テスト実行・PR</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>GitHub Copilot cloud agent〈公開日未特定〉</td>
+<td><a href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent">原典</a></td>
+<td>［公］</td>
+<td>コード修正・テスト実行・PR</td>
+</tr>
+<tr>
+<td>資料255</td>
+<td>テキスト生成、画像から変換、部分マスク指定未確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ElevenLabs AI Image Generator〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/image">原典</a></td>
+<td>［公］</td>
+<td>テキスト生成、画像から変換、部分マスク指定未確認</td>
+</tr>
+<tr>
+<td>資料256</td>
+<td>テキスト・画像から動画、有料限定、生成的延長未確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ElevenLabs AI Video Generator〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/video">原典</a></td>
+<td>［公］</td>
+<td>テキスト・画像から動画、有料限定、生成的延長未確認</td>
+</tr>
+<tr>
+<td>資料257</td>
+<td>文章読み上げ・声指定・クローン。クローンは許可条件あり</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>ElevenLabs Text to Speech〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/text-to-speech">原典</a></td>
+<td>［公］</td>
+<td>文章読み上げ・声指定・クローン。クローンは許可条件あり</td>
+</tr>
+<tr>
+<td>資料258</td>
+<td>自然文で楽曲生成、歌詞と歌声、セクション編集と追加生成による延長、Webエディタ操作が明示される。Web全ユーザー提供、APIは有料。音楽◎をWeb単体で裏づける</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>［公］Eleven Music製品ドキュメント、2026-09-21閲覧〈公開日未特定〉</td>
+<td><a href="https://elevenlabs.io/docs/eleven-creative/products/music">原典</a></td>
+<td>［公］</td>
+<td>自然文で楽曲生成、歌詞と歌声、セクション編集と追加生成による延長、Webエディタ操作が明示される。Web全ユーザー提供、APIは有料。音楽◎をWeb単体で裏づける</td>
+</tr>
+<tr>
+<td>資料259</td>
+<td>ファイル編集、terminal実行、ブラウザテスト、画像生成、Web検索。画像参照可だが部分マスク未確認</td>
+<td>会社・製品・機能等、本文の各セルの時点。10月版の確認記録</td>
+<td>Cursor Agent〈公開日未特定〉</td>
+<td><a href="https://cursor.com/docs/agent/overview">原典</a></td>
+<td>［公］</td>
+<td>今回は本文で使っていない。ファイル編集、terminal実行、ブラウザテスト、画像生成、Web検索。画像参照可だが部分マスク未確認</td>
+</tr>
+<tr>
+<td>資料260</td>
+<td>WorkBuddy 9月の3経路合計3,235.3万</td>
+<td>中国、2026/9。アプリ・ミニプログラム・PCクライアントの各活動数の合計</td>
+<td>QuestMobile 2026年第3四半期AI応用市場報告〈10/20、公表者による10/23再掲〉</td>
+<td><a href="https://www.thepaper.cn/newsDetail_forward_34298146">調査報告・澎湃への掲載、第2章第2項の図</a></td>
+<td>［調］</td>
+<td>図の「2026年9月 典型办公类Agent活跃用户规模TOP5」と脚注で確認。調査元は3経路の合計と記載。経路をまたぐ重複なしの人数、世界MAUには使わない。</td>
+</tr>
+<tr>
+<td>資料261</td>
+<td>WorkBuddy中国個人プランの定額・無料Auto・選択式・コード生成</td>
+<td>中国、7/1改定の通常月額と継続割引を区別</td>
+<td>Tencent WorkBuddy『定价详情』〈7/1適用〉、Tencent Cloud料金案内〈9/29更新〉、同社開発者コミュニティの料金記録〈9/28更新〉</td>
+<td><a href="https://www.workbuddy.cn/docs/workbuddy/Pricing">個人プラン</a>・<a href="https://cloud.tencent.com/document/product/1831/134333">提供元の案内</a>・<a href="https://cloud.tencent.com/developer/article/2745748">当時の料金表を掲載した記事</a></td>
+<td>［公・報］</td>
+<td>中国の標準／高級／旗艦は、通常月払い99／199／999、月ごとの自動更新70／140／700、年ごとの自動更新672／1,344／6,720 CNY。体験版は無料。個人料金表は7/1適用、ページ自体の更新日表示なし（12/6再閲覧）。これらの額は9/28の記録とも一致。個別機能を含む締切時の全文の同一性、契約数、税内訳は未確認。</td>
+</tr>
+<tr>
+<td>資料262</td>
+<td>WorkBuddyの画像編集と制作画面の統合</td>
+<td>11/3、デスクトップ版5.11.0の段階展開</td>
+<td>WorkBuddy公式の版別履歴〈11/3〉、Tencent Cloud履歴〈11/28更新〉</td>
+<td><a href="https://www.workbuddy.cn/docs/workbuddy/Changelog-5.11.0">5.11.0の版別発表</a>・<a href="https://cloud.tencent.com/document/product/1831/134324">Tencent Cloudの更新記録</a></td>
+<td>［公］</td>
+<td>11/3付の版別発表の見出しは「灰度中」（段階展開中）。画像編集と、画像・動画を共通キャンバスで開く変更は両公式資料に記載。段階展開は当時の状態を示す。</td>
+</tr>
+<tr>
+<td>資料263</td>
+<td>WorkBuddyの資料生成・ファイル参照・画像加工・写真から動画</td>
+<td>中国版。9月の製品ガイド、10月の制作手順</td>
+<td>Tencent Cloudの製品紹介〈9/23〉・入門ガイド〈9/7〉、開発者コミュニティの操作例〈10/14〉</td>
+<td><a href="https://cloud.tencent.com/document/product/1831/134384">製品紹介</a>・<a href="https://cloud.tencent.cn/document/product/1831/134389">入門ガイド</a>・<a href="https://cloud.tencent.com/developer/article/2761308">制作手順</a></td>
+<td>［公・報（操作例）］</td>
+<td>対話中の追加指示、Word・Excel・PPTでの出力、文章からの画像、画像の指定部分を加工する例、複数の写真から紹介動画を生成する操作を照合。出典付き調査と文章からの動画生成は資料265。指定文の読み上げは未確認。</td>
+</tr>
+<tr>
+<td>資料264</td>
+<td>WorkBuddyで選べるモデルの例</td>
+<td>中国、7/10時点の利用例を、12/5閲覧の設定資料と区別</td>
+<td>Tencent Cloud開発者コミュニティの使用例〈7/10〉、WorkBuddy公式のモデル設定〈日付不明〉</td>
+<td><a href="https://developer.cloud.tencent.com.cn/article/2706421">利用例</a>・<a href="https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model">設定資料</a></td>
+<td>［報（使用例）・公］</td>
+<td>7月の例にDeepSeek-V4-Pro、混元Hy3、Kimi-K2.6。締切時の各プランの厳密な選択肢、既定名、公式の提供開始日は未確認。日付のない一覧は締切時と同じことを確認できない。</td>
+</tr>
+<tr>
+<td>資料265</td>
+<td>WorkBuddyの出典付きWeb調査と文章からの動画生成</td>
+<td>中国、7/3・7/10・9/18の公開手順</td>
+<td>Tencent Cloud開発者コミュニティの操作例〈7/3・7/10・9/18〉</td>
+<td><a href="https://developer.cloud.tencent.com.cn/article/2702688?policyId=1004">文章から動画</a>・<a href="https://cloud.tencent.cn/developer/article/2706708">複数段階の調査</a>・<a href="https://developer.cloud.tencent.com/article/2746273">出典の付いた回答・報告</a></td>
+<td>［報（操作例）］</td>
+<td>文章の指示から作る動画と、検索結果の出典を明示し複数情報源を突合した報告を出す例。写真からの動画は資料263。既存動画の生成的編集・延長は未確認。</td>
+</tr>
+</tbody>
+</table></div>
+<h2>M．自己点検・作業記録</h2>
+<p>固定30・指定2・独自追加5の全37候補に選定理由を付け、D・E・I・Jの20件の順序、I2・I3の5社の順序を照合した。本文の資料番号をLに引き直し、更新・引継ぎ・再確認未了を表の印と注記で区別した。工程1の調査に使った共有文書は配布用依頼文と指定された自分の前回版。工程4では配布用依頼文、自分宛ての検品、自分のv1・10月版を照合し、自分が工程3で作成した検品の末尾から時間の行を転記した。</p>
+<p>Dの隣接19組を個別に点検した。推定で順を判断したのは1・2位、4・5位、8・9位、9・10位、11・12位の5組。他の14組には固有の理由を添えた。前回の注記も適用すると前回との順位を比較できる継続サービスはChatGPTのみ。今回の新規3件は「新」。Grok Buildの10月Webは更新し、選定境界ではWorkBuddyの11月公表DAUを重く見た。C・D・D2・E・F・H-1・I・J・K・Lの対象範囲に照合済み。</p>
+<p>企業と個人の分母、共通契約、非アクティブな有料契約、上位プランを掛け算できる条件を点検。月払いを年額に直す際は同一サービス・通貨で比較した。H-1は期間内かつサービスごとに3件まで。I2はモデルの位置づけと定額経路、I3は専用環境・継続実行・接続ツール操作を別々に確認。Jは機能の範囲だけを比較した。成果物の本文・リンク表示を点検し、依頼者の個人情報や作業環境のパスは除外した。</p>
+<p><strong>工程6の最終点検</strong>　再検品の元の13件は解消済み。新1〜新5を確認し、H-1を日付順の1表に戻した。全19表で途中の空行・列数の不一致がないこと、本文の資料番号すべてにLの行があることを確認した。Lには本文で使わない5件を明示した。WorkBuddyの「中国最大」は日間トークン総消費量についてのTencentの見解。上位プランは通常月払い999 CNYで判定し、自動更新700 CNYと区別した。</p>
+<p><strong>工程6で残った確認事項</strong>　WorkBuddyとKimiの中国向け表示価格の税内訳は未確認で、Kimi Maxの判定は保留。WorkBuddyの個人料金表は適用日と当時の価格記録を確認したが、締切時点のページ全体との同一性は未確認。WorkBuddyの更新履歴には版別の公表日がある。</p>
+<p><strong>時間内の未確認・未再確認事項</strong>　主要20を横断する全経路・同月の世界MAU、上位プランの世界契約構成、無料を含む利用者に占める上位プラン比率、日本のサービス別有料契約数。個別にはMetaのMuse Codeの日本円月額、Grokチャットの最低条件、Higgsfieldの最大構成額、複数サービスの無料既定モデル・新旧料金、Jの既存セルの一部が残った。締切後に開いた日付のない資料の過去版は全件を復元できず、BやIの一部には以前の確認時点を残した。</p>
+<p>使用モデルはChatGPT（Codex実行環境・GPT-6系）。この実行の個別モデル名と推論設定は確認できない。固定候補30の追加・削除の提案は今回なし。次回はアプリMAUの同一系列を続けて観測できると、モバイルの実際の増減を区別しやすい。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>工程</th>
+<th>内容</th>
+<th>状態</th>
+<th>開始〈日本時間〉</th>
+<th>終了〈日本時間〉</th>
+<th>実経過</th>
+<th>差し引いた待ち時間〈内訳〉</th>
+<th>時間</th>
+<th>測り方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>初回作成</td>
+<td>完了</td>
+<td>2026/12/05 08:02:00</td>
+<td>2026/12/05 08:57:04</td>
+<td>55分04秒</td>
+<td>11分10秒（接続・画面応答10分18秒、ほか取得・処理0分52秒）</td>
+<td>43分54秒</td>
+<td>一部のみ除外</td>
+</tr>
+<tr>
+<td>2</td>
+<td>初回修正</td>
+<td>省略</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3</td>
+<td>検品</td>
+<td>完了</td>
+<td>2026-12-05 19:34:11</td>
+<td>2026-12-05 19:48:11</td>
+<td>14分00秒</td>
+<td>28秒〈ほかの作業をしていなかった公開資料の取得待ち。実行ログで区別できた区間のみ、重複を除く〉</td>
+<td>13分32秒</td>
+<td>一部のみ除外</td>
+</tr>
+<tr>
+<td>4</td>
+<td>検品後の修正</td>
+<td>完了</td>
+<td>2026-12-05 20:31:09</td>
+<td>2026-12-05 20:49:12</td>
+<td>18分03秒</td>
+<td>1分44秒〈画面接続の応答待ち76秒、ほかの公開資料取得待ち28秒。実行ログで区別できた区間のみ、同時処理は1回〉</td>
+<td>16分19秒</td>
+<td>一部のみ除外</td>
+</tr>
+<tr>
+<td>5</td>
+<td>再検品</td>
+<td>完了</td>
+<td>2026-12-05 22:49:09</td>
+<td>2026-12-05 23:08:59</td>
+<td>19分50秒</td>
+<td>51秒（外部資料の取得46秒、原図の表示5秒。重複なし）</td>
+<td>18分59秒</td>
+<td>一部のみ除外</td>
+</tr>
+<tr>
+<td>6</td>
+<td>再検品後の修正</td>
+<td>完了</td>
+<td>2026-12-06 07:40:16</td>
+<td>2026-12-06 07:45:08</td>
+<td>4分52秒</td>
+<td>0分03秒〈文書・公開資料の取得など、作業をしていなかったことを計測できた区間。並列の待ちは1回〉</td>
+<td>4分49秒</td>
+<td>一部のみ除外</td>
+</tr>
+</tbody>
+</table></div>
+<p>実経過は開始から提出直前まで。作成時間からは処理・応答だけを待ったことを記録で区別できる区間だけ、重複を除いて差し引いた。同時に作業した区間や区別できない待ちは控除していない。工程1の60分上限は実経過で判定した。</p>
+</article>
+<div class="xlink">もう一方の成果物：<a href="https://yokonarabi-lab.github.io/power-map/2026-12/claude/">Claude Fable 5.2 版</a>　／　解説と感想：<a href="https://note.com/sky_yellowlens/n/n69b1fd2833fc" rel="noopener">note の記事</a></div>
+<footer class="foot">
+<div class="brand"><span>Sky</span><span class="bar" aria-hidden="true"></span><span>Yellow Lens</span></div>
+<p>検証室：Claude Fable 5.2 vs GPT-6.2 Astra。同じお題、同じ依頼文で、ふたつの答えを並べて読み解く。記事は <a href="https://note.com/sky_yellowlens" rel="noopener">note</a> に。</p>
+<p>この文書は、AI の成果物をそのまま載せたもの。内容は 2026年12月4日時点の調査で、数値は出典の時点のもの。毎月、同じ条件で更新する。</p>
+</footer>
+</main>
+</body>
+</html>
