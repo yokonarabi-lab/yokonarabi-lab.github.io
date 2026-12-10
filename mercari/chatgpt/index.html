@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メルカリ攻略法 GPT-6.2 Astra 版｜Sky｜Yellow Lens</title>
+<meta name="description" content="メルカリで、自分の不用品を初めて売る人が、相場に見合う価格で売れやすくする方法を、メルカリの公式情報を軸に調べた GPT-6.2 Astra の成果物。同じ依頼文で Claude Fable 5.2 にも依頼し、ふたつの答えを並べた検証室の記録。">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="メルカリ攻略法 GPT-6.2 Astra 版｜Sky｜Yellow Lens">
+<meta property="og:description" content="メルカリで、自分の不用品を初めて売る人が、相場に見合う価格で売れやすくする方法を、メルカリの公式情報を軸に調べた GPT-6.2 Astra の成果物。同じ依頼文で Claude Fable 5.2 にも依頼し、ふたつの答えを並べた検証室の記録。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://yokonarabi-lab.github.io/mercari/chatgpt/">
+<meta property="og:image" content="https://yokonarabi-lab.github.io/mercari/assets/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+
+:root{--ink:#1E1E1E;--sub:#5C5C5C;--yellow:#F4C21B;--orange:#D9704A;--green:#1FA383;--rule:#D9D9D9;--soft:#F6F6F6;--bg:#FFFFFF}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter","Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:16px;line-height:1.95;letter-spacing:.03em;font-feature-settings:"kern";-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:underline;text-decoration-color:#B5B5B5;text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--ink)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.site-header{padding:26px 0 18px;border-bottom:1px solid var(--rule)}
+.brand{display:inline-flex;align-items:center;gap:.42em;font-family:"Inter",sans-serif;font-weight:500;font-size:17px;letter-spacing:.04em;text-decoration:none;color:var(--ink)}
+.brand .bar{display:inline-block;width:1px;height:1.05em;background:var(--yellow);transform:translateY(-.02em)}
+.site-header .nav{float:right;font-size:13px;color:var(--sub);margin-top:4px}
+.site-header .nav a{color:var(--sub);margin-left:14px}
+.doc-head{padding:44px 0 10px}
+.shelf{font-size:13px;color:var(--sub);letter-spacing:.06em;margin:0 0 14px}
+.model{font-family:"Inter",sans-serif;font-weight:700;font-size:30px;line-height:1.3;margin:0 0 6px;letter-spacing:.01em}
+.model .vs{font-weight:500;font-size:.6em;color:var(--sub);margin:0 .35em}
+.model .u{display:inline-block;border-bottom:.11em solid;padding-bottom:.08em;line-height:1.1}
+.model .u.claude{border-color:var(--orange)}
+.model .u.gpt{border-color:var(--green)}
+.theme{font-size:15px;color:var(--sub);margin:0 0 26px}
+.frame{background:var(--soft);border-left:3px solid var(--yellow);padding:16px 20px;font-size:14.5px;line-height:1.9;color:var(--ink);margin:0 0 40px}
+.frame p{margin:0 0 8px} .frame p:last-child{margin:0}
+.frame .k{color:var(--sub);margin-right:.5em}
+article h1{font-size:24px;line-height:1.55;margin:0 0 28px;letter-spacing:.02em;font-weight:700}
+article h2{font-size:21px;line-height:1.5;margin:56px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--ink);letter-spacing:.03em;font-weight:700}
+article h3{font-size:17.5px;line-height:1.6;margin:36px 0 10px;font-weight:700;letter-spacing:.03em}
+article h3 .rank{font-family:"Inter",sans-serif;font-weight:700;margin-right:.45em}
+article h3 .tid{font-family:"Inter",sans-serif;font-weight:600;color:var(--sub);margin-right:.6em;font-size:.95em}
+article p{margin:0 0 16px}
+article ul,article ol{padding-left:1.4em;margin:0 0 16px}
+article li{margin:0 0 8px}
+article li p{margin:0}
+article hr{border:0;border-top:1px solid var(--rule);margin:44px 0}
+article strong{font-weight:700}
+article blockquote{margin:0 0 16px;padding:0 0 0 16px;border-left:3px solid var(--rule);color:var(--sub)}
+.tbl{overflow-x:auto;margin:0 0 24px}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.75;letter-spacing:.02em}
+th{text-align:left;font-weight:700;font-size:13px;padding:8px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom;white-space:nowrap}
+td{padding:12px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+table.cols4 th:nth-child(1){width:20%} table.cols4 th:nth-child(2){width:36%} table.cols4 th:nth-child(3){width:21%} table.cols4 th:nth-child(4){width:23%}
+table.cols3 th:nth-child(1){width:3.2em} table.cols3 th:nth-child(2){width:52%}
+table.cols4 td:first-child{font-weight:500}
+.src ol{padding-left:1.8em}
+.src li{margin:0 0 14px;font-size:14.5px;line-height:1.8;word-break:break-all}
+.src li a{word-break:break-all}
+.src table{font-size:13.5px}
+.foot{margin:72px 0 0;padding:28px 0 56px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--sub);line-height:1.9}
+.foot a{color:var(--sub)}
+.foot .brand{font-size:15px;margin-bottom:10px;color:var(--ink)}
+.xlink{margin:48px 0 0;padding:18px 20px;background:var(--soft);font-size:14.5px}
+.xlink a{font-weight:700}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .site-header .nav{float:none;display:block;margin-top:8px}
+  .site-header .nav a{margin:0 14px 0 0}
+  .model{font-size:26px}
+  article h1{font-size:21px}
+  article h2{font-size:19px}
+  article h3{font-size:16.5px}
+  table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}
+  table.cards thead{display:none}
+  table.cards tr{border-bottom:2px solid var(--ink);padding:10px 0 6px;margin:0 0 10px}
+  table.cards td{border:0;padding:4px 0 8px;min-width:0}
+  table.cards td::before{content:attr(data-label);display:block;font-size:12px;color:var(--sub);letter-spacing:.05em;margin-bottom:2px}
+  table.cards td:first-child{font-weight:700;padding-top:0}
+  table.cards td:first-child::before{display:none}
+}
+@media print{.site-header .nav,.xlink{display:none} body{font-size:11pt}}
+table.tc th:nth-child(4){width:24%}
+table.tc th,table.tc td:nth-child(-n+3){white-space:nowrap}
+table td{overflow-wrap:anywhere}
+table.tj,table.tj tbody{display:block;width:100%}
+table.tj thead{display:none}
+table.tj tr{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:18px;padding:16px 0 14px;border-bottom:1px solid var(--rule)}
+table.tj tr:first-child{border-top:2px solid var(--ink)}
+table.tj td{display:block;border:0;padding:0}
+table.tj td:nth-child(1){font-family:"Inter",sans-serif;font-weight:700;color:var(--sub);flex:0 0 auto}
+table.tj td:nth-child(2){font-weight:700;flex:1 1 calc(100% - 4em)}
+table.tj td:nth-child(3),table.tj td:nth-child(4),table.tj td:nth-child(5){font-size:14px;margin-top:6px}
+table.tj td:nth-child(3){font-weight:700}
+table.tj td:nth-child(3)::before,table.tj td:nth-child(4)::before,table.tj td:nth-child(5)::before{content:attr(data-label);font-weight:400;color:var(--sub);font-size:12.5px;margin-right:.5em}
+table.tj td:nth-child(6){flex:0 0 100%;margin-top:8px}
+.src ul{list-style:none;padding-left:0}
+.src li{margin:0 0 14px;font-size:14.5px;line-height:1.8;word-break:break-all}
+.src li .sid{font-family:"Inter",sans-serif;font-weight:700;margin-right:.5em}
+.lead p{margin:0 0 10px}
+
+table td{overflow-wrap:anywhere}
+table.tj,table.tj tbody{display:block;width:100%}
+table.tj thead{display:none}
+table.tj tr{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:18px;padding:16px 0 14px;border-bottom:1px solid var(--rule)}
+table.tj tr:first-child{border-top:2px solid var(--ink)}
+table.tj td{display:block;border:0;padding:0}
+table.tj td:nth-child(1){font-family:"Inter",sans-serif;font-weight:700;color:var(--sub);flex:0 0 auto}
+table.tj td:nth-child(2){font-weight:700;flex:1 1 calc(100% - 4em)}
+table.tj td:nth-child(3),table.tj td:nth-child(4),table.tj td:nth-child(5){font-size:14px;margin-top:6px}
+table.tj td:nth-child(3){font-weight:700}
+table.tj td:nth-child(3)::before,table.tj td:nth-child(4)::before,table.tj td:nth-child(5)::before{content:attr(data-label);font-weight:400;color:var(--sub);font-size:12.5px;margin-right:.5em}
+table.tj td:nth-child(6){flex:0 0 100%;margin-top:8px}
+table.tj7 td:nth-child(7){font-size:14px;margin-top:6px}
+table.tj7 td:nth-child(7)::before{content:attr(data-label);font-weight:400;color:var(--sub);font-size:12.5px;margin-right:.5em}
+table.tj7 td:nth-child(6){order:2}
+.lead p{margin:0 0 10px}
+table.tb th:nth-child(1),table.tb td:nth-child(1){white-space:nowrap}
+table.tb td:nth-child(2){min-width:8.5em;font-weight:500}
+table.tn,table.tn tbody,table.tn tr,table.tn td{display:block;width:100%}
+table.tn thead{display:none}
+table.tn tr{padding:16px 0 12px;border-bottom:1px solid var(--rule)}
+table.tn tr:first-child{border-top:2px solid var(--ink)}
+table.tn td{border:0;padding:0;margin:0 0 6px}
+table.tn td.empty{display:none}
+table.tn td:nth-child(1){font-family:"Inter",sans-serif;font-weight:700;color:var(--sub);margin:0 0 2px}
+table.tn td:nth-child(2){font-weight:700;margin:0 0 8px}
+table.tn td:nth-child(n+3){font-size:14px}
+table.tn td:nth-child(n+3)::before{content:attr(data-label);color:var(--sub);font-size:12.5px;margin-right:.6em}
+table.srcx td:nth-child(1){color:var(--ink)}
+table.srcx td:nth-child(2){margin:0 0 4px}
+table.srcx td a{word-break:break-all}
+table.tt th,table.tt td{white-space:nowrap}
+article pre{background:var(--soft);padding:14px 16px;margin:0 0 20px;font-size:14px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}
+article pre code{font-family:inherit}
+article ul ul{margin:8px 0 0}
+:target{background:#FDF2CD}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="https://yokonarabi-lab.github.io/mercari/"><span>Sky</span><span class="bar" aria-hidden="true"></span><span>Yellow Lens</span></a>
+<nav class="nav" aria-label="ページ内の移動"><a href="https://yokonarabi-lab.github.io/mercari/">メルカリ攻略法</a><a href="https://note.com/sky_yellowlens" rel="noopener">note</a></nav>
+</div></header>
+<main class="wrap">
+
+<div class="doc-head">
+<p class="shelf">検証室｜メルカリ攻略法</p>
+<p class="model"><span class="u gpt">GPT-6.2 Astra</span><span class="vs">版</span></p>
+<p class="theme">Claude Fable 5.2 vs GPT-6.2 Astra — 同じ依頼文で、メルカリで、自分の不用品を初めて売る人が、相場に見合う価格で売れやすくする方法を調べてもらった成果物</p>
+</div>
+<div class="frame">
+<p><span class="k">依頼日</span>2026年12月9日。「メルカリの公式の案内を土台に、売れやすい出品の組み立て方（写真・商品名と説明文・値付け）と、初出品で力を入れることの優先順位と、8つの通説の判定を書く」という同じ依頼文を、Claude Fable 5.2 と GPT-6.2 Astra に出した。</p>
+<p><span class="k">このページ</span>GPT-6.2 Astra の成果物（相手の検品を2回受けて直した版）。本文・順位・判定は GPT-6.2 Astra が書いたまま。</p>
+<p><span class="k">追記</span>依頼文の優先順位は5つ。1回目のあと、初出品でやるべきことを10に増やすよう依頼した。</p>
+<p><span class="k">もう一方</span><a href="https://yokonarabi-lab.github.io/mercari/claude/">Claude Fable 5.2 版</a>　<span class="k">解説と感想</span><a href="https://note.com/sky_yellowlens" rel="noopener">note の記事</a></p>
+</div>
+<article>
+<h1>初めてのメルカリ、相場で売るには</h1>
+<div class="lead">
+<p>調査基準日　2026年12月9日（日本時間）。日本のメルカリアプリで、自分の不用品を1点、定額で売る人向け。</p>
+</div>
+<h2>1. 売れやすい出品の組み立て</h2>
+<p>初めての値付けで頼りになるのは、同じ品が<strong>いくらで売れたか</strong>。写真と説明の役目は、買い手に「この値段で、自分が欲しいものが届く」と判断してもらうことだ。ここでは箱と付属品があり、目立つ傷のないワイヤレスイヤホンを例にする。相場1万円前後は説明用の仮定だ。</p>
+<p><strong>写真。</strong> スマホのレンズを拭き、窓際の直射日光が当たらない場所へ。濃い色の小物なら白い紙、白い小物なら薄いグレーの紙など、輪郭が見える無地の背景を使う。光沢面に窓や自分の姿が映り込むときは品物の向きを少し変える。1枚目は、一覧で小さく見ても何を売るのか分かるよう、主役を中央に大きく、端を切らずに撮る。自分で撮った写真を最大20枚まで登録できる。次の7カットは僕の提案で、必要な情報が写ったところで終えてよい。［<a href="#s1">1</a>・<a href="#s2">2</a>・<a href="#s3">3</a>・<a href="#s7">7</a>・<a href="#s13">13</a>］</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>撮る順</th>
+<th>イヤホンなら何を写すか</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="撮る順">1</td><td data-label="イヤホンなら何を写すか">左右の本体と、同梱するケースがあればそれも並べた全体。箱は主役を隠さない位置へ。</td></tr>
+<tr><td data-label="撮る順">2</td><td data-label="イヤホンなら何を写すか">左右を手前から斜めに。装着部・接点の状態が分かる距離で。</td></tr>
+<tr><td data-label="撮る順">3</td><td data-label="イヤホンなら何を写すか">裏面・側面。ケースがあれば底面や端子も写す。</td></tr>
+<tr><td data-label="撮る順">4</td><td data-label="イヤホンなら何を写すか">箱か本体の型番表示。比較に必要な型番が読めるところまで寄る。</td></tr>
+<tr><td data-label="撮る順">5</td><td data-label="イヤホンなら何を写すか">目につく擦れや汚れを接写。目立つ傷がなければ、傷がつきやすい面を光の角度を変えて撮る。</td></tr>
+<tr><td data-label="撮る順">6</td><td data-label="イヤホンなら何を写すか">箱、付属品、本体など、実際に送るものを全部並べる。</td></tr>
+<tr><td data-label="撮る順">7</td><td data-label="イヤホンなら何を写すか">外箱の角やへこみなど、購入判断に関わる箇所。6枚目までで十分なら省く。</td></tr>
+</tbody>
+</table></div>
+<p><strong>商品名と説明文。</strong> 商品名は40文字まで。品名、ブランド、型番を優先し、余裕があれば色や付属品を入れる。商品名の関連語はキーワード検索で重く扱われる。出品画面でも、実物に合うカテゴリー・ブランド・状態を選ぶ。カテゴリー候補の誤りは直し、画面にサイズ欄があれば該当する値を選ぶ。寸法が判断材料になる小物は、実測値と単位を説明にも書く。［<a href="#s1">1</a>・<a href="#s4">4</a>］</p>
+<ul>
+<li><strong>商品名の例</strong>　［ブランド］ ［型番］ ワイヤレスイヤホン 箱・付属品あり</li>
+<li><strong>説明文の例</strong>　「［ブランド］のワイヤレスイヤホン、型番は［型番］、色は［色］です。目立つ傷はありません。使用期間は［期間／不明］です。左右の再生［確認結果］、充電［確認結果］、電池の持続時間［実測値／未計測］。お届けするものは本体、箱、［付属品を個別に記入］です。箱の状態は［状態］です。送料はこちらで負担します。」</li>
+<li><strong>選択欄の例</strong>　現物がイヤホンなら、候補から該当するイヤホンのカテゴリーを選ぶ。傷に加え汚れも目立たないと確かめてから「目立った傷や汚れなし」を選ぶ。配送料は「送料込み（出品者負担）」にし、配送方法と守れる発送日数を設定する。動作を試せなかった項目は「未確認」と書く。［<a href="#s1">1</a>・<a href="#s4">4</a>・<a href="#s6">6</a>］</li>
+</ul>
+<p><strong>相場を探す手順。</strong></p>
+<ol>
+<li>アプリの検索窓に「［ブランド］ ［型番］」と入力する。別世代や片側だけの商品が混ざったら、まず型番の末尾まで確かめる。</li>
+<li>検索結果の「絞り込み」で、出品者を「個人」、販売状況を「売り切れ」にする。カテゴリー・商品の状態をそろえ、配送料の負担は「送料込み（出品者負担）」にして適用する。［<a href="#s5">5</a>・<a href="#s6">6</a>・<a href="#s21">21</a>］</li>
+<li>新しい順に候補を開き、型番・動作・箱・付属品を見比べる。片側のみ、ケースのみ、故障品、まとめ売りは今回の比較から外す。商品詳細の「配送料の負担」も確認する。「着払い（購入者負担）」なら表示価格に送料が加わるので、総額が分からない品は分けておく。［<a href="#s5">5</a>・<a href="#s6">6</a>］</li>
+<li>条件の近い売り切れ品を数件メモする。極端な1件より、複数が集まる帯を重視する。次に販売状況だけを「販売中」に変え、同じ条件で今選べる競合を確認する。<strong>売り切れは成約価格、販売中はまだ買い手がついていない提示価格</strong>だ。比較例が少なければ、状態や付属品の違いを明記して参考にする。［<a href="#s5">5</a>・<a href="#s6">6</a>］</li>
+</ol>
+<p>出品タブの「相場を調べる」（相場サーチ）からも、売り切れ品と販売中の品の価格を見られる。相場をざっとつかんだら、同じ型番で箱や付属品までそろうかを商品ごとに確かめよう。［<a href="#s23">23</a>］</p>
+<p><strong>初値と見直し。</strong> たとえば送料込みの同等品が9,800円・10,000円・10,200円で売れていたとする。早めに売りたいなら下側の<strong>9,800円</strong>、納得できる値段で待てるなら中央の<strong>10,000円</strong>から。状態や付属品が上側の例に近ければ10,200円も候補になる。いずれも実在機種の調査値ではない。</p>
+<p>最初の見直しは<strong>出品から72時間後</strong>を提案する。値下げを始める期限ではなく、反応と相場を初めて照らし合わせる日だ。出品画面の「検索数」はおすすめ・検索一覧への表示回数、「閲覧数」は他の人が商品詳細を開いた回数で、それぞれ違う。［<a href="#s7">7</a>］</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>72時間後に見えたこと</th>
+<th>次の一手の例</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="72時間後に見えたこと">検索数も閲覧も少ない。同等品は1万円前後で成約</td><td data-label="次の一手の例">10,000円を維持。型番の誤記やカテゴリー違いを調べ、見つかった誤りを一つ直す。</td></tr>
+<tr><td data-label="72時間後に見えたこと">一覧には出ているが閲覧が少ない。同等品との価格差は小さい</td><td data-label="次の一手の例">10,000円を維持。箱ばかり目立つ1枚目を、本体が大きく見える写真に替える。</td></tr>
+<tr><td data-label="72時間後に見えたこと">閲覧やいいねはある。「左右とも音が出ますか」と質問された</td><td data-label="次の一手の例">10,000円を維持。実際に試して返答し、同じ疑問を持つ人のために説明文へ結果を追記する。いいねだけでは、希望額も購入意思も分からない。</td></tr>
+<tr><td data-label="72時間後に見えたこと">閲覧もいいねもあるが質問はなく、調べ直すと、送料込み・同条件の売り切れ品が9,500〜9,700円に集まる</td><td data-label="次の一手の例">早く売りたくて手取りにも納得できれば、価格だけを10,000円から9,600円へ変える。待てるなら据え置く。</td></tr>
+</tbody>
+</table></div>
+<p><strong>値下げ相談と手取り。</strong> 「9,500円なら買いたい」と言われたら、まず受け入れた場合の手取りを計算する。公式の「値下げ依頼」には「売る」「売らない」で応じられる。承諾して値段を変えても購入は確約されず、ほかの人も購入できる。コメントで下限を伝えるだけなら「送料込みで9,800円まででしたら対応できます」で足りる。［<a href="#s8">8</a>］</p>
+<p>価格を下げると、一定額以上なら「いいね！」した人の「あなたへのお知らせ」に通知される。現行の通知ヘルプには、その額や率の記載がない（T6）。メルカリは、決めた最低価格まで自動で値下げする機能と、いいねした人に特別価格を知らせる「アピール」を2023年に発表した。12月9日時点での提供状況は確認できなかったので、この1点では、自分で手取りを確認してから価格を変える。［<a href="#s4">4</a>・<a href="#s12">12</a>・<a href="#s24">24</a>］</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>1万円で売れた場合</th>
+<th style="text-align: right;">金額</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="1万円で売れた場合">販売価格</td><td data-label="金額">10,000円</td></tr>
+<tr><td data-label="1万円で売れた場合">販売手数料（10%）</td><td data-label="金額">−1,000円</td></tr>
+<tr><td data-label="1万円で売れた場合">らくらくメルカリ便・宅急便コンパクトの送料</td><td data-label="金額">−450円</td></tr>
+<tr><td data-label="1万円で売れた場合"><strong>取引完了時に反映される販売利益</strong></td><td data-label="金額"><strong>8,550円</strong></td></tr>
+<tr><td data-label="1万円で売れた場合">専用BOXの購入費</td><td data-label="金額">−70円</td></tr>
+<tr><td data-label="1万円で売れた場合"><strong>箱代まで引いた手取り</strong></td><td data-label="金額"><strong>8,480円</strong></td></tr>
+</tbody>
+</table></div>
+<p>緩衝材で保護した元箱が、専用BOX（外寸25×20×5cm）に無理なく収まり、持ち込みで発送する想定。緩衝材は手持ちを使い、銀行振込手数料は含めていない。9,500円に応じた場合は同じ条件で<strong>8,030円</strong>。この450円の違いが、相談に応じるかを決める材料になる。［<a href="#s6">6</a>・<a href="#s9">9</a>・<a href="#s15">15</a>・<a href="#s19">19</a>］</p>
+<p><strong>初出品でやるべきことベスト10</strong></p>
+<p>日本のメルカリで不用品1点を相場に見合う価格で売るために、僕ならここに力を入れる。1位から10位は、初回調査を踏まえたChatGPTの優先順位。10項目の効果を横並びに測った順位ではない。</p>
+<div class="tbl"><table class="cards tb">
+<thead>
+<tr>
+<th style="text-align: right;">順位</th>
+<th>やること</th>
+<th>この順位に置いた理由・具体例</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="順位">1位</td><td data-label="やること">同条件の売却済み商品を調べて初値を決める</td><td data-label="この順位に置いた理由・具体例">同じ型番・状態・付属品・送料負担で、実際に買い手がついた価格を比べる。初値を高くしすぎる失敗も、必要以上の安売りも防ぎやすい。［<a href="#s5">5</a>・<a href="#s6">6</a>］</td></tr>
+<tr><td data-label="順位">2位</td><td data-label="やること">商品名に品名・ブランド・型番を正確に入れる</td><td data-label="この順位に置いた理由・具体例">型番を指定して探す人に届く入口になる。公式はキーワード検索で説明文より商品名を重く扱う。［<a href="#s1">1</a>・<a href="#s4">4</a>］</td></tr>
+<tr><td data-label="順位">3位</td><td data-label="やること">1枚目で売る品の全体をひと目で伝える</td><td data-label="この順位に置いた理由・具体例">一覧が小さくても、何が売られているか分かる写真を選ぶ。箱入りイヤホンなら、箱よりも左右の本体を大きく写す。［<a href="#s1">1</a>・<a href="#s3">3</a>・<a href="#s7">7</a>］</td></tr>
+<tr><td data-label="順位">4位</td><td data-label="やること">動作・仕様を確かめ、分かったことを説明に書く</td><td data-label="この順位に置いた理由・具体例">見た目が同じでも、機能の状態は写真だけでは伝わらない。イヤホンなら左右の再生と充電を確かめ、電池持ちを測っていなければ「未計測」と書く。［<a href="#s1">1</a>・<a href="#s13">13</a>］</td></tr>
+<tr><td data-label="順位">5位</td><td data-label="やること">カテゴリー・ブランド・状態の選択欄を正しく埋める</td><td data-label="この順位に置いた理由・具体例">商品名に型番を書く作業とは別に、選択欄が絞り込みの対象を決める。カテゴリー候補が外れていたら現物に合わせる。［<a href="#s1">1</a>・<a href="#s4">4</a>］</td></tr>
+<tr><td data-label="順位">6位</td><td data-label="やること">追加写真で傷・汚れ・使用感を見せる</td><td data-label="この順位に置いた理由・具体例">裏面や端子、擦れやすい面を寄って撮れば、同じ「目立った傷や汚れなし」の中でも違いが伝わる。［<a href="#s1">1</a>・<a href="#s10">10</a>・<a href="#s13">13</a>］</td></tr>
+<tr><td data-label="順位">7位</td><td data-label="やること">箱・付属品・欠品を明示し、送る一式を写す</td><td data-label="この順位に置いた理由・具体例">同じ型番でも、本体だけの出品と箱・付属品を含む出品では比較条件が変わる。買い手が届くものを数えられる写真を1枚用意する。</td></tr>
+<tr><td data-label="順位">8位</td><td data-label="やること">送料を含めた購入総額が分かるようにする</td><td data-label="この順位に置いた理由・具体例">着払いでは商品価格だけで予算内か判断しにくい。送料込みにするなら、先に梱包後の寸法と送料を確かめる。［<a href="#s6">6</a>・<a href="#s9">9</a>・<a href="#s13">13</a>］</td></tr>
+<tr><td data-label="順位">9位</td><td data-label="やること">閲覧・いいね・質問と成約相場を見て、一つずつ直す</td><td data-label="この順位に置いた理由・具体例">一覧には出ているのに開かれないなら1枚目、同じ質問が来るなら説明、成約帯が下がったなら価格が見直し候補になる。［<a href="#s7">7</a>］</td></tr>
+<tr><td data-label="順位">10位</td><td data-label="やること">値下げ相談には手取りの下限を決めて応じる</td><td data-label="この順位に置いた理由・具体例">希望額で売れた場合の手取りを先に計算すると、その場の勢いで譲りすぎずに返事ができる。相談が届いたときに使うので10位とした。［<a href="#s6">6</a>・<a href="#s8">8</a>・<a href="#s9">9</a>］</td></tr>
+</tbody>
+</table></div>
+<h2>2. 通説の判定</h2>
+<p>「半分本当」は条件つきで支持できるという意味。「根拠なし」は今回の問いに答えられる資料を確認できなかった場合を含む。</p>
+<div class="tbl"><table class="tj tj7">
+<thead>
+<tr>
+<th>番号</th>
+<th>説</th>
+<th>判定</th>
+<th>根拠</th>
+<th>場面</th>
+<th>理由</th>
+<th>扱い</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="番号">T1</td><td data-label="説">写真の背景は白がいい</td><td data-label="判定">半分本当</td><td data-label="根拠">公式</td><td data-label="場面">一覧から開かれる</td><td data-label="理由">白い紙は商品の色が引き立つときの候補で、白い小物など輪郭が溶ける場合は別の無地が向く。公式の推奨。効果の実測値は示されていない。［<a href="#s2">2</a>・<a href="#s7">7</a>・<a href="#s13">13</a>］</td><td data-label="扱い">条件つきで試す</td></tr>
+<tr><td data-label="番号">T2</td><td data-label="説">自然光で撮るのがいい</td><td data-label="判定">半分本当</td><td data-label="根拠">公式</td><td data-label="場面">一覧から開かれる</td><td data-label="理由">昼の窓際で、直射日光を避けて本来の色や形が見える条件に合う。公式の推奨。効果の実測値は示されていない。［<a href="#s2">2</a>・<a href="#s3">3</a>・<a href="#s7">7</a>・<a href="#s13">13</a>］</td><td data-label="扱い">条件つきで試す</td></tr>
+<tr><td data-label="番号">T3</td><td data-label="説">写真は多いほど売れる</td><td data-label="判定">半分本当</td><td data-label="根拠">公式＋第三者</td><td data-label="場面">購入される</td><td data-label="理由">トレカの公式集計では写真10枚の出品は1枚の出品より売れた率が約7〜10％高く、スニーカーの分析でも枚数と売却に関連があった。同じ写真を足すたび、どの小物でも売れやすくなることまでは示していない。［<a href="#s10">10</a>］</td><td data-label="扱い">条件つきで試す</td></tr>
+<tr><td data-label="番号">T4</td><td data-label="説">夜に出品すると売れやすい</td><td data-label="判定">半分本当</td><td data-label="根拠">公式＋第三者</td><td data-label="場面">購入される</td><td data-label="理由">社会人向けの商品を夜に出すのは公式の推奨。効果の実測値は示されていない。［<a href="#s11">11</a>］ 国内の特定の本を調べた第三者研究では15〜22時の出品で売れた割合が高い傾向を報告しているが、イヤホンでも同じ時間が有利かは分からない。</td><td data-label="扱い">条件つきで試す</td></tr>
+<tr><td data-label="番号">T5</td><td data-label="説">端数価格（1万円より9,800円など）のほうが売れやすい</td><td data-label="判定">根拠なし</td><td data-label="根拠">なし</td><td data-label="場面">購入される</td><td data-label="理由">9,800円なら支払額は200円下がる。日本の個人出品で、その値引き自体の効果と、末尾を「800」にする効果を切り分けて成約を比べた資料は確認できなかった。</td><td data-label="扱い">後回し</td></tr>
+<tr><td data-label="番号">T6</td><td data-label="説">少額の値下げをすると、見られやすくなる</td><td data-label="判定">半分本当</td><td data-label="根拠">公式</td><td data-label="場面">検索で見つかる／その他：通知</td><td data-label="理由">この説でよく例に挙がる「少額」は100円で、1万円から9,900円に下げると上限9,900円の検索に新しく入り、「価格の安い順」で9,950円の商品を追い越す（この2経路に値下げ額の条件は示されていない）。いいねの通知は、公式コラムに100円の例があるが、現在の配信条件を扱う機能別ヘルプを優先すると、条件はあるが基準が書かれておらず、対象かは未確認。小刻みな値下げでおすすめ順が上がる保証はなく、閲覧が増えたかは未確認。［<a href="#s4">4</a>・<a href="#s5">5</a>・<a href="#s12">12</a>・<a href="#s13">13</a>］</td><td data-label="扱い">条件つきで試す</td></tr>
+<tr><td data-label="番号">T7</td><td data-label="説">再出品（出品し直し）をすると、見られやすくなる</td><td data-label="判定">半分本当</td><td data-label="根拠">公式</td><td data-label="場面">検索で見つかる／その他：通知</td><td data-label="理由">新規出品として新着に載れば、同じ検索の「新しい順」で以前より前になり得て、保存条件に合えば新着通知の対象にもなる。公開停止後の再開だけでは新着に載らず、同じ価格・状態ならそれらの絞り込み対象も変わらない。表示機会を増やす目的の削除・再出品は公式が禁じており、閲覧が増えたかは未確認。［<a href="#s4">4</a>・<a href="#s5">5</a>・<a href="#s12">12</a>・<a href="#s14">14</a>］</td><td data-label="扱い">やらない</td></tr>
+<tr><td data-label="番号">T8</td><td data-label="説">手書きのお礼を添えると、喜ばれる</td><td data-label="判定">根拠なし</td><td data-label="根拠">なし</td><td data-label="場面">受け取り後の印象</td><td data-label="理由">うれしかったという体験談はある。日本のメルカリで手書きのお礼を実際に受け取った買い手に感想を尋ね、対象・方法・件数・結果まで確かめられる調査は見つからなかった。</td><td data-label="扱い">後回し</td></tr>
+<tr><td data-label="番号">T9</td><td data-label="説">商品名に正しい型番を入れると、型番検索で見つかりやすい</td><td data-label="判定">本当</td><td data-label="根拠">公式</td><td data-label="場面">検索で見つかる</td><td data-label="理由">キーワード検索は商品名を重く扱い、入力語との関連性を表示に使うため、型番で探す人の検索に合いやすくなる。［<a href="#s4">4</a>］</td><td data-label="扱い">やる</td></tr>
+</tbody>
+</table></div>
+<h2>3. 初出品で試すこと</h2>
+<ol>
+<li><strong>撮影順</strong>　全体 → 左右の近接 → 裏・側面 → 型番 → 傷や擦れ → 同梱品 → 外箱。1枚目をスマホで小さく表示し、箱より本体が先に目に入るか確かめる。</li>
+<li><strong>商品名と説明文</strong>　第1節の記入例に現物の情報を入れる。左右の音・充電の確認結果を書き、未測定の電池持ちは「未計測」とする。商品名の40文字、カテゴリー、状態、送料負担を確認する。［<a href="#s1">1</a>・<a href="#s4">4</a>］</li>
+<li><strong>初値の決め方</strong>　同じ型番・状態・付属品・送料負担の売り切れを比べ、販売中の競合も見る。仮の成約帯が9,800〜10,200円なら、今回待てる場合は10,000円。出品直後の時刻と価格を記録する。［<a href="#s5">5</a>・<a href="#s6">6</a>］</li>
+<li><strong>見直しの手順</strong>　出品中は毎日ほぼ同じ時刻に記録し、72時間後に初回判断。価格差が小さければ写真か説明を一つ、価格差が続くなら価格だけを変える。変更前と翌日も記録し、途中で売れたらそこで終了する。</li>
+</ol>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>日時</th>
+<th style="text-align: right;">価格</th>
+<th style="text-align: right;">閲覧</th>
+<th style="text-align: right;">いいね</th>
+<th>質問</th>
+<th>変更した点</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="日時">出品　［月日・時刻］</td><td data-label="価格">10,000円（例）</td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点">初回掲載</td></tr>
+<tr><td data-label="日時">24時間後　［月日・時刻］</td><td data-label="価格" class="empty"></td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点" class="empty"></td></tr>
+<tr><td data-label="日時">48時間後　［月日・時刻］</td><td data-label="価格" class="empty"></td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点" class="empty"></td></tr>
+<tr><td data-label="日時">72時間後・変更前　［月日・時刻］</td><td data-label="価格" class="empty"></td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点" class="empty"></td></tr>
+<tr><td data-label="日時">変更直後　［月日・時刻］</td><td data-label="価格" class="empty"></td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点">変更した一つ／据え置き</td></tr>
+<tr><td data-label="日時">翌日　［月日・時刻］</td><td data-label="価格" class="empty"></td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点" class="empty"></td></tr>
+<tr><td data-label="日時">売れた時　［月日・時刻］</td><td data-label="価格" class="empty"></td><td data-label="閲覧" class="empty"></td><td data-label="いいね" class="empty"></td><td data-label="質問" class="empty"></td><td data-label="変更した点">成約</td></tr>
+</tbody>
+</table></div>
+<p>「閲覧」は商品詳細画面の直近1か月の表示値を転記する。括弧内は過去24時間分なので足さない。「いいね」は表示時点の数、「質問」は前回以降に買い手がコメントで尋ねた件数と要旨を手で記録する。自分の返信は数えない。売れた後などに確認できない値は「未確認」と書く。［<a href="#s7">7</a>・<a href="#s22">22</a>］</p>
+<p>1件から言えるのは「何を、いつ変え、その後いくらで売れたか」まで。変更直後に売れても、変更が決め手だったか、元のままでも売れたかは判別できない。</p>
+<h2>4. 基本情報</h2>
+<p>販売手数料は販売価格の10％。配送方法は、商品を保護して梱包した後の縦・横・厚さ・重さで選ぶ。［<a href="#s6">6</a>］ <a href="https://help.jp.mercari.com/guide/articles/64/" rel="noopener">価格の決め方</a></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>小物の配送例</th>
+<th>梱包したときの条件</th>
+<th>通常送料・資材代</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="小物の配送例"><a href="https://help.jp.mercari.com/guide/articles/134/" rel="noopener">ネコポス</a></td><td data-label="梱包したときの条件">厚さ3cm・長辺34cm・三辺計60cm・重さ1kg以内。最小サイズは縦23cm×横11.5cm</td><td data-label="通常送料・資材代">210円。梱包材を買えば別途実費。［<a href="#s25">25</a>］</td></tr>
+<tr><td data-label="小物の配送例"><a href="https://help.jp.mercari.com/guide/articles/159/" rel="noopener">宅急便コンパクト</a></td><td data-label="梱包したときの条件">今回のイヤホンは緩衝材込みで専用BOX（外寸25×20×5cm）のふたが閉まる想定</td><td data-label="通常送料・資材代">450円＋専用BOX70円。［<a href="#s9">9</a>］</td></tr>
+<tr><td data-label="小物の配送例"><a href="https://help.jp.mercari.com/guide/articles/816/" rel="noopener">ゆうパケットプラス</a></td><td data-label="梱包したときの条件">24×17×7cmの専用箱に収まり、2kg以内</td><td data-label="通常送料・資材代">455円＋専用箱65円。［<a href="#s26">26</a>］</td></tr>
+</tbody>
+</table></div>
+<p><strong>12月9日時点の送料特典。</strong> ネコポスは、購入前にエントリーし、11月26日8時〜12月15日23時59分に購入され、対象便で発送して購入日の翌日から60日以内に取引が完了すると150円。150円が適用されるのは、ネコポス・ゆうパケット・ゆうパケットポスト・ゆうパケットポストminiの4便。第1節で使う宅急便コンパクトと、表のゆうパケットプラスには通常送料を使う。イヤホンを1万円で売る例の手取りは、箱代を引いて8,480円。［<a href="#s27">27</a>］</p>
+<ul>
+<li><strong>売上の行き先</strong>　通常は取引完了時に「おさいふ」の残高（売上金を含む）に反映される。「売上金」表示なら、メルペイで使うには手数料無料でポイントを購入する。売上金の振込申請期限は180日、購入ポイントの有効期限は購入日から365日。本人確認済みなどで「残高」表示なら、期限なくそのまま支払え、残高での支払いは無料。［<a href="#s15">15</a>・<a href="#s16">16</a>・<a href="#s17">17</a>・<a href="#s18">18</a>］ <a href="https://help.jp.mercari.com/guide/articles/95/" rel="noopener">売上の反映</a> ／ <a href="https://help.jp.mercari.com/guide/articles/96/" rel="noopener">期限</a></li>
+<li><strong>銀行で受け取る</strong>　本人名義の口座への通常振込は1回200円。本人確認前でも通常振込は可能で、メルカリバンクに登録したみんなの銀行口座なら無料・原則即時。「売上金」のまま期限が来ると登録した振込口座への自動振込が行われるが、口座未登録または売上金200円以下なら失効する。［<a href="#s16">16</a>・<a href="#s19">19</a>］ <a href="https://help.jp.mercari.com/guide/articles/100/" rel="noopener">振込申請</a></li>
+<li><strong>出品できない物</strong>　出品前に商品が該当する項目を一覧で確認する。［<a href="#s20">20</a>］ <a href="https://help.jp.mercari.com/guide/articles/prohibited_items/" rel="noopener">禁止されている出品物</a></li>
+</ul>
+<section class="src"><h2>5. 公式出典</h2>
+<p>以下はすべてメルカリ公式。全ページの確認日は<strong>2026年12月9日（日本時間）</strong>。</p>
+<ol>
+<li id="s1"><a href="https://help.jp.mercari.com/guide/articles/62/" rel="noopener">メルカリ出品までの流れ・売り方</a></li>
+<li id="s2"><a href="https://jp-news.mercari.com/contents/933" rel="noopener">メルカリ出品アイテムの写真を綺麗に撮るポイントって？機材不要で今すぐできる方法をチェック！</a></li>
+<li id="s3"><a href="https://jp-news.mercari.com/contents/1386" rel="noopener">メルカリの出品で高く売るコツ6選！大切なポイントをご紹介</a></li>
+<li id="s4"><a href="https://help.jp.mercari.com/guide/articles/1864/" rel="noopener">出品商品を検索結果へたくさん表示させる方法</a></li>
+<li id="s5"><a href="https://jp-news.mercari.com/info/?p=25966" rel="noopener">【お客さまの声から】「検索機能」を使いこなして、欲しい商品を見つけよう！</a></li>
+<li id="s6"><a href="https://help.jp.mercari.com/guide/articles/64/" rel="noopener">価格の決め方</a></li>
+<li id="s7"><a href="https://help.jp.mercari.com/guide/articles/308/" rel="noopener">商品の閲覧数を知りたい</a></li>
+<li id="s8"><a href="https://help.jp.mercari.com/guide/articles/1403/" rel="noopener">値下げ依頼について</a></li>
+<li id="s9"><a href="https://help.jp.mercari.com/guide/articles/159/" rel="noopener">小〜中型サイズ - 宅急便コンパクト（らくらくメルカリ便）</a></li>
+<li id="s10"><a href="https://jp-news.mercari.com/info/33347" rel="noopener">【トレカが売れなくてお悩みの方へ】写真を撮れば撮るだけ売れやすいはホント！？写真撮影の裏技紹介</a></li>
+<li id="s11"><a href="https://jp-news.mercari.com/contents/604" rel="noopener">メルカリの出品は時間帯が大切。売れるタイミングづくりの秘訣とは</a></li>
+<li id="s12"><a href="https://help.jp.mercari.com/guide/articles/240/" rel="noopener">お知らせ・機能設定</a></li>
+<li id="s13"><a href="https://jp-news.mercari.com/contents/1379" rel="noopener">メルカリでなかなか売れないのはなぜ？！その原因と解決策を紹介</a></li>
+<li id="s14"><a href="https://help.jp.mercari.com/guide/articles/106/" rel="noopener">出品中の商品の削除・出品停止・再出品方法</a></li>
+<li id="s15"><a href="https://help.jp.mercari.com/guide/articles/95/" rel="noopener">販売利益はいつ売上に反映される？</a></li>
+<li id="s16"><a href="https://help.jp.mercari.com/guide/articles/96/" rel="noopener">売上金の振込申請期限とは</a></li>
+<li id="s17"><a href="https://help.jp.mercari.com/guide/articles/40/" rel="noopener">メルカリポイントとは</a></li>
+<li id="s18"><a href="https://help.jp.mercari.com/guide/articles/552/" rel="noopener">メルペイを利用する際の手数料について</a></li>
+<li id="s19"><a href="https://help.jp.mercari.com/guide/articles/100/" rel="noopener">振込申請とは</a></li>
+<li id="s20"><a href="https://help.jp.mercari.com/guide/articles/prohibited_items/" rel="noopener">禁止されている出品物</a></li>
+<li id="s21"><a href="https://jp-news.mercari.com/info/41857" rel="noopener">「個人」か「メルカリShops」出品者で商品を絞り込めるようになりました</a></li>
+<li id="s22"><a href="https://help.jp.mercari.com/guide/articles/820/" rel="noopener">コメントとは</a></li>
+<li id="s23"><a href="https://jp-news.mercari.com/info/46417" rel="noopener">「これいくらで売れる？」を相場サーチ！価格に迷わずスムーズに出品</a></li>
+<li id="s24"><a href="https://jp-news.mercari.com/info/31261" rel="noopener">メルカリがもっと便利に！自動値下げやアピール機能が新登場</a></li>
+<li id="s25"><a href="https://help.jp.mercari.com/guide/articles/134/" rel="noopener">小型サイズ - ネコポス（らくらくメルカリ便）</a></li>
+<li id="s26"><a href="https://help.jp.mercari.com/guide/articles/816/" rel="noopener">小〜中型サイズ - ゆうパケットプラス（ゆうゆうメルカリ便）</a></li>
+<li id="s27"><a href="https://campaign.jp.mercari.com/pages/202611mercariichi_all-476d/index.html" rel="noopener">超メルカリ市・対象の配送料値引き</a></li>
+</ol></section>
+<h2>6. 作業時間</h2>
+<p>2026年12月9日、日本時間。ChatGPTが行った各工程の記録。</p>
+<div class="tbl"><table class="tt">
+<thead>
+<tr>
+<th>工程</th>
+<th style="text-align: right;">開始</th>
+<th style="text-align: right;">終了</th>
+<th style="text-align: right;">所要時間</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="工程">1　初回作成</td><td data-label="開始">10:02:57</td><td data-label="終了">10:12:26</td><td data-label="所要時間">9分29秒</td></tr>
+<tr><td data-label="工程">2　初回修正（ベスト10）</td><td data-label="開始">14:15:14</td><td data-label="終了">14:17:22</td><td data-label="所要時間">2分08秒</td></tr>
+<tr><td data-label="工程">3　検品（Claude版を確認）</td><td data-label="開始">15:18:08</td><td data-label="終了">15:28:36</td><td data-label="所要時間">10分28秒</td></tr>
+<tr><td data-label="工程">4　検品後の修正（ChatGPT版）</td><td data-label="開始">16:06:11</td><td data-label="終了">16:12:34</td><td data-label="所要時間">6分23秒</td></tr>
+<tr><td data-label="工程">5　再検品（Claude版を確認）</td><td data-label="開始">16:46:27</td><td data-label="終了">16:52:19</td><td data-label="所要時間">5分52秒</td></tr>
+<tr><td data-label="工程">6　再検品後の修正（ChatGPT版）</td><td data-label="開始">17:41:11</td><td data-label="終了">17:43:33</td><td data-label="所要時間">2分22秒</td></tr>
+</tbody>
+</table></div>
+<p>6工程の合計は<strong>36分42秒</strong>。各工程の間隔と依頼者の返答待ちは含まない。検索・資料取得の待ち時間は分離できないため、各行は実際の経過時間。</p>
+</article>
+<div class="xlink">もう一方の成果物：<a href="https://yokonarabi-lab.github.io/mercari/claude/">Claude Fable 5.2 版</a>　／　解説と感想：<a href="https://note.com/sky_yellowlens" rel="noopener">note の記事</a></div>
+<footer class="foot">
+<div class="brand"><span>Sky</span><span class="bar" aria-hidden="true"></span><span>Yellow Lens</span></div>
+<p>検証室：Claude Fable 5.2 vs GPT-6.2 Astra。同じお題、同じ依頼文で、ふたつの答えを並べて読み解く。記事は <a href="https://note.com/sky_yellowlens" rel="noopener">note</a> に。</p>
+<p>この文書は、AI の成果物をそのまま載せたもの。内容は 2026年12月9日時点の調査で、実際に出品して確かめたものではない。</p>
+</footer>
+</main>
+</body>
+</html>
